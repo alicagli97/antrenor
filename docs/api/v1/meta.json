@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T00:31:46+00:00",
+ "generated_at": "2026-11-29T08:41:26+00:00",
  "total": 6000,
  "new_in_last_run": 450,
- "sources_ok": 55,
+ "sources_ok": 56,
  "sources_failed": [
   "basketbol",
   "boks",
@@ -21,14 +21,14 @@
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-11-28T20:17:41+00:00",
+ "latest_published_at": "2026-11-29T08:41:26+00:00",
  "categories": {
+  "haber": 49,
+  "mevzuat": 4926,
   "duyuru": 633,
   "musabaka": 199,
-  "mevzuat": 4927,
   "takvim": 38,
-  "kurs": 155,
-  "haber": 48
+  "kurs": 155
  },
  "silent_sources": [
   {
@@ -43,6 +43,8 @@
   }
  ],
  "federation_counts": {
+  "sportoto": 15,
+  "triatlon": 204,
   "hentbol": 41,
   "ozelsporcular": 156,
   "futbol": 174,
@@ -58,7 +60,6 @@
   "bocce": 401,
   "golf": 420,
   "satranc": 245,
-  "triatlon": 203,
   "masatenisi": 34,
   "yelken": 91,
   "cimnastik": 39,
@@ -84,7 +85,7 @@
   "kano": 21,
   "kurek": 11,
   "yuzme": 31,
-  "dagcilik": 582,
+  "dagcilik": 580,
   "boks": 26,
   "muaythai": 21,
   "gelenekselsporlar": 3,
@@ -96,7 +97,6 @@
   "danssporlari": 39,
   "gelenekselguresler": 23,
   "isitmeengelliler": 15,
-  "sportoto": 14,
   "judo": 13,
   "gures": 19,
   "herkesicinspor": 1,

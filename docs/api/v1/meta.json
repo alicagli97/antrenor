@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T17:44:47+00:00",
- "total": 5999,
- "new_in_last_run": 566,
+ "generated_at": "2026-11-29T21:00:25+00:00",
+ "total": 6000,
+ "new_in_last_run": 4,
  "sources_ok": 63,
  "sources_failed": [
   "basketbol",
@@ -12,12 +12,15 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": null,
+ "partial_run": [
+  "basketbol",
+  "binicilik"
+ ],
  "latest_published_at": "2026-11-29T17:44:47+00:00",
  "categories": {
   "musabaka": 199,
-  "duyuru": 634,
-  "mevzuat": 4925,
+  "duyuru": 636,
+  "mevzuat": 4924,
   "kurs": 155,
   "haber": 48,
   "takvim": 38
@@ -50,7 +53,7 @@
   "bocce": 399,
   "bilardo": 62,
   "satranc": 241,
-  "golf": 423,
+  "golf": 422,
   "triatlon": 204,
   "yelken": 92,
   "okculuk": 56,
@@ -63,9 +66,9 @@
   "halter": 13,
   "sualti": 43,
   "sportoto": 15,
+  "basketbol": 85,
   "tenis": 21,
   "bric": 8,
-  "basketbol": 83,
   "hentbol": 40,
   "badminton": 21,
   "masatenisi": 33,

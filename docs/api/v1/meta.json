@@ -1,20 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T00:06:19+00:00",
+ "generated_at": "2026-11-30T08:04:36+00:00",
  "total": 6000,
- "new_in_last_run": 447,
- "sources_ok": 54,
+ "new_in_last_run": 535,
+ "sources_ok": 60,
  "sources_failed": [
   "basketbol",
-  "bisiklet",
-  "boks",
-  "dagcilik",
-  "danssporlari",
-  "herkesicinspor",
-  "isitmeengelliler",
-  "kano",
-  "sualti",
-  "vucutgelistirme",
+  "gelismekteolan",
+  "halter",
+  "taekwondo",
   "wushu"
  ],
  "sources_empty": [
@@ -22,11 +16,11 @@
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-11-30T00:06:18+00:00",
+ "latest_published_at": "2026-11-30T08:04:36+00:00",
  "categories": {
-  "duyuru": 639,
+  "mevzuat": 4911,
+  "duyuru": 641,
   "haber": 53,
-  "mevzuat": 4913,
   "musabaka": 202,
   "kurs": 155,
   "takvim": 38
@@ -44,7 +38,8 @@
   }
  ],
  "federation_counts": {
-  "futbol": 176,
+  "futbol": 177,
+  "eskrim": 199,
   "shgm": 49,
   "triatlon": 205,
   "ozelsporcular": 155,
@@ -59,7 +54,7 @@
   "oryantiring": 59,
   "gelenekselguresler": 23,
   "motosiklet": 34,
-  "bocce": 394,
+  "bocce": 391,
   "bilardo": 60,
   "satranc": 241,
   "golf": 417,
@@ -84,7 +79,6 @@
   "hokey": 30,
   "gormeengelliler": 44,
   "kaykay": 14,
-  "eskrim": 197,
   "taekwondo": 11,
   "pentatlon": 2,
   "kano": 21,

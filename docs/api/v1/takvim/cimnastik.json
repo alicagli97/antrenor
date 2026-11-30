@@ -6,8 +6,16 @@
  "type": "html",
  "label": "Tüm Faaliyetleri Gör",
  "fingerprint": "6db252031e44af31",
- "event_count": 490,
+ "event_count": 491,
  "events": [
+  {
+   "ad": "Artistik Cimnastik Büyük Erkekler Milli Takım Hazırlık Kampı",
+   "tarih": "2026-12-13",
+   "tarih_metni": "2026.12.19 13.12.2026 - 19.12.2026",
+   "yer": "Bolu",
+   "brans": "Kamp",
+   "satir": "2026 | Kamp | Artistik Cimnastik Büyük Erkekler Milli Takım Hazırlık Kampı | Erkek Artistik Cimnastik | Bolu | 2026.12.19 13.12.2026 - 19.12.2026 | İncele"
+  },
   {
    "ad": "Ritmik Cimnastik Bireysel Sporcu Hazırlık Kampı ve Test Müsabakası",
    "tarih": "2026-11-30",
@@ -3199,18 +3207,10 @@
    "yer": "İzmir",
    "brans": "Kurs",
    "satir": "2026 | Kurs | 2. Kademe Temel Eğitmenlik Kursu | Pilates | İzmir | 2026.03.28 23.03.2026 - 28.03.2026 | Katılımcı Listesi İncele"
-  },
-  {
-   "ad": "Trampolin Cimnastik Gençler Milli Takım Hazırlık Kampı",
-   "tarih": "2026-03-06",
-   "tarih_metni": "2026.03.12 06.03.2026 - 12.03.2026",
-   "yer": "Bolu",
-   "brans": "Kamp",
-   "satir": "2026 | Kamp | Trampolin Cimnastik Gençler Milli Takım Hazırlık Kampı | Trampolin Cimnastik | Bolu | 2026.03.12 06.03.2026 - 12.03.2026 | İncele"
   }
  ],
- "checked_at": "2026-11-29T23:59:54",
- "bekleyen_iz": null,
+ "checked_at": "2026-11-30T07:57:47",
+ "bekleyen_iz": "54b7a2dda77ccb44",
  "changed_at": "2026-11-25T22:25:21+00:00",
  "parmak_izi": "6db252031e44af31"
 }

@@ -1,5 +1,23 @@
 [
  {
+  "id": "6eba6f6296abdc12",
+  "federation": "triatlon",
+  "federation_name": "Türkiye Triatlon Federasyonu",
+  "federation_short": "TTF",
+  "title": "Triatlon faaliyet takviminde değişiklik",
+  "url": "https://triatlon.org.tr",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-04T16:53:54+00:00",
+  "first_seen_at": "2026-12-04T16:53:54+00:00",
+  "source": "takvim-html"
+ },
+ {
   "id": "8cb189f61efe6572",
   "federation": "gelismekteolan",
   "federation_name": "Türkiye Gelişmekte Olan Spor Branşları Federasyonu",
@@ -718,23 +736,5 @@
   "published_at": "2026-11-12T18:10:25+00:00",
   "first_seen_at": "2026-11-12T18:10:25+00:00",
   "source": "takvim-excel"
- },
- {
-  "id": "bcaf3b88b6ac4f6f",
-  "federation": "binicilik",
-  "federation_name": "Türkiye Binicilik Federasyonu",
-  "federation_short": "TBF",
-  "title": "Binicilik faaliyet takviminde değişiklik",
-  "url": "https://binicilik.org.tr/faaliyetler/yarisma-programlari",
-  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin. Takvimde 15 faaliyet listeleniyor.",
-  "image": null,
-  "category": "takvim",
-  "tags": [
-   "takvim",
-   "faaliyet"
-  ],
-  "published_at": "2026-11-12T09:42:43+00:00",
-  "first_seen_at": "2026-11-12T09:42:43+00:00",
-  "source": "takvim-html"
  }
 ]

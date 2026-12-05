@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T17:04:27+00:00",
+ "generated_at": "2026-12-05T23:08:33+00:00",
  "total_libraries": 49,
- "total_documents": 1431,
+ "total_documents": 1432,
  "coach_documents": 402,
- "changed_in_last_run": [],
+ "changed_in_last_run": [
+  "triatlon"
+ ],
  "libraries": [
   {
    "federation": "aticilik",
@@ -222,7 +224,7 @@
      "parmak_izi": "2669510a2378c16d"
     }
    ],
-   "checked_at": "2026-12-05T17:04:12+00:00",
+   "checked_at": "2026-12-05T23:08:18+00:00",
    "list_fingerprint": "e3801cd82791c76a"
   },
   {
@@ -547,7 +549,7 @@
      "guncellendi": "2026-11-14T10:55:00+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:10+00:00",
+   "checked_at": "2026-12-05T23:08:20+00:00",
    "list_fingerprint": "2b4ef4ac15775096"
   },
   {
@@ -626,7 +628,7 @@
      "guncellendi": "2026-11-14T10:53:46+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:10+00:00",
+   "checked_at": "2026-12-05T23:08:17+00:00",
    "list_fingerprint": "3d0d86deb3f36070"
   },
   {
@@ -683,7 +685,7 @@
      "parmak_izi": "dfde645582345636"
     }
    ],
-   "checked_at": "2026-12-05T17:04:20+00:00",
+   "checked_at": "2026-12-05T23:08:27+00:00",
    "list_fingerprint": "1babaf544b0e9803"
   },
   {
@@ -733,7 +735,7 @@
      "parmak_izi": "15a06ec1a7f85e0a"
     }
    ],
-   "checked_at": "2026-12-05T17:04:22+00:00",
+   "checked_at": "2026-12-05T23:08:28+00:00",
    "list_fingerprint": "a434c9ab3b242a1e"
   },
   {
@@ -764,7 +766,7 @@
      "guncellendi": "2026-12-05T12:37:01+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:17+00:00",
+   "checked_at": "2026-12-05T23:08:24+00:00",
    "list_fingerprint": "2d67975cd87fce37"
   },
   {
@@ -1003,7 +1005,7 @@
      "guncellendi": "2026-12-05T12:35:42+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:13+00:00",
+   "checked_at": "2026-12-05T23:08:19+00:00",
    "list_fingerprint": "532e4ecf5dbb9c3b"
   },
   {
@@ -1231,7 +1233,7 @@
      "guncellendi": "2026-11-14T10:54:00+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:11+00:00",
+   "checked_at": "2026-12-05T23:08:17+00:00",
    "list_fingerprint": "98f6aef682e92552"
   },
   {
@@ -1594,7 +1596,7 @@
      "guncellendi": "2026-12-05T12:37:05+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:17+00:00",
+   "checked_at": "2026-12-05T23:08:27+00:00",
    "list_fingerprint": "7b5ec3292ac1b4e8"
   },
   {
@@ -1742,7 +1744,7 @@
      "guncellendi": "2026-11-30T14:23:16+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:08+00:00",
+   "checked_at": "2026-12-05T23:08:16+00:00",
    "list_fingerprint": "f09961934ac0926f"
   },
   {
@@ -2050,7 +2052,7 @@
      "guncellendi": "2026-12-05T12:36:56+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:16+00:00",
+   "checked_at": "2026-12-05T23:08:23+00:00",
    "list_fingerprint": "c56f11d664f587da"
   },
   {
@@ -2229,7 +2231,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-05T17:04:15+00:00",
+   "checked_at": "2026-12-05T23:08:22+00:00",
    "list_fingerprint": "d394ae1d05fed22a"
   },
   {
@@ -2694,7 +2696,7 @@
      "guncellendi": "2026-11-14T10:55:52+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:17+00:00",
+   "checked_at": "2026-12-05T23:08:24+00:00",
    "list_fingerprint": "1199816dfb6bc741"
   },
   {
@@ -3001,7 +3003,7 @@
      "parmak_izi": "5e22928d2a876c61"
     }
    ],
-   "checked_at": "2026-12-05T17:04:24+00:00",
+   "checked_at": "2026-12-05T23:08:30+00:00",
    "list_fingerprint": "a05143c89894e7ff"
   },
   {
@@ -3279,7 +3281,7 @@
      "guncellendi": "2026-11-27T13:06:54+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:12+00:00",
+   "checked_at": "2026-12-05T23:08:19+00:00",
    "list_fingerprint": "c07359e383bdf6fd"
   },
   {
@@ -3568,7 +3570,7 @@
      "guncellendi": "2026-11-14T10:57:23+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:24+00:00",
+   "checked_at": "2026-12-05T23:08:30+00:00",
    "list_fingerprint": "57b1aa9d6a1b13f5"
   },
   {
@@ -3715,7 +3717,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-05T17:04:22+00:00",
+   "checked_at": "2026-12-05T23:08:29+00:00",
    "list_fingerprint": "f18c27cb5af426eb"
   },
   {
@@ -3949,7 +3951,7 @@
      "parmak_izi": "4055b2570944027a"
     }
    ],
-   "checked_at": "2026-12-05T17:04:27+00:00",
+   "checked_at": "2026-12-05T23:08:33+00:00",
    "list_fingerprint": "cf7c9d7f7b6d30f5"
   },
   {
@@ -4183,7 +4185,7 @@
      "guncellendi": "2026-11-27T13:07:18+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:16+00:00",
+   "checked_at": "2026-12-05T23:08:23+00:00",
    "list_fingerprint": "7421ac0d16825275"
   },
   {
@@ -5001,7 +5003,7 @@
      "guncellendi": "2026-11-14T11:01:37+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:26+00:00",
+   "checked_at": "2026-12-05T23:08:31+00:00",
    "list_fingerprint": "588fc7d5f005ac8e"
   },
   {
@@ -5457,7 +5459,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-05T17:04:26+00:00",
+   "checked_at": "2026-12-05T23:08:32+00:00",
    "list_fingerprint": "497774e98ea65104"
   },
   {
@@ -5522,7 +5524,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-05T17:04:21+00:00",
+   "checked_at": "2026-12-05T23:08:27+00:00",
    "list_fingerprint": "e9b02385c685a478"
   },
   {
@@ -5783,7 +5785,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-05T17:04:22+00:00",
+   "checked_at": "2026-12-05T23:08:28+00:00",
    "list_fingerprint": "04034845fb8817a0"
   },
   {
@@ -5968,7 +5970,7 @@
      "guncellendi": "2026-11-14T10:56:38+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:20+00:00",
+   "checked_at": "2026-12-05T23:08:27+00:00",
    "list_fingerprint": "c667ccff66ef21b7"
   },
   {
@@ -6222,7 +6224,7 @@
      "guncellendi": "2026-12-05T12:39:06+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:26+00:00",
+   "checked_at": "2026-12-05T23:08:31+00:00",
    "list_fingerprint": "caaf155ac4f106b1"
   },
   {
@@ -6532,7 +6534,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-05T17:04:07+00:00",
+   "checked_at": "2026-12-05T23:08:14+00:00",
    "list_fingerprint": "986bcdc0ec83f110"
   },
   {
@@ -6780,7 +6782,7 @@
      "parmak_izi": "813bf5e5cb9da85c"
     }
    ],
-   "checked_at": "2026-12-05T17:04:14+00:00",
+   "checked_at": "2026-12-05T23:08:21+00:00",
    "list_fingerprint": "8bb56c7a09dffdaf"
   },
   {
@@ -6977,7 +6979,7 @@
      "parmak_izi": "0d91d54d9fbc151e"
     }
    ],
-   "checked_at": "2026-12-05T17:04:16+00:00",
+   "checked_at": "2026-12-05T23:08:23+00:00",
    "list_fingerprint": "435af2e72b50e1e1"
   },
   {
@@ -7173,7 +7175,7 @@
      "parmak_izi": "7b4c88124c1d3b61"
     }
    ],
-   "checked_at": "2026-12-05T17:04:25+00:00",
+   "checked_at": "2026-12-05T23:08:31+00:00",
    "list_fingerprint": "b431d31ee8fdb5d7"
   },
   {
@@ -7351,7 +7353,7 @@
      "guncellendi": "2026-11-14T10:55:13+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:13+00:00",
+   "checked_at": "2026-12-05T23:08:20+00:00",
    "list_fingerprint": "a29d2698c91c6646"
   },
   {
@@ -7577,7 +7579,7 @@
      "parmak_izi": "b20b82bce69e99d2"
     }
    ],
-   "checked_at": "2026-12-05T17:04:09+00:00",
+   "checked_at": "2026-12-05T23:08:17+00:00",
    "list_fingerprint": "eb2596d4c001e57d"
   },
   {
@@ -7807,7 +7809,7 @@
      "guncellendi": "2026-11-14T10:56:12+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:19+00:00",
+   "checked_at": "2026-12-05T23:08:26+00:00",
    "list_fingerprint": "523919e58b16a5a4"
   },
   {
@@ -8129,7 +8131,7 @@
      "guncellendi": "2026-11-14T10:57:37+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:19+00:00",
+   "checked_at": "2026-12-05T23:08:26+00:00",
    "list_fingerprint": "294402b7b7fc4cde"
   },
   {
@@ -8369,7 +8371,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-05T17:04:24+00:00",
+   "checked_at": "2026-12-05T23:08:21+00:00",
    "list_fingerprint": "37b8220bdf42eb46"
   },
   {
@@ -8424,7 +8426,7 @@
      "guncellendi": "2026-12-05T12:38:33+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:25+00:00",
+   "checked_at": "2026-12-05T23:08:30+00:00",
    "list_fingerprint": "1911284454b55748"
   },
   {
@@ -8882,7 +8884,7 @@
      "parmak_izi": "18801731769caa0c"
     }
    ],
-   "checked_at": "2026-12-05T17:04:20+00:00",
+   "checked_at": "2026-12-05T23:08:25+00:00",
    "list_fingerprint": "9a0ed34a50290825"
   },
   {
@@ -9055,7 +9057,7 @@
      "guncellendi": "2026-12-05T12:38:04+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:22+00:00",
+   "checked_at": "2026-12-05T23:08:27+00:00",
    "list_fingerprint": "4b12d8168c4fd7e4"
   },
   {
@@ -9339,7 +9341,7 @@
      "parmak_izi": "522c8d51c4e07ea9"
     }
    ],
-   "checked_at": "2026-12-05T17:04:24+00:00",
+   "checked_at": "2026-12-05T23:08:30+00:00",
    "list_fingerprint": "34c2f3c3c99789e1"
   },
   {
@@ -9545,7 +9547,7 @@
      "guncellendi": "2026-12-05T12:36:59+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:17+00:00",
+   "checked_at": "2026-12-05T23:08:24+00:00",
    "list_fingerprint": "2e5f73e22eb15d64"
   },
   {
@@ -9895,7 +9897,7 @@
      "guncellendi": "2026-11-14T11:01:26+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:19+00:00",
+   "checked_at": "2026-12-05T23:08:25+00:00",
    "list_fingerprint": "e234fce010a1944d"
   },
   {
@@ -10093,7 +10095,7 @@
      "parmak_izi": "e74514c671972af7"
     }
    ],
-   "checked_at": "2026-12-05T17:04:12+00:00",
+   "checked_at": "2026-12-05T23:08:20+00:00",
    "list_fingerprint": "b27253e95ffadc35"
   },
   {
@@ -10425,7 +10427,7 @@
      "parmak_izi": "17b7b23916751d22"
     }
    ],
-   "checked_at": "2026-12-05T17:04:09+00:00",
+   "checked_at": "2026-12-05T23:08:16+00:00",
    "list_fingerprint": "1e480bfb1ebea5ee"
   },
   {
@@ -10436,7 +10438,7 @@
     "https://triatlon.org.tr/talimatlar.html",
     "https://triatlon.org.tr/kural-kitabi.html"
    ],
-   "document_count": 22,
+   "document_count": 23,
    "coach_document_count": 10,
    "documents": [
     {
@@ -10568,6 +10570,13 @@
      "guncellendi": "2026-12-04T04:48:50+00:00"
     },
     {
+     "baslik": "TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
+     "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
+     "tur": "html",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "TTF Satın Alma ve İhale Talimatı / 03.02.2020",
      "url": "https://triatlon.org.tr/ttf-satin-alma-ve-i-hale-talimati.html",
      "tur": "html",
@@ -10605,8 +10614,8 @@
      "parmak_izi": "a1caa666f647bfc7"
     }
    ],
-   "checked_at": "2026-12-05T17:04:15+00:00",
-   "list_fingerprint": "096a9c6fc2f59432"
+   "checked_at": "2026-12-05T23:08:21+00:00",
+   "list_fingerprint": "938eabb48179e648"
   },
   {
    "federation": "universitesporlari",
@@ -10705,7 +10714,7 @@
      "guncellendi": "2026-12-05T12:38:39+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:24+00:00",
+   "checked_at": "2026-12-05T23:08:30+00:00",
    "list_fingerprint": "3889dac0e0ca78cf"
   },
   {
@@ -10967,7 +10976,7 @@
      "guncellendi": "2026-12-05T12:34:54+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:07+00:00",
+   "checked_at": "2026-12-05T23:08:14+00:00",
    "list_fingerprint": "415f1366c9d1a4fa"
   },
   {
@@ -11017,7 +11026,7 @@
      "guncellendi": "2026-11-14T10:56:17+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:18+00:00",
+   "checked_at": "2026-12-05T23:08:25+00:00",
    "list_fingerprint": "fb5d3bdd2eacbeee"
   },
   {
@@ -11088,7 +11097,7 @@
      "guncellendi": "2026-12-05T12:36:29+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:14+00:00",
+   "checked_at": "2026-12-05T23:08:28+00:00",
    "list_fingerprint": "3a9014f2337e89fa"
   },
   {
@@ -11349,7 +11358,7 @@
      "guncellendi": "2026-12-03T03:05:03+00:00"
     }
    ],
-   "checked_at": "2026-12-05T17:04:09+00:00",
+   "checked_at": "2026-12-05T23:08:16+00:00",
    "list_fingerprint": "f945f89439b77e80"
   }
  ]

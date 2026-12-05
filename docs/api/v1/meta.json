@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T23:51:34+00:00",
- "total": 5998,
- "new_in_last_run": 552,
+ "generated_at": "2026-12-05T07:31:04+00:00",
+ "total": 6000,
+ "new_in_last_run": 522,
  "sources_ok": 64,
  "sources_failed": [
   "basketbol"
@@ -12,14 +12,14 @@
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-12-04T23:51:33+00:00",
+ "latest_published_at": "2026-12-05T07:31:04+00:00",
  "categories": {
-  "musabaka": 199,
+  "musabaka": 200,
+  "duyuru": 658,
+  "haber": 48,
   "kurs": 170,
-  "duyuru": 656,
-  "mevzuat": 4882,
-  "takvim": 44,
-  "haber": 47
+  "mevzuat": 4880,
+  "takvim": 44
  },
  "silent_sources": [
   {
@@ -34,12 +34,14 @@
   }
  ],
  "federation_counts": {
-  "futbol": 154,
+  "futbol": 156,
+  "gsb": 659,
+  "gelenekselsporlar": 4,
   "buzpateni": 366,
   "golf": 413,
   "isitmeengelliler": 17,
   "gormeengelliler": 45,
-  "triatlon": 201,
+  "triatlon": 200,
   "masatenisi": 25,
   "wushu": 2,
   "cimnastik": 39,
@@ -61,7 +63,6 @@
   "gelismekteolan": 22,
   "tmok": 40,
   "ragbi": 65,
-  "gsb": 658,
   "sualti": 48,
   "izcilik": 554,
   "muaythai": 29,
@@ -72,7 +73,7 @@
   "bocce": 380,
   "satranc": 279,
   "bilardo": 61,
-  "yelken": 91,
+  "yelken": 90,
   "okculuk": 54,
   "aticilik": 57,
   "bisiklet": 33,
@@ -92,7 +93,6 @@
   "sportoto": 15,
   "bric": 9,
   "karate": 4,
-  "gelenekselsporlar": 3,
   "havasporlari": 7,
   "judo": 13,
   "vucutgelistirme": 1,

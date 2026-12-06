@@ -1,11 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T23:09:45+00:00",
+ "generated_at": "2026-12-06T07:23:16+00:00",
  "total": 6000,
- "new_in_last_run": 549,
- "sources_ok": 64,
+ "new_in_last_run": 513,
+ "sources_ok": 63,
  "sources_failed": [
-  "basketbol"
+  "basketbol",
+  "pentatlon"
  ],
  "sources_empty": [
   "kayak"

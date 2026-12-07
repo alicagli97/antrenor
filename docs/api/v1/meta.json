@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T15:00:22+00:00",
- "total": 6000,
- "new_in_last_run": 1,
+ "generated_at": "2026-12-07T21:51:40+00:00",
+ "total": 5996,
+ "new_in_last_run": 534,
  "sources_ok": 60,
  "sources_failed": [
   "basketbol",
@@ -15,18 +15,15 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": [
-  "basketbol",
-  "binicilik"
- ],
- "latest_published_at": "2026-12-07T14:18:14+00:00",
+ "partial_run": null,
+ "latest_published_at": "2026-12-07T21:51:40+00:00",
  "categories": {
-  "mevzuat": 4939,
-  "musabaka": 187,
-  "duyuru": 627,
-  "takvim": 42,
-  "kurs": 164,
-  "haber": 41
+  "duyuru": 642,
+  "musabaka": 190,
+  "kurs": 166,
+  "takvim": 43,
+  "mevzuat": 4911,
+  "haber": 44
  },
  "silent_sources": [
   {
@@ -43,21 +40,31 @@
    "federation": "paralimpik",
    "last_published_at": null,
    "days": null
+  },
+  {
+   "federation": "vucutgelistirme",
+   "last_published_at": null,
+   "days": null
   }
  ],
  "federation_counts": {
+  "futbol": 133,
+  "bedenselengelliler": 12,
+  "beyzbol": 10,
+  "gelismekteolan": 25,
+  "voleybol": 107,
+  "hentbol": 46,
   "sualti": 52,
   "gsb": 693,
   "kaykay": 16,
   "izcilik": 583,
-  "gelismekteolan": 24,
   "ragbi": 68,
-  "danssporlari": 40,
-  "universitesporlari": 71,
+  "danssporlari": 41,
+  "universitesporlari": 72,
   "oryantiring": 62,
   "muaythai": 30,
   "ozelsporcular": 162,
-  "motosiklet": 33,
+  "motosiklet": 22,
   "dagcilik": 548,
   "bocce": 379,
   "bilardo": 61,
@@ -75,11 +82,12 @@
   "bisiklet": 31,
   "masatenisi": 25,
   "yuzme": 21,
-  "voleybol": 106,
   "boks": 26,
-  "futbol": 128,
-  "shgm": 50,
-  "hentbol": 43,
+  "taekwondo": 9,
+  "gures": 22,
+  "karate": 6,
+  "sportoto": 17,
+  "shgm": 51,
   "badminton": 25,
   "tenis": 15,
   "gormeengelliler": 45,
@@ -87,26 +95,19 @@
   "gelenekselsporlar": 4,
   "isitmeengelliler": 16,
   "wushu": 2,
-  "otomobil": 54,
+  "otomobil": 39,
   "halkoyunlari": 9,
-  "beyzbol": 9,
   "hokey": 31,
   "halter": 20,
   "tmok": 40,
   "kano": 15,
-  "gures": 20,
   "herkesicinspor": 2,
   "basketbol": 81,
-  "taekwondo": 8,
   "pentatlon": 4,
-  "bedenselengelliler": 10,
   "buzhokeyi": 4,
   "kurek": 2,
-  "sportoto": 15,
   "bric": 6,
-  "karate": 4,
   "havasporlari": 6,
-  "judo": 4,
-  "vucutgelistirme": 1
+  "judo": 4
  }
 }

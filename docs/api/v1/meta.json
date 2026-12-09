@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T21:00:22+00:00",
- "total": 5999,
- "new_in_last_run": 0,
+ "generated_at": "2026-12-09T05:35:22+00:00",
+ "total": 6000,
+ "new_in_last_run": 529,
  "sources_ok": 64,
  "sources_failed": [
   "basketbol"
@@ -11,18 +11,15 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": [
-  "basketbol",
-  "binicilik"
- ],
- "latest_published_at": "2026-12-08T20:18:43+00:00",
+ "partial_run": null,
+ "latest_published_at": "2026-12-09T05:35:22+00:00",
  "categories": {
+  "duyuru": 608,
+  "takvim": 43,
   "musabaka": 181,
-  "duyuru": 603,
   "kurs": 154,
-  "mevzuat": 4975,
-  "haber": 44,
-  "takvim": 42
+  "mevzuat": 4970,
+  "haber": 44
  },
  "silent_sources": [
   {
@@ -42,11 +39,12 @@
   }
  ],
  "federation_counts": {
+  "futbol": 122,
+  "buzpateni": 414,
+  "beyzbol": 12,
+  "eskrim": 177,
   "boks": 26,
-  "futbol": 119,
-  "eskrim": 178,
   "golf": 434,
-  "beyzbol": 11,
   "gelismekteolan": 25,
   "kaykay": 16,
   "oryantiring": 65,
@@ -67,12 +65,11 @@
   "bilardo": 63,
   "satranc": 315,
   "triatlon": 206,
-  "buzpateni": 413,
-  "yelken": 92,
-  "cimnastik": 31,
+  "yelken": 91,
+  "cimnastik": 30,
   "okculuk": 41,
   "binicilik": 524,
-  "atletizm": 54,
+  "atletizm": 53,
   "aticilik": 55,
   "bisiklet": 27,
   "yuzme": 34,

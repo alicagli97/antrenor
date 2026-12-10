@@ -3,9 +3,10 @@
  "federation_name": "Türkiye Masa Tenisi Federasyonu",
  "federation_short": "TMTF",
  "sources": [
-  "https://tmtf.gov.tr/mevzuat/talimatlar"
+  "https://tmtf.gov.tr/mevzuat/talimatlar",
+  "https://tmtf.gov.tr/hakem/oyun-kurallari"
  ],
- "document_count": 26,
+ "document_count": 30,
  "coach_document_count": 6,
  "documents": [
   {
@@ -62,8 +63,8 @@
    "url": "https://tmtf.gov.tr/mevzuat/talimatlar#main-content",
    "tur": "html",
    "onemli": false,
-   "parmak_izi": "68e01536092e05ce",
-   "guncellendi": "2026-12-08T14:52:55+00:00"
+   "parmak_izi": "768754f5e99ad3b3",
+   "guncellendi": "2026-12-10T18:54:00+00:00"
   },
   {
    "baslik": "Satın Alma ve İhale Talimatı",
@@ -190,8 +191,36 @@
    "tur": "pdf",
    "onemli": false,
    "parmak_izi": "31789ace8fdb0fae"
+  },
+  {
+   "baslik": "https://www.tmtf.gov.tr/uploads/img/masa-tenisi-oyun-kurallari-2023-enson-v2.pdf",
+   "url": "https://tmtf.gov.tr/media/media/19/masa-tenisi-oyun-kurallari-2023-enson-v2-19101ff0.pdf",
+   "tur": "pdf",
+   "onemli": false,
+   "parmak_izi": "e04507aef1d82901"
+  },
+  {
+   "baslik": "İçeriğe geç",
+   "url": "https://tmtf.gov.tr/hakem/oyun-kurallari#main-content",
+   "tur": "html",
+   "onemli": false,
+   "parmak_izi": "ef7646413c0515f1"
+  },
+  {
+   "baslik": "masa tenisi oyun kurallari 2023 enson 07bac83b",
+   "url": "https://tmtf.gov.tr/media/media/07/masa-tenisi-oyun-kurallari-2023-enson-07bac83b.pdf",
+   "tur": "pdf",
+   "onemli": false,
+   "parmak_izi": "658edc82a45bdf3f"
+  },
+  {
+   "baslik": "masa tenisi oyun kurallari 2023 enson 2 d4ca4d68",
+   "url": "https://tmtf.gov.tr/media/media/d4/masa-tenisi-oyun-kurallari-2023-enson_2-d4ca4d68.docx",
+   "tur": "word",
+   "onemli": false,
+   "parmak_izi": "b20b82bce69e99d2"
   }
  ],
- "checked_at": "2026-12-10T09:26:43+00:00",
- "list_fingerprint": "cf047633a6bbd4f2"
+ "checked_at": "2026-12-10T18:55:32+00:00",
+ "list_fingerprint": "eb2596d4c001e57d"
 }

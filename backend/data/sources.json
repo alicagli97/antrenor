@@ -1,37 +1,84 @@
 {
  "futbol": [
   {
-   "url": "https://www.tff.org/default.aspx?pageID=937",
+   "url": "https://www.tff.org/default.aspx?pageID=237",
    "kind": "html",
-   "score": 53.0,
-   "item_count": 50,
-   "dated_ratio": 0.12,
-   "label": "TÜM HABERLER İÇİN TIKLAYINIZ...",
+   "score": 75.0,
+   "item_count": 60,
+   "dated_ratio": 1.0,
+   "label": "Haberler",
    "sample": [
-    "UEFA, 2026-2027 sezonunda Şampiyonlar Ligi’nde mücadele edecek kulüplere yönelik yeni oyun kuralları eğitim programı kapsamında Galatasaray’a verilecek eğitim için, Merkez Hakem Kurulu (MHK) Elit Hakem Direktörü Anthony Taylor’ı görevlendirdi.",
-    "U16 Millî Takımımız, Trabzon’da Gürcistan ile oynayacağı özel maçların hazırlıklarını Özkan Sümer Futbol Akademisi Tesisleri’nde yaptığı antrenmanlarla tamamladı.",
-    "Elim bir trafik kazası sonucu genç yaşta vefat eden çalışma arkadaşımız Türkiye Futbol Federasyonu Stadyum Güvenlik Birim Sorumlusu Ebubekir Uçar’ın anısına 21-24 Ağustos tarihleri arasında oynanacak tüm Profesyonel Lig müsabakaları öncesinde 1 dakik..."
+    "Türkiye Futbol Federasyonu Stadyum Güvenlik ve Taraftar Koordinatörü Bülent Perut, UEFA tarafından UEFA Şampiyonlar Ligi'nin lig aşamasında Napoli…",
+    "Ziraat Türkiye Kupası 5. eleme turu kura çekimi, TFF Riva Hasan Doğan Millî Takımlar Kamp ve Eğitim Tesisleri'nde düzenlenen törenle yapıldı.",
+    "Nesine 2. Lig ve Nesine 3. Lig'de 15. ve 16. hafta müsabakaları arasından Tivibu Spor kanalları ve Yaay platformu aracılığıyla canlı yayınlanacak…"
+   ]
+  },
+  {
+   "url": "https://www.tff.org/default.aspx?pageID=686",
+   "kind": "html",
+   "score": 75.0,
+   "item_count": 50,
+   "dated_ratio": 1.0,
+   "label": "Duyurular",
+   "sample": [
+    "Türkiye Futbol Federasyonu tarafından, 2027-2028 futbol sezonundan itibaren geçerli olmak üzere 5 sezon boyunca TFF Süper Lig ve TFF 1. Lig…",
+    "Türk futbolunun geleceğini şekillendirecek, ekonomik gücünü pekiştirecek ve uluslararası alandaki konumunu güçlendirecek önemli bir dönüm…",
+    "Türkiye Futbol Federasyonu tarafından Süper Lig ve 1. Lig müsabakalarının 2027-2028 sezonundan itibaren beş sezonu kapsayan yayın haklarının devrine…"
+   ]
+  },
+  {
+   "url": "https://www.tff.org/default.aspx?pageID=240",
+   "kind": "html",
+   "score": 55.0,
+   "item_count": 20,
+   "dated_ratio": 1.0,
+   "label": "MHK Haberleri",
+   "sample": [
+    "Futsal FIFA kokartlı hakemimiz Fatma Özlem Tursun, 30 Kasım - 2 Aralık tarihleri arasında Hırvatistan’ın Osijek kentinde yapılan UEFA Kadınlar Futsal…",
+    "FIFA kokartlı yardımcı hakemimiz Arzu Görgün, İsveç ile İskoçya arasında oynanacak olan 2027 FIFA Kadınlar Dünya Kupası Avrupa Elemeleri play-off…",
+    "Nesine 2. Lig Kırmızı Grup'ta 5 Aralık 2026 Cumartesi günü (yarın) saat 13.00'te Bayrampaşa Çetin Emeç Stadı'nda oynanacak Beyoğlu Yeni Çarşı Spor…"
    ]
   }
  ],
  "boks": [
   {
-   "url": "https://www.turkboks.gov.tr/category/haber/",
-   "kind": "html",
-   "score": 40,
-   "item_count": 12,
-   "dated_ratio": 0,
-   "label": "haber kategorisi",
-   "sample": []
-  },
-  {
    "url": "https://www.turkboks.gov.tr/wp-json/wp/v2/posts?per_page=20&_embed",
    "kind": "wp_json",
-   "score": 40,
-   "item_count": 12,
-   "dated_ratio": 0,
+   "score": 61.0,
+   "item_count": 20,
+   "dated_ratio": 1.0,
    "label": "WordPress REST",
-   "sample": []
+   "sample": [
+    "Mali Genel Kurul",
+    "İhaleler",
+    "PLANLAMA VE KOORDİNASYON KURULU"
+   ]
+  },
+  {
+   "url": "https://www.turkboks.gov.tr/feed/",
+   "kind": "rss",
+   "score": 54.0,
+   "item_count": 10,
+   "dated_ratio": 1.0,
+   "label": "RSS",
+   "sample": [
+    "AYDIN BOKS ADAY HAKEM KURSU DUYURUSU",
+    "Türkiye Şampiyonası ve İl Seçmeleri Muafiyetleri Hk.",
+    "U23 AVRUPA BOKS ŞAMPİYONASI’NDA 11 MADALYA!"
+   ]
+  },
+  {
+   "url": "https://www.turkboks.gov.tr/rss",
+   "kind": "rss",
+   "score": 54.0,
+   "item_count": 10,
+   "dated_ratio": 1.0,
+   "label": "RSS",
+   "sample": [
+    "AYDIN BOKS ADAY HAKEM KURSU DUYURUSU",
+    "Türkiye Şampiyonası ve İl Seçmeleri Muafiyetleri Hk.",
+    "U23 AVRUPA BOKS ŞAMPİYONASI’NDA 11 MADALYA!"
+   ]
   }
  ],
  "dagcilik": [
@@ -43,9 +90,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Spor Tırmanış İleri Seviye Eğitimi – Nevşehir – Katılımcı Listesi",
-    "Malazgirt Zaferi Anma Süphan Dağı Tırmanışı Katılımcı Listesi",
-    "Spor Tırmanış 3. Kademe Antrenör Yetiştirme Kursu – Çanakkale Başvuruları"
+    "Spor Tırmanış 4. Kademe Antrenör Yetiştirme Kursu Katılımcı Listesi – Çanakkale",
+    "Dağcılık 5. Kademe Teknik Direktör Antrenör Uygulama Kursu",
+    "Dağcılık 4. Kademe Başantrenör Uygulama Kursu"
    ]
   },
   {
@@ -56,22 +103,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Spor Tırmanış İleri Seviye Eğitimi – Nevşehir – Katılımcı Listesi",
-    "Malazgirt Zaferi Anma Süphan Dağı Tırmanışı Katılımcı Listesi",
-    "Spor Tırmanış 3. Kademe Antrenör Yetiştirme Kursu – Çanakkale Başvuruları"
-   ]
-  },
-  {
-   "url": "https://tdf.tr/rss",
-   "kind": "rss",
-   "score": 55.0,
-   "item_count": 10,
-   "dated_ratio": 1.0,
-   "label": "RSS",
-   "sample": [
-    "Spor Tırmanış İleri Seviye Eğitimi – Nevşehir – Katılımcı Listesi",
-    "Malazgirt Zaferi Anma Süphan Dağı Tırmanışı Katılımcı Listesi",
-    "Spor Tırmanış 3. Kademe Antrenör Yetiştirme Kursu – Çanakkale Başvuruları"
+    "Spor Tırmanış 4. Kademe Antrenör Yetiştirme Kursu Katılımcı Listesi – Çanakkale",
+    "Dağcılık 5. Kademe Teknik Direktör Antrenör Uygulama Kursu",
+    "Dağcılık 4. Kademe Başantrenör Uygulama Kursu"
    ]
   }
  ],
@@ -84,9 +118,9 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "Türkiye Güreş Federasyonu Başkanlığı Mali Genel Kurul Hakkında",
-    "Minikler Gelişim Kampı Hakkında",
-    "TÜRKİYE GÜREŞ FEDERASYONU 2026 YILI 9-10-11-12-13-14 YAŞMİNİKLER TÜRKİYE ŞAMPİYONASI İLLERE VERİLEN KONTENJAN VE TEKNİK KONULAR HAKKINDA"
+    "U23 Serbest Güreş Türkiye Şampiyonası Sona Erdi",
+    "U23 Grekoromen Güreş Türkiye Şampiyonası Sona Erdi",
+    "SEM Güreş Spor Dalı Kayıt Hakkı kazan Sporcu Listesi Açıklandı"
    ]
   },
   {
@@ -97,9 +131,22 @@
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
+    "ANTRENÖRLER İÇİN UZAKTAN EĞİTİM ve GELİŞİM SEMİNERLERİ",
     "TÜRKİYE GÜREŞ FEDERASYONU BAŞKANLIĞI MALİ KURUL DELEGE BELİRLEME KURA ÇEKİLİŞİ",
-    "Veteranlar Dünya Şampiyonası Katılımı Hakkında",
-    "Minikler Gelişim Kampı Hakkında"
+    "Veteranlar Dünya Şampiyonası Katılımı Hakkında"
+   ]
+  },
+  {
+   "url": "https://tgf.tr/haberler/2026-yili-mali-genel-kurul-hakkinda",
+   "kind": "html",
+   "score": 41.84615384615385,
+   "item_count": 13,
+   "dated_ratio": 1.0,
+   "label": "23.10.2026 2026 YILI MALİ GENEL KURUL HAKKINDA Gençlik ve Sp",
+   "sample": [
+    "Mali Genel Kurul Gündemi",
+    "Mali Genel Kurul Çağrısı",
+    "Mali Genel Kurul Delege Kura Çekimi Sonucu"
    ]
   }
  ],
@@ -112,9 +159,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "39.SADİ GÜLÇELİK YARIŞMALARI",
-    "U20 KULÜPLER LİGİ FİNAL YARIŞMASI STATÜSÜ",
-    "U18 KULÜPLER TÜRKİYE ŞAMPİYONASI"
+    "12-13 ARALIK 2026 SALON OLİMPİK DENEME",
+    "Yükselen Yıldızlar İl- ilçe Karmaları ve Kurumlar Neşe Çetin Bölgesel Kros Ligi",
+    "İSTANBUL ÇOCUK ATLETİZMİ EĞİTİM PROGRAMI DUYURUSU"
    ]
   },
   {
@@ -125,9 +172,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "39.SADİ GÜLÇELİK YARIŞMALARI",
-    "U20 KULÜPLER LİGİ FİNAL YARIŞMASI STATÜSÜ",
-    "U18 KULÜPLER TÜRKİYE ŞAMPİYONASI"
+    "12-13 ARALIK 2026 SALON OLİMPİK DENEME",
+    "Yükselen Yıldızlar İl- ilçe Karmaları ve Kurumlar Neşe Çetin Bölgesel Kros Ligi",
+    "İSTANBUL ÇOCUK ATLETİZMİ EĞİTİM PROGRAMI DUYURUSU"
    ]
   },
   {
@@ -138,9 +185,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "39.SADİ GÜLÇELİK YARIŞMALARI",
-    "U20 KULÜPLER LİGİ FİNAL YARIŞMASI STATÜSÜ",
-    "U18 KULÜPLER TÜRKİYE ŞAMPİYONASI"
+    "12-13 ARALIK 2026 SALON OLİMPİK DENEME",
+    "Yükselen Yıldızlar İl- ilçe Karmaları ve Kurumlar Neşe Çetin Bölgesel Kros Ligi",
+    "İSTANBUL ÇOCUK ATLETİZMİ EĞİTİM PROGRAMI DUYURUSU"
    ]
   }
  ],
@@ -155,96 +202,117 @@
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
-    "2. ve 3. Kademe Antrenör Yetiştirme Kursları Kursiyer Listeleri - Rize",
-    "Federasyonumuzun 2026 yılı faaliyet programında yer alan 1. ve 2.Dan Kursu ve Sınavı, 20-23 Ağustos 2026 tarihleri arasında İzmir'de düzenlenecektir.",
-    "20-23 Ağustos 2026 tarihleri arasında Diyarbakır'da yapılması planlanan 3. Dan Kursu ve Uygulama Eğitimi’nin kursa yeterli sayıda başvuru sağlanmadığı için İPTAL EDİLMİŞTİR"
+    "Samsun Aday Hakem Kursu ve Sınavı Duyurusu (21-22 Aralık 2026)",
+    "Siyah Kuşak 1., 2. ve 3. Dan Kursu ve Sınavı | 17-20 Aralık 2026 – Samsun",
+    "Siyah Kuşak 1. ve 2. Dan Kursu ve Sınavı | 15-18 Aralık 2026 – Konya"
    ]
   },
   {
    "url": "https://www.judo.org.tr/haberler",
    "kind": "html",
-   "score": 74.9,
+   "score": 75.0,
    "item_count": 100,
    "dated_ratio": 1.0,
    "label": "haberler",
    "sample": [
-    "Ümit Millî Takımımız Dünya Şampiyonası İçin Ekvador’da Tatamiye Çıkacak",
-    "IBSA Judo Avrupa Şampiyonası’nı 7 Madalya ile Tamamladık",
-    "IBSA Judo Avrupa Şampiyonası’nın İlk Gününde 4 Madalya!"
+    "Millîlerimizden Gymnasiade’nin İlk Gününde Dört Madalya",
+    "Millîlerimiz Gymnasiade’de Mücadele Edecek",
+    "Spor Toto İşitme Engelliler Büyükler ve Gençler Türkiye Şampiyonası Reglamanı Yayınlandı"
    ]
   },
   {
-   "url": "https://www.judo.org.tr/duyuru/3636",
+   "url": "https://www.judo.org.tr/duyuru/3716",
    "kind": "html",
-   "score": 54.0,
-   "item_count": 19,
+   "score": 55.0,
+   "item_count": 20,
    "dated_ratio": 1.0,
-   "label": "2. ve 3. Kademe Antrenör Yetiştirme Kursları Kursiyer Listel",
+   "label": "Samsun Aday Hakem Kursu ve Sınavı Duyurusu (21-22 Aralık 202",
    "sample": [
-    "Federasyonumuzun 2026 yılı faaliyet programında yer alan 1. ve 2.Dan Kursu ve Sınavı, 20-23 Ağustos 2026 tarihleri arasında İzmir'de düzenlenecektir.",
-    "20-23 Ağustos 2026 tarihleri arasında Diyarbakır'da yapılması planlanan 3. Dan Kursu ve Uygulama Eğitimi’nin kursa yeterli sayıda başvuru sağlanmadığı için İPTAL EDİLMİŞTİR",
-    "SİYAH KUŞAK 1. 2. DAN KURS ve SINAVI / 20-23 Ağustos 2026 İZMİR"
+    "Siyah Kuşak 1., 2. ve 3. Dan Kursu ve Sınavı | 17-20 Aralık 2026 – Samsun",
+    "Siyah Kuşak 1. ve 2. Dan Kursu ve Sınavı | 15-18 Aralık 2026 – Konya",
+    "YILI SPOR TOTO SÜPER LİG VE 2026 YILI SPOR TOTO SÜPER LİG YÜKSELME MÜSABAKALARI UYGULANACAK KURAL VE ESASLAR"
    ]
   }
  ],
  "voleybol": [
   {
-   "url": "https://tvf.org.tr/icerikler/tvf-duyurular",
-   "kind": "html",
-   "score": 40,
-   "item_count": 12,
-   "dated_ratio": 0,
-   "label": "TVF duyurular",
-   "sample": []
-  },
-  {
    "url": "https://tvf.org.tr/icerikler/haberler",
    "kind": "html",
-   "score": 40,
+   "score": 47.0,
    "item_count": 12,
-   "dated_ratio": 0,
-   "label": "haberler",
-   "sample": []
+   "dated_ratio": 1.0,
+   "label": "HABERLER",
+   "sample": [
+    "Temsilcilerimiz Avrupa Kupalarında Sahaya Çıkacak 07 Aralık 2026",
+    "Temsilcilerimiz, 2026 Kadınlar FIVB Kulüpler Dünya Şampiyonası’nda Sahne Alıyor 07 Aralık 2026",
+    "Arabica Coffee House Erkekler 1. Ligi'nde 11. Hafta Sona Erdi 06 Aralık 2026"
+   ]
+  },
+  {
+   "url": "https://tvf.org.tr/icerikler/tvf-duyurular",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "TVF Duyurular",
+   "sample": [
+    "1. Kademe Yardımcı Antrenör Uygulama Eğitim Kursu Hakkında Duyuru 03 Aralık 2026",
+    "3. Kademe Kıdemli Antrenör Uygulama Eğitim Kursu Hakkında Duyuru 02 Aralık 2026",
+    "Altyapı Kız Voleybol Milli Takımları Sporcu Taramaları Devam Ediyor 30 Kasım 2026"
+   ]
+  },
+  {
+   "url": "https://tvf.org.tr/icerikler/mhgk-duyurular/",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "MHGK Duyurular",
+   "sample": [
+    "Ulusal Hakemliğe Terfi Ön Sınavı Duyurusu 04 Ağustos 2026",
+    "2026-2027 Sezonu Çevrim İçi Voleybol Hakem ve Gözlemci Klasman Sınavı Duyurusu 20 Temmuz 2026",
+    "Aday Hakem Kursu Duyurusu: 15 – 17 Mayıs 2026, Erzincan 28 Nisan 2026"
+   ]
   }
  ],
  "karate": [
   {
    "url": "https://karate.gov.tr/haberler.php",
    "kind": "html",
-   "score": 46.0,
-   "item_count": 11,
+   "score": 47.0,
+   "item_count": 12,
    "dated_ratio": 1.0,
    "label": "TÜM HABERLER",
    "sample": [
-    "HABER 15.08.2026 SİLİVRİ CEZAEVLERİYLE DEĞİL, SPORLA ANILACAK Ulusal Haberler Türkiye Ümit, U21 ve Büyükler Açık Sıklet Kyokushin Şampiyonasının açılış töreni gerçekleştirildi.... DEVAMINI OKU",
-    "HABER 10.08.2026 Uluslararası Dövüş Sporları ve Spor Bilimleri Sempozyumu Malatya’da Ulusal Haberler Uluslararası Dövüş Sporları ve Spor Bilimleri Sempozyumu, 20–21 Ekim’de Malatya’da düzenlenecek.... DEVAMINI OKU",
-    "HABER 05.08.2026 Türkiye Kulüpler Karate Süper Ligi Ulusal Haberler Türkiye Süper Ligi... DEVAMINI OKU"
+    "SPORTOTO TÜRKİYE YILDIZLAR LİGİ FERHAT DİLEK FİNAL ETABININ AÇILIŞ TÖRENİ GERÇEKLEŞTİ",
+    "YILI SPOR MALZEMELERİ AKREDİTASYONU BAŞVURU DUYURUSU",
+    "ERKEK KUMİTE MİLLÎ TAKIMIMIZ DÜNYA İKİNCİSİ OLDU"
+   ]
+  },
+  {
+   "url": "https://karate.gov.tr/haberler",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "haberler",
+   "sample": [
+    "SPORTOTO TÜRKİYE YILDIZLAR LİGİ FERHAT DİLEK FİNAL ETABININ AÇILIŞ TÖRENİ GERÇEKLEŞTİ",
+    "YILI SPOR MALZEMELERİ AKREDİTASYONU BAŞVURU DUYURUSU",
+    "ERKEK KUMİTE MİLLÎ TAKIMIMIZ DÜNYA İKİNCİSİ OLDU"
    ]
   },
   {
    "url": "https://karate.gov.tr/duyurular.php",
    "kind": "html",
-   "score": 46.0,
-   "item_count": 11,
+   "score": 46.166666666666664,
+   "item_count": 12,
    "dated_ratio": 1.0,
    "label": "TÜM DUYURULAR",
    "sample": [
-    "DUYURU 11.08.2026 KIRKLARELİ SPOR ŞENLİGİ MİNİK YILDIZ MÜSABAKASI YARIŞMA Minikler, Yıldızlar Kırklareli Spor Şenliği... DEVAMINI OKU",
-    "DUYURU 21.07.2026 BASEL OPEN KARATE TURNUVASI FEDERASYON Basel Open Karate Turnuvası... DEVAMINI OKU",
-    "DUYURU 01.07.2026 DUYURU FEDERASYON CAMİAMIZA DUYURULUR... DEVAMINI OKU"
-   ]
-  },
-  {
-   "url": "https://karate.gov.tr/duyuru_detay.php?id=140",
-   "kind": "html",
-   "score": 40.0,
-   "item_count": 5,
-   "dated_ratio": 1.0,
-   "label": "KIRKLARELİ SPOR ŞENLİGİ MİNİK YILDIZ MÜSABAKASI 11.08.2026",
-   "sample": [
-    "FEDERASYON 21.07.2026 BASEL OPEN KARATE TURNUVASI",
-    "FEDERASYON 18.07.2026 KARATEYE BİLİMSEL KATKI: NESLİHAN EKŞİ’NİN ÇALIŞMASI YAYIMLANDI",
-    "FEDERASYON 01.07.2026 DUYURU"
+    "CAMİAMIZA DUYURULUR",
+    "YILI SPOR MALZEMELERİ AKREDİTASYONU BAŞVURU DUYURUSU",
+    "ANKARA ADAY HAKEM KURS SONUCU"
    ]
   }
  ],
@@ -252,152 +320,164 @@
   {
    "url": "https://www.tyf.gov.tr/haberler/",
    "kind": "html",
-   "score": 44.916666666666664,
+   "score": 47.0,
    "item_count": 12,
-   "dated_ratio": 0.9166666666666666,
+   "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "BEBEK YÜZME GELİŞİM SEMİNERİ DUYURUSU",
-    "2026-2027 SEZONU YÜZME FAALİYET TAKVİMİ YAYINDA!",
-    "2. KADEME YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 24-28 AĞUSTOS 2026 ANKARA"
+    "3. KADEME PARA YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 7-11 ARALIK 2026 SİVAS",
+    "2026–2027 SEZONU YÜZME FAAL HAKEM SEMİNERİ TELAFİ DUYURUSU",
+    "2026-2027 SEZONU AKREDİTASYON KARTI UYGULAMASI HAKKINDA ÖNEMLİ DUYURU"
    ]
   },
   {
-   "url": "https://www.tyf.gov.tr/haber/bebek-yuzme-gelisim-semineri-duyurusu.html",
+   "url": "https://www.tyf.gov.tr/haber/3-kademe-para-yuzme-antrenoru-yetistirme-kursu--7-11-aralik-2026-sivas.html",
    "kind": "html",
    "score": 43.0,
    "item_count": 8,
    "dated_ratio": 1.0,
-   "label": "BEBEK YÜZME GELİŞİM SEMİNERİ DUYURUSU",
+   "label": "3. KADEME PARA YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 7-11 ARALIK ",
    "sample": [
-    "2026-2027 SEZONU YÜZME FAALİYET TAKVİMİ YAYINDA!",
-    "2. KADEME YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 24-28 AĞUSTOS 2026 ANKARA",
-    "TÜRKİYE YÜZME FEDERASYONU PARA YÜZME ve DEAF YÜZME GÜNCEL SINIFLANDIRMA LİSTESİ"
+    "2026–2027 SEZONU YÜZME FAAL HAKEM SEMİNERİ TELAFİ DUYURUSU",
+    "2026-2027 SEZONU AKREDİTASYON KARTI UYGULAMASI HAKKINDA ÖNEMLİ DUYURU",
+    "4. KADEME YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 30 KASIM-5 ARALIK 2026 ANKARA"
    ]
   },
   {
-   "url": "https://www.tyf.gov.tr/haber/2-kademe-yuzme-antrenoru-yetistirme-kursu-24-28-agustos-2026-ankara.html",
+   "url": "https://www.tyf.gov.tr/haber/20262027-sezonu-yuzme-faal-hakem-semineri-telafi-duyurusu.html",
    "kind": "html",
    "score": 43.0,
    "item_count": 8,
    "dated_ratio": 1.0,
    "label": "liste",
    "sample": [
-    "BEBEK YÜZME GELİŞİM SEMİNERİ DUYURUSU",
-    "2026-2027 SEZONU YÜZME FAALİYET TAKVİMİ YAYINDA!",
-    "TÜRKİYE YÜZME FEDERASYONU PARA YÜZME ve DEAF YÜZME GÜNCEL SINIFLANDIRMA LİSTESİ"
+    "3. KADEME PARA YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 7-11 ARALIK 2026 SİVAS",
+    "2026-2027 SEZONU AKREDİTASYON KARTI UYGULAMASI HAKKINDA ÖNEMLİ DUYURU",
+    "4. KADEME YÜZME ANTRENÖRÜ YETİŞTİRME KURSU 30 KASIM-5 ARALIK 2026 ANKARA"
    ]
   }
  ],
  "tenis": [
   {
-   "url": "http://www.ttf.org.tr/tr/haberler",
+   "url": "http://www.ttf.org.tr/tr/duyurular/performans-duyurulari",
    "kind": "html",
-   "score": 30,
+   "score": 45.0,
    "item_count": 10,
-   "dated_ratio": 0,
-   "label": "haberler",
-   "sample": []
+   "dated_ratio": 1.0,
+   "label": "Performans Duyuruları",
+   "sample": [
+    "Türkiye Tenis Ligi Finalleri – Kesin Takım Listeleri",
+    "Türkiye Tenis Ligi Finalleri Altyapı Desteği",
+    "Türkiye Tenis Ligi Finalleri Takım Listeleri"
+   ]
   },
   {
-   "url": "http://www.ttf.org.tr/tr/duyurular/hakem-duyurulari",
+   "url": "http://www.ttf.org.tr/tr/duyurular/masters-duyurulari",
    "kind": "html",
-   "score": 44.0,
-   "item_count": 9,
+   "score": 45.0,
+   "item_count": 10,
    "dated_ratio": 1.0,
-   "label": "Hakem Duyuruları",
+   "label": "Masters Duyuruları",
    "sample": [
-    "Ocak-Ekim Uluslararası Hakem Atamaları Ocak-Ekim Uluslararası Hakem Atamaları 15 Ağustos 2026 Detaylar",
-    "WTA 125 Türk Telekom Ankara Cup Çizgi Hakemliği Başvurusu WTA 125 Türk Telekom Ankara Cup turnuvası 20-27 Eylül 2026 tarihleri arasında Ankara Topspin Spor Kulübü'nde düzenlenecektir. 14 Ağustos 2026 Detaylar",
-    "Istanbul Challenger TED Open ve ATİK Antalya Open WTA 125 Çizgi Hakemliği Başvuruları Istanbul Challenger TED Open ve ATİK Antalya Open WTA 125 turnuvaları 6-13 Eylül tarihleri arasında düzenlenecektir. 08 Ağustos 2026 Detaylar"
+    "55-60-65-70 Masters Ulusal Takım Belirleme Turnuvaları",
+    "Türkiye Bireysel Masters Şampiyonası",
+    "Yılı Avrupa Takımlar Şampiyonası Duyurusu"
    ]
   },
   {
    "url": "http://www.ttf.org.tr/tr/duyurular/antrenor-duyurulari",
    "kind": "html",
-   "score": 42.0,
-   "item_count": 7,
+   "score": 45.0,
+   "item_count": 10,
    "dated_ratio": 1.0,
    "label": "Antrenör Duyuruları",
    "sample": [
-    "3.Kademe Kıdemli Antrenör Yetiştirme Kursu-Iğdır Türkiye Tenis Federasyonu tarafından Iğdır'da düzenlenecek olan 3. Kademe Kıdemli Antrenör Yetiştirme Kursu ile ilgili bilgiye aşağıdaki dokümandan erişebilirsiniz. 06 Ağustos 2026 Detaylar",
-    "1.Kademe Yardımcı Antrenör Yetiştirme Kursu Pickleball Muğla Muğla ilinde gerçekleştirilecek olan Pickleball 1. Kademe Yardımcı Antrenör Yetiştirme Kursu’na ilişkin bilgiye aşağıdaki dökümandan erişebilirsiniz. 22 Temmuz 2026 Detaylar",
-    "3.Kademe Kıdemli Antrenör Yetiştirme Kursu-Muğla Türkiye Tenis Federasyonu tarafından Muğla'da düzenlenecek olan 3. Kademe Kıdemli Antrenör Yetiştirme Kursu ile ilgili bilgiye aşağıdaki dosyadan erişebilirsiniz. 03 Temmuz 2026 Detaylar"
-   ]
-  },
-  {
-   "url": "http://www.ttf.org.tr/tr/haber-bulteni",
-   "kind": "html",
-   "score": 42.0,
-   "item_count": 7,
-   "dated_ratio": 1.0,
-   "label": "Haber Bülteni",
-   "sample": [
-    "Mayıs Haber Bülteni Mayıs Haber Bülteni 01 Mayıs 2026 Detaylar",
-    "Nisan Haber Bülteni Nisan Haber Bülteni 25 Nisan 2026 Detaylar",
-    "Mart Haber Bülteni Mart Haber Bülteni 13 Nisan 2026 Detaylar"
+    "5.Kademe Teknik Direktör Yetiştirme Kursu Ankara",
+    "1.Kademe Yardımcı Antrenör Yetiştirme Kursu İstanbul",
+    "2.Kademe Temel Antrenör Yetiştirme Kursu Afyonkarahisar"
    ]
   }
  ],
  "masatenisi": [
   {
-   "url": "https://tmtf.gov.tr/haberler-35",
+   "url": "https://tmtf.gov.tr/haberler",
    "kind": "html",
-   "score": 51.25,
-   "item_count": 40,
-   "dated_ratio": 0.05,
-   "label": "Fikstür",
+   "score": 65.0,
+   "item_count": 30,
+   "dated_ratio": 1.0,
+   "label": "Haberler",
    "sample": [
-    "NAVEK Elit Süper Grup’ta Sezon Tamamlandı",
-    "Navek Elit Süper Lig 4. Etap Sona Erdi",
-    "Süper Lig Süper Grup 1. Etap Müsabakaları Tamamlandı"
+    "Yıldızlar Milli Takım Seçme Türkiye Şampiyonası Sona Erdi",
+    "Para Masa Tenisi Antrenör Yetiştirme Kursları",
+    "Uluslararası Hakem Sınavı, Türkiye Masa Tenisi Federasyonu Ofisinde Gerçekleştirildi."
    ]
   },
   {
-   "url": "https://tmtf.gov.tr/haberler-33",
+   "url": "https://tmtf.gov.tr/milli-takimlar",
    "kind": "html",
-   "score": 50.72727272727273,
-   "item_count": 55,
-   "dated_ratio": 0.03636363636363636,
-   "label": "SÜPER LİG",
+   "score": 62.666666666666664,
+   "item_count": 30,
+   "dated_ratio": 0.9333333333333333,
+   "label": "Millî Takımlar Millî takım haberleri ve kamplar",
    "sample": [
-    "NAVEK Elit Süper Grup’ta Sezon Tamamlandı",
-    "Navek Elit Süper Lig 4. Etap Sona Erdi",
-    "Süper Lig Elit Süper Grup 2. Etap Müsabakaları Tamamlandı"
+    "Minik - Minikaltı Milli Takım Seçme Türkiye Şampiyonası Katılım Listesi Yayınlandı",
+    "Minikler Milli Takım Seçme Ön Eleme Yarışmaları Katılım Listesi Yayınlandı",
+    "Para Masa Tenisi A Milli Takım Kampı Ankara’da Başladı"
    ]
   },
   {
-   "url": "https://tmtf.gov.tr/haberler-34",
+   "url": "https://tmtf.gov.tr/hakem",
    "kind": "html",
-   "score": 49.31578947368421,
-   "item_count": 38,
-   "dated_ratio": 0.05263157894736842,
-   "label": "Puan Durumu",
+   "score": 62.33333333333333,
+   "item_count": 30,
+   "dated_ratio": 0.9333333333333333,
+   "label": "Hakem Duyurular, görevlendirmeler, klasman ve eğitim",
    "sample": [
-    "NAVEK Elit Süper Grup’ta Sezon Tamamlandı",
-    "Navek Elit Süper Lig 4. Etap Sona Erdi",
-    "Süper Lig Süper Grup 1. Etap Müsabakaları Tamamlandı"
+    "1. Lig 1. Etap Hakem Görevlendirmesi",
+    "Onlıne Hakem Telafi Semineri Tarihi Belli Oldu",
+    "Uşak Aday Hakem Kursu Başladı"
    ]
   }
  ],
  "aticilik": [
   {
-   "url": "https://www.taf.gov.tr/tr/duyurular",
-   "kind": "html",
-   "score": 40,
-   "item_count": 12,
-   "dated_ratio": 1,
-   "label": "duyurular",
-   "sample": []
-  },
-  {
    "url": "https://www.taf.gov.tr/tr/haberler",
    "kind": "html",
-   "score": 38,
+   "score": 47.0,
    "item_count": 12,
-   "dated_ratio": 1,
-   "label": "haberler",
-   "sample": []
+   "dated_ratio": 1.0,
+   "label": "tüm haberler >",
+   "sample": [
+    "BURHAN YUSUF ÇİZMECİOĞLU U-16 - U-18 AVRUPA ŞAMPİYONASI MİLLİ TAKIM SEÇME MÜSABAKASI YARIŞMA REGLAMANI",
+    "ONLİNE ANTRENÖR GELİŞİM SEMİNERİ (14-15 KASIM 2026)",
+    "YILI ANTRENÖR UYGULAMA EĞİTİMLERİ DUYURUSU"
+   ]
+  },
+  {
+   "url": "https://www.taf.gov.tr/tr/duyurular",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "tüm duyurular >",
+   "sample": [
+    "BURHAN YUSUF ÇİZMECİOĞLU U-16 - U-18 AVRUPA ŞAMPİYONASI MİLLİ TAKIM SEÇME MÜSABAKASI YARIŞMA BAŞLAMA LİSTELERİ VE GÜNCEL YARIŞMA PROGRAMI",
+    "Havalı ve Ateşli Silahlar Türkiye Sıralaması (Ekim 2026)",
+    "Havalı ve Ateşli Silahlar Türkiye Sıralaması (Eylül 2026)"
+   ]
+  },
+  {
+   "url": "https://www.taf.gov.tr/duyurular",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "duyurular",
+   "sample": [
+    "BURHAN YUSUF ÇİZMECİOĞLU U-16 - U-18 AVRUPA ŞAMPİYONASI MİLLİ TAKIM SEÇME MÜSABAKASI YARIŞMA BAŞLAMA LİSTELERİ VE GÜNCEL YARIŞMA PROGRAMI",
+    "Havalı ve Ateşli Silahlar Türkiye Sıralaması (Ekim 2026)",
+    "Havalı ve Ateşli Silahlar Türkiye Sıralaması (Eylül 2026)"
+   ]
   }
  ],
  "bisiklet": [
@@ -409,9 +489,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Yol Bisikleti Milli Takımımız 20. Akdeniz Oyunları İçin İtalya’da",
-    "PİST BİSİKLETİ | 2026 Gençler Pist Bisikleti Dünya Şampiyonası Belçika’da",
-    "YOL BİSİKLETİ | Ordu Black Sea Classic Tamamlandı"
+    "Program ve Katılımcı Bilgileri Eklendi | Aday Hakem Kursu ve Ulusal Hakemliğe Terfi Sınavı 11-13 Aralık 2026 / Isparta",
+    "(Katılımcı Listesi Eklendi) 4.Kademe Başantrenör Yetiştirme Kursu 7-12 Aralık – Antalya/Alanya",
+    "(Katılımcı Listesi Eklendi) | 3.Kademe Kıdemli Antrenör Yetiştirme Kursu 7-12 Aralık – Antalya/Alanya (Katılımcı Listesi Eklendi)"
    ]
   },
   {
@@ -422,9 +502,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Yol Bisikleti Milli Takımımız 20. Akdeniz Oyunları İçin İtalya’da",
-    "PİST BİSİKLETİ | 2026 Gençler Pist Bisikleti Dünya Şampiyonası Belçika’da",
-    "YOL BİSİKLETİ | Ordu Black Sea Classic Tamamlandı"
+    "Program ve Katılımcı Bilgileri Eklendi | Aday Hakem Kursu ve Ulusal Hakemliğe Terfi Sınavı 11-13 Aralık 2026 / Isparta",
+    "(Katılımcı Listesi Eklendi) 4.Kademe Başantrenör Yetiştirme Kursu 7-12 Aralık – Antalya/Alanya",
+    "(Katılımcı Listesi Eklendi) | 3.Kademe Kıdemli Antrenör Yetiştirme Kursu 7-12 Aralık – Antalya/Alanya (Katılımcı Listesi Eklendi)"
    ]
   },
   {
@@ -435,50 +515,50 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Yol Bisikleti Milli Takımımız 20. Akdeniz Oyunları İçin İtalya’da",
-    "PİST BİSİKLETİ | 2026 Gençler Pist Bisikleti Dünya Şampiyonası Belçika’da",
-    "YOL BİSİKLETİ | Ordu Black Sea Classic Tamamlandı"
+    "Program ve Katılımcı Bilgileri Eklendi | Aday Hakem Kursu ve Ulusal Hakemliğe Terfi Sınavı 11-13 Aralık 2026 / Isparta",
+    "(Katılımcı Listesi Eklendi) 4.Kademe Başantrenör Yetiştirme Kursu 7-12 Aralık – Antalya/Alanya",
+    "(Katılımcı Listesi Eklendi) | 3.Kademe Kıdemli Antrenör Yetiştirme Kursu 7-12 Aralık – Antalya/Alanya (Katılımcı Listesi Eklendi)"
    ]
   }
  ],
  "taekwondo": [
   {
-   "url": "https://turkiyetaekwondofed.gov.tr/wp-json/wp/v2/posts?per_page=20&_embed",
+   "url": "https://www.turkiyetaekwondofed.gov.tr/wp-json/wp/v2/posts?per_page=20&_embed",
    "kind": "wp_json",
-   "score": 69.0,
+   "score": 70.0,
    "item_count": 20,
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Gazi Kulüpler Türkiye Taekwondo Şampiyonası (Seremoni)",
-    "2026 Gazi Türkiye Kulüpler Taekwondo Şampiyonası",
-    "Gazi Türkiye Kulüpler Taekwondo Şampiyonası (İşitme Engelli Sporcular)"
+    "Gymnasiade 2026’da 4 madalya!",
+    "Siyah Kuşak ve Dan Sınavları (2026 Aralık Dönemi)",
+    "2026 Avrupa Yıldızlar Taekwondo Şampiyonası (Rekorla Avrupa Şampiyonuyuz)"
    ]
   },
   {
-   "url": "https://turkiyetaekwondofed.gov.tr/feed/",
+   "url": "https://www.turkiyetaekwondofed.gov.tr/feed",
    "kind": "rss",
    "score": 55.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Gazi Kulüpler Türkiye Taekwondo Şampiyonası (Seremoni)",
-    "2026 Gazi Türkiye Kulüpler Taekwondo Şampiyonası",
-    "Gazi Türkiye Kulüpler Taekwondo Şampiyonası (İşitme Engelli Sporcular)"
+    "Gymnasiade 2026’da 4 madalya!",
+    "Siyah Kuşak ve Dan Sınavları (2026 Aralık Dönemi)",
+    "2026 Avrupa Yıldızlar Taekwondo Şampiyonası (Rekorla Avrupa Şampiyonuyuz)"
    ]
   },
   {
-   "url": "https://turkiyetaekwondofed.gov.tr/rss",
+   "url": "https://www.turkiyetaekwondofed.gov.tr/rss",
    "kind": "rss",
    "score": 55.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Gazi Kulüpler Türkiye Taekwondo Şampiyonası (Seremoni)",
-    "2026 Gazi Türkiye Kulüpler Taekwondo Şampiyonası",
-    "Gazi Türkiye Kulüpler Taekwondo Şampiyonası (İşitme Engelli Sporcular)"
+    "Gymnasiade 2026’da 4 madalya!",
+    "Siyah Kuşak ve Dan Sınavları (2026 Aralık Dönemi)",
+    "2026 Avrupa Yıldızlar Taekwondo Şampiyonası (Rekorla Avrupa Şampiyonuyuz)"
    ]
   }
  ],
@@ -486,44 +566,57 @@
   {
    "url": "https://www.badminton.org.tr/wp-json/wp/v2/posts?per_page=20&_embed",
    "kind": "wp_json",
-   "score": 70.0,
+   "score": 69.5,
    "item_count": 20,
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Avrupa’da İlk Maç, İlk Galibiyet",
-    "Azerbaijan Junior Open 2026 Turnuvası Sona Erdi",
-    "Milliler Dünya Şampiyonası İçin Hindistan’da"
+    "Nevşehir’de Badminton Aday Hakem Kursu Yapıldı",
+    "Samsun’da Badminton Aday Hakem Kursu Yapıldı",
+    "🇹🇷 BADMİNTON MİLLİ TAKIMIMIZ AVRUPA’NIN DEVLERİ ARASINDA! 🇹🇷"
    ]
   },
   {
-   "url": "https://www.badminton.org.tr/6-mali-genel-kurul-ve-secimli-olaganustu-genel-kurulu-kura-cekim-duyurusu/5456/",
-   "kind": "html",
-   "score": 43.333333333333336,
-   "item_count": 48,
-   "dated_ratio": 0.0,
-   "label": "Mali Genel Kurul ve Seçimli Olağanüstü Genel Kurulu Kura Çek",
+   "url": "https://www.badminton.org.tr/feed",
+   "kind": "rss",
+   "score": 54.0,
+   "item_count": 10,
+   "dated_ratio": 1.0,
+   "label": "RSS",
    "sample": [
-    "Federasyon Başkanı",
-    "Yönetim Kurulu",
-    "Denetim Kurulu"
+    "Nevşehir’de Badminton Aday Hakem Kursu Yapıldı",
+    "Samsun’da Badminton Aday Hakem Kursu Yapıldı",
+    "🇹🇷 BADMİNTON MİLLİ TAKIMIMIZ AVRUPA’NIN DEVLERİ ARASINDA! 🇹🇷"
    ]
   },
   {
-   "url": "https://www.badminton.org.tr/category/haber/",
-   "kind": "html",
-   "score": 43.333333333333336,
-   "item_count": 48,
-   "dated_ratio": 0.0,
-   "label": "HABER",
+   "url": "https://www.badminton.org.tr/rss",
+   "kind": "rss",
+   "score": 54.0,
+   "item_count": 10,
+   "dated_ratio": 1.0,
+   "label": "RSS",
    "sample": [
-    "Federasyon Başkanı",
-    "Yönetim Kurulu",
-    "Denetim Kurulu"
+    "Nevşehir’de Badminton Aday Hakem Kursu Yapıldı",
+    "Samsun’da Badminton Aday Hakem Kursu Yapıldı",
+    "🇹🇷 BADMİNTON MİLLİ TAKIMIMIZ AVRUPA’NIN DEVLERİ ARASINDA! 🇹🇷"
    ]
   }
  ],
  "binicilik": [
+  {
+   "url": "https://binicilik.org.tr/haberler",
+   "kind": "html",
+   "score": 44.0,
+   "item_count": 9,
+   "dated_ratio": 1.0,
+   "label": "Haberler",
+   "sample": [
+    "TÜRKİYE BİNİCİLİK FEDERASYONU, FEI GENEL KURULU 2026'DA TEMSİL EDİLİYOR",
+    "BİNİCİLİK EĞİTİMİNDE ULUSLARARASI UYUM: TBF, IGEQ’ya KATEGORİ 1 ÜYE OLDU!",
+    "TM2 SPONSORLUĞUNDA CUMHURİYET KUPASI & EYÜP SABRİ TUNCER SPONSORLUĞUNDA TÜRKİYE LİGİ 9. AYAK"
+   ]
+  },
   {
    "url": "https://binicilik.org.tr/duyurular",
    "kind": "html",
@@ -532,65 +625,26 @@
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
-    "18 AĞUSTOS 18 Ağustos 2026 - Salı TBF DUYURU NO: 118/2026 8. CISM DÜNYA ASKERİ OYUNLARI HAKKINDA 25 Haziran - 04 Temmuz 2027 tarihlerinde Amerika Birleşik Devletleri'nde gerçekleştirilecek 8. CISM ünya Askeri Oyunları Hakkında",
-    "18 AĞUSTOS 18 Ağustos 2026 - Salı TBF DUYURU NO: 117/2026 AT TERBİYESİ – PARA AT TERBİYESİ WORLD CHALLENGE YARIŞMALARI At Terbiyesi – Para At Terbiyesi World Challenge Yarışmaları düzenlenecektir.",
-    "14 AĞUSTOS 14 Ağustos 2026 - Cuma TBF DUYURU NO: 116/2026 BAŞKENT BİNİCİLİK KULÜBÜ KATEGORİ BELGESİ SINAVI 19 Ağustos 2026 Çarşamba günü saat 13.00 'da Başkent Binicilik Kulübü’nde kategori belgesi sınavı yapılacaktır."
+    "TBF DUYURU NO: 162/2026 PONY AT TERBİYESİ TESTLERİ GENEL KURALLARI VE KATEGORİLERE GÖRE UYGULAMA ESASLARI HAKKINDA",
+    "TBF DUYURU NO: 161/2026 ANKARA 2. KADEME ANTRENÖR UYGULAMA EĞİTİM KURSU",
+    "TBF DUYURU NO: 160/2026 GEBZE ATLI SPOR KULÜBÜ KATEGORİ BELGESİ SINAVI"
    ]
   },
   {
-   "url": "https://binicilik.org.tr/haberler",
-   "kind": "html",
-   "score": 42.0,
-   "item_count": 7,
-   "dated_ratio": 1.0,
-   "label": "Haberler",
-   "sample": [
-    "ÜÇ GÜNLÜK YARIŞMA TÜRKİYE ŞAMPİYONASI TAMAMLANDI Üç Günlük Yarışma Türkiye Şampiyonası başarı ile tamamlandı. 27 Temmuz 2026 - Pazartesi",
-    "BORUSAN OTOMOTİV SPONSORLUĞUNDA TÜRKİYE KUPASI SAHİPLERİNİ BULDU Kadın, Veteran ve Yetişkin Biniciler Türkiye Kupaları Sahiplerini Buldu. 20 Temmuz 2026 - Pazartesi",
-    "60. YIL ATATÜRK KUPASI ENGEL ATLAMA YARIŞMALARI TAMAMLANDI 60. Yıl Atatürk Kupası Engel Atlama Yarışmaları başarı ile tamamlandı. 13 Temmuz 2026 - Pazartesi"
-   ]
-  },
-  {
-   "url": "https://binicilik.org.tr/duyurular/tbf-duyuru-no-1182026-8-cism-dunya-askeri-oyunlari-hakkinda",
+   "url": "https://binicilik.org.tr/haberler/turkiye-binicilik-federasyonu-fei-genel-kurulu-2026da-temsil-ediliyor",
    "kind": "html",
    "score": 41.0,
    "item_count": 6,
    "dated_ratio": 1.0,
-   "label": "18 AĞUSTOS 18 Ağustos 2026 - Salı TBF DUYURU NO: 118/2026 8.",
+   "label": "Haberi İncele",
    "sample": [
-    "TBF DUYURU NO: 117/2026 AT TERBİYESİ – PARA AT TERBİYESİ WORLD CHALLENGE YARIŞMALARI 18 Ağustos 2026 - Salı",
-    "TBF DUYURU NO: 116/2026 BAŞKENT BİNİCİLİK KULÜBÜ KATEGORİ BELGESİ SINAVI 14 Ağustos 2026 - Cuma",
-    "TBF DUYURU NO: 115/2026 ATLI DAYANIKLILIK BALKAN ŞAMPİYONASI MİLLİ TAKIM KADROLARI BELİRLENDİ 11 Ağustos 2026 - Salı"
+    "BİNİCİLİK EĞİTİMİNDE ULUSLARARASI UYUM: TBF, IGEQ’ya KATEGORİ 1 ÜYE OLDU!",
+    "TM2 SPONSORLUĞUNDA CUMHURİYET KUPASI & EYÜP SABRİ TUNCER SPONSORLUĞUNDA TÜRKİYE LİGİ 9. AYAK",
+    "ULUSAL & ULUSLARARASI ATLI DAYANIKLILIK YARIŞMALARI"
    ]
   }
  ],
  "kano": [
-  {
-   "url": "https://kano.org.tr/duyurular",
-   "kind": "html",
-   "score": 74.91666666666667,
-   "item_count": 120,
-   "dated_ratio": 1.0,
-   "label": "Duyuru ve Etkinlikler",
-   "sample": [
-    "TUNCELİ RAFTİNG NEHİR REHBERLİĞİ SINAV SONUÇLARI",
-    "İSTANBUL - DRAGON BOT DÜMENCİ EĞİTİMİ",
-    "AKARSU SLALOM TÜRKİYE ŞAMPİYONASI YARIŞLARI TAMAMLANDI"
-   ]
-  },
-  {
-   "url": "https://kano.org.tr/Duyurular",
-   "kind": "html",
-   "score": 74.91666666666667,
-   "item_count": 120,
-   "dated_ratio": 1.0,
-   "label": "Duyurular",
-   "sample": [
-    "TUNCELİ RAFTİNG NEHİR REHBERLİĞİ SINAV SONUÇLARI",
-    "İSTANBUL - DRAGON BOT DÜMENCİ EĞİTİMİ",
-    "AKARSU SLALOM TÜRKİYE ŞAMPİYONASI YARIŞLARI TAMAMLANDI"
-   ]
-  },
   {
    "url": "https://kano.org.tr/durgunsu-kano-duyuru",
    "kind": "html",
@@ -603,46 +657,72 @@
     "DURGUNSU KANO 2022 ADAY MİLLİ TAKIM SEÇME VE DEĞERLENDİRME TESTİ",
     "DURGUNSU KANO ADAY MİLLİ TAKIM SEÇME VE DEĞERLENDİRME TESTİ"
    ]
+  },
+  {
+   "url": "https://kano.org.tr/duyurular",
+   "kind": "html",
+   "score": 74.75,
+   "item_count": 120,
+   "dated_ratio": 1.0,
+   "label": "Duyuru ve Etkinlikler",
+   "sample": [
+    "DENİZ KANOSU 1. KADEME YARDIMCI TUR LİDERLİĞİ KURSU İPTAL EDİLMİŞTİR",
+    "STAND UP PADDLE(SUP) 1. KADEME YARDIMCI ANTRENÖR KURSU UYGULAMA EĞİTİMİ SINAV SONUÇLARI",
+    "ANTALYA AKARSU SLALOM 4. KADEME BAŞANTRENÖR YETİŞTİRME KURSU"
+   ]
+  },
+  {
+   "url": "https://kano.org.tr/Duyurular",
+   "kind": "html",
+   "score": 74.75,
+   "item_count": 120,
+   "dated_ratio": 1.0,
+   "label": "Duyurular",
+   "sample": [
+    "DENİZ KANOSU 1. KADEME YARDIMCI TUR LİDERLİĞİ KURSU İPTAL EDİLMİŞTİR",
+    "STAND UP PADDLE(SUP) 1. KADEME YARDIMCI ANTRENÖR KURSU UYGULAMA EĞİTİMİ SINAV SONUÇLARI",
+    "ANTALYA AKARSU SLALOM 4. KADEME BAŞANTRENÖR YETİŞTİRME KURSU"
+   ]
   }
  ],
  "eskrim": [
   {
-   "url": "https://www.eskrim.org.tr/odeme-islemleri-hakkinda-onemli-duyuru-2455.html",
+   "url": "https://www.eskrim.org.tr/2026-2027-sezonu-sem-duyurusu-2648.html",
    "kind": "html",
-   "score": 66.6875,
-   "item_count": 32,
-   "dated_ratio": 1.0,
-   "label": "» ÖDEME İŞLEMLERİ HAKKINDA ÖNEMLİ DUYURU!",
+   "score": 56.707317073170735,
+   "item_count": 41,
+   "dated_ratio": 0.2682926829268293,
+   "label": "» 2026 - 2027 Sezonu Sem Duyurusu",
    "sample": [
-    "» U10 - U12 - U14 Kılıç Federasyon Kupası Talimatı - 16 - 18 Ekim 2026 Samsun",
-    "» U10 - U12 - U14 Flöre Federasyon Kupası Talimatı - 23 - 25 Ekim 2026 Şanlıurfa",
-    "» Veteranlar V1-V2-V3 Epe, Flöre ve Kılıç Türkiye Şampiyonası - 20 Eylül 2026 İstanbul"
+    "» Türkiye Eskrim Federasyonu Başkanlığı 10. Mali Genel Kurul Divan Tutanağı",
+    "» 10. Olağan Mali Genel Kurul",
+    "» Eskrim Federasyonu 10 . Mali Genel Kurul Kesin Delege Listesi - YT 18 Eylül 2026"
    ]
   },
   {
-   "url": "https://www.eskrim.org.tr/2026-yili-vize-islemleri-icin-tesis-yeterlilik-belgesi-duyurusu-2425.html",
+   "url": "https://www.eskrim.org.tr/sporda-koruma-safeguarding-hakkinda-duyuru-2621.html",
    "kind": "html",
-   "score": 66.6875,
-   "item_count": 32,
-   "dated_ratio": 1.0,
-   "label": "» 2026 Yılı Vize İşlemleri İçin Tesis Yeterlilik Belgesi Duy",
+   "score": 56.707317073170735,
+   "item_count": 41,
+   "dated_ratio": 0.2682926829268293,
+   "label": "» Sporda Koruma / Safeguarding Hakkında Duyuru",
    "sample": [
-    "» U10 - U12 - U14 Kılıç Federasyon Kupası Talimatı - 16 - 18 Ekim 2026 Samsun",
-    "» U10 - U12 - U14 Flöre Federasyon Kupası Talimatı - 23 - 25 Ekim 2026 Şanlıurfa",
-    "» Veteranlar V1-V2-V3 Epe, Flöre ve Kılıç Türkiye Şampiyonası - 20 Eylül 2026 İstanbul"
+    "» Türkiye Eskrim Federasyonu Başkanlığı 10. Mali Genel Kurul Divan Tutanağı",
+    "» 10. Olağan Mali Genel Kurul",
+    "» Eskrim Federasyonu 10 . Mali Genel Kurul Kesin Delege Listesi - YT 18 Eylül 2026"
    ]
   },
   {
-   "url": "https://www.eskrim.org.tr/antrenor-akreditasyon-karti-duyurusu-2275.html",
+   "url": "https://www.eskrim.org.tr/2026-yili-antrenor-vize-duyurusu-ve-basvuru-rehberi-hk-2611.html",
    "kind": "html",
-   "score": 66.6875,
-   "item_count": 32,
-   "dated_ratio": 1.0,
-   "label": "» Antrenör Akreditasyon Kartı Duyurusu",
+   "score": 56.707317073170735,
+   "item_count": 41,
+   "dated_ratio": 0.2682926829268293,
+   "label": "» 2026 Yılı Antrenör Vize Duyurusu ve Başvuru Rehberi Hk.",
    "sample": [
-    "» U10 - U12 - U14 Kılıç Federasyon Kupası Talimatı - 16 - 18 Ekim 2026 Samsun",
-    "» U10 - U12 - U14 Flöre Federasyon Kupası Talimatı - 23 - 25 Ekim 2026 Şanlıurfa",
-    "» Veteranlar V1-V2-V3 Epe, Flöre ve Kılıç Türkiye Şampiyonası - 20 Eylül 2026 İstanbul"
+    "» Türkiye Eskrim Federasyonu Başkanlığı 10. Mali Genel Kurul Divan Tutanağı",
+    "» 10. Olağan Mali Genel Kurul",
+    "» Eskrim Federasyonu 10 . Mali Genel Kurul Kesin Delege Listesi - YT 18 Eylül 2026"
    ]
   }
  ],
@@ -655,9 +735,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "8. Mali Genel Kurul Duyurusu",
-    "U15 & U18 Okçuluk Ligi 2026 – 2027 Sezonu Katılım Esasları, Yarışma Takvimi ve Uygulama Kuralları Duyurusu",
-    "Milli Sporcularımızdan Ahmet Kütahyalı’yı Kaybettik"
+    "2026 Yılı Antrenör Gelişim Semineri",
+    "2027 Faaliyet Programları Duyurusu",
+    "2027 Yılı Tescil, Vize ve Kayıt Ücretleri"
    ]
   },
   {
@@ -668,50 +748,50 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "Milli Sporcularımızdan Ahmet Kütahyalı’yı Kaybettik",
-    "Hüseyin Topbaş, Bezmiâlem Vakıf Üniversitesi Mütevelli Heyet Başkanlığına Seçildi",
-    "2026 Yeşilay Açık Hava Türkiye Şampiyonası (TSP3) Reglaman Duyurusu"
+    "Milli Takım Kampımıza Ziyaret",
+    "Paralimpik Oyunları Sporcu Havuzu ve Para Okçuluk Milli Takım Seçme Yarışması Başlıyor",
+    "Kasım Öğretmenler Günü Kutlu Olsun"
    ]
   },
   {
    "url": "https://www.okculuk.org.tr/category/duyurular/",
    "kind": "html",
-   "score": 64.0,
+   "score": 65.0,
    "item_count": 30,
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
-    "U15 & U18 Okçuluk Ligi 2026 – 2027 Sezonu Katılım Esasları, Yarışma Takvimi...",
-    "2026 Yeşilay Açık Hava Türkiye Şampiyonası (TSP3) Reglaman Duyurusu",
-    "2026 Para Okçuluk Türkiye Şampiyonası (TSP-3) Reglaman Duyurusu"
+    "Faaliyet Programları Duyurusu",
+    "Yılı Tescil, Vize ve Kayıt Ücretleri",
+    "Para Okçuluk Milli Takım Seçmesi Program Değişikliği"
    ]
   }
  ],
  "yelken": [
   {
-   "url": "https://www.tyf.org.tr/duyurular/",
+   "url": "https://tyf.org.tr/duyurular/",
    "kind": "html",
    "score": 35.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
-    "19 Ağustos 2026",
-    "19 Ağustos 2026",
-    "19 Ağustos 2026"
+    "Aralık 2026",
+    "Aralık 2026",
+    "Aralık 2026"
    ]
   },
   {
-   "url": "https://www.tyf.org.tr/haberler/",
+   "url": "https://tyf.org.tr/haberler/",
    "kind": "html",
    "score": 35.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "19 Ağustos 2026",
-    "18 Ağustos 2026",
-    "18 Ağustos 2026"
+    "Aralık 2026",
+    "Aralık 2026",
+    "Aralık 2026"
    ]
   },
   {
@@ -722,9 +802,9 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "25 Temmuz 2024",
-    "12 Haziran 2024",
-    "12 Haziran 2024"
+    "Temmuz 2024",
+    "Haziran 2024",
+    "Haziran 2024"
    ]
   }
  ],
@@ -737,9 +817,9 @@
    "dated_ratio": 1.0,
    "label": "duyurular",
    "sample": [
-    "Oral-B Uluslararası Boğaziçi Triatlonu Koordinasyon toplantısı yapıldı",
-    "2026 SEM Gelişim Kampı Başlıyor",
-    "Eğirdir Triatlonu Koordinasyon Toplantısı yapıldı"
+    "TTF 5. Olağan Mali Genel Kurulu gerçekleştirildi",
+    "TOHM ve SEM Triatlon Testi 31 Ekim 2026’da Balıkesir’de Düzenlenecek",
+    "Alanya Triatlonu fotoğraf arşivi"
    ]
   },
   {
@@ -750,9 +830,9 @@
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
-    "2026 Uluslararası Oral-B Boğaziçi Triatlonu fotoğraf arşivi",
-    "2026 Mudanya Triatlonu için kayıtlar başladı",
-    "Oral-B Boğaziçi Triatlonu Takım Listesi"
+    "Konya'da 1. Kademe Yardımcı Antrenör Kursu",
+    "Bölgesel Lig Finali fotoğraf arşivi",
+    "SPORCU EĞİTİM MERKEZLERİ VE TÜRKİYE OLİMPİK HAZIRLIK MERKEZLERİ SPORCU ALIMI DUYURUSU"
    ]
   },
   {
@@ -763,50 +843,50 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "Oral-B Uluslararası Boğaziçi Triatlonu Koordinasyon toplantısı yapıldı",
-    "Eğirdir Triatlonu Koordinasyon Toplantısı yapıldı",
-    "Türkiye'de hyathlon çalışmaları kararlılıkla sürüyor"
+    "Avrupa triatlonuna yön verenler Belçika'da buluştu",
+    "HYBRID RACING - HYATHLON VE BENZERİ HİBRİT SPOR YARIŞMALARININ TÜRKİYE’DEKİ YETKİ VE SORUMLULUKLARI HAKKINDA",
+    "TTF 5. Olağan Mali Genel Kurulu gerçekleştirildi"
    ]
   }
  ],
  "buzpateni": [
   {
-   "url": "https://buzpateni.org.tr/haber-detay/junior-grand-prix-secme-yarismasi-ankara-13",
+   "url": "https://buzpateni.org.tr/haber-detay/artistik-buz-pateni-test-yarismasi-130647585",
    "kind": "html",
-   "score": 51.07182320441989,
-   "item_count": 905,
-   "dated_ratio": 0.057458563535911604,
-   "label": "Junior Grand Prix Seçme Yarışması / ANKA...",
+   "score": 51.0589519650655,
+   "item_count": 916,
+   "dated_ratio": 0.056768558951965066,
+   "label": "ARTİSTİK BUZ PATENİ TEST YARIŞMASI",
    "sample": [
-    "2026 - 2027 Sezonu Artistik Buz Pateni Hakem Vize ...",
-    "ARTİSTİK BUZ PATENİ (TEKLER) BRANŞI JUNIOR GRAND P...",
-    "ARTİSTİK BUZ PATENİ (TEKLER) BRANŞI JUNIOR GRAND P..."
+    "Artistik Buz Pateni 1. Bölge Yarışması / Gebze...",
+    "Artistik Buz Pateni Gül ANAR Büyükler Türkiye Şamp...",
+    "Artistik Buz Pateni 10 Kasım Atatürk'ü Anma 1.Bölg..."
    ]
   },
   {
-   "url": "https://buzpateni.org.tr/haber-detay/2026-2027-sezonu-hakem-vize-semineri-13-null",
+   "url": "https://buzpateni.org.tr/haber-detay/artistik-buz-pateni-1-bolge-yarismasi-gebze-414105",
    "kind": "html",
-   "score": 51.07182320441989,
-   "item_count": 905,
-   "dated_ratio": 0.057458563535911604,
-   "label": "2026 - 2027 Sezonu Artistik Buz Pateni H...",
+   "score": 51.0589519650655,
+   "item_count": 916,
+   "dated_ratio": 0.056768558951965066,
+   "label": "Artistik Buz Pateni 1. Bölge Yarışması /...",
    "sample": [
-    "Junior Grand Prix Seçme Yarışması / ANKARA",
-    "ARTİSTİK BUZ PATENİ (TEKLER) BRANŞI JUNIOR GRAND P...",
-    "ARTİSTİK BUZ PATENİ (TEKLER) BRANŞI JUNIOR GRAND P..."
+    "ARTİSTİK BUZ PATENİ TEST YARIŞMASI",
+    "Artistik Buz Pateni Gül ANAR Büyükler Türkiye Şamp...",
+    "Artistik Buz Pateni 10 Kasım Atatürk'ü Anma 1.Bölg..."
    ]
   },
   {
-   "url": "https://buzpateni.org.tr/haber-detay/artistik-buz-pateni-tekler-bransi-junior-grand-prix-junior-bayan-junior-bay-secme-yarismasi-135648745615",
+   "url": "https://buzpateni.org.tr/haber-detay/senkronize-buz-pateni-uludag-kupasi-yarisma--12",
    "kind": "html",
-   "score": 51.07182320441989,
-   "item_count": 905,
-   "dated_ratio": 0.057458563535911604,
-   "label": "ARTİSTİK BUZ PATENİ (TEKLER) BRANŞI JUNI...",
+   "score": 50.5,
+   "item_count": 100,
+   "dated_ratio": 0.02,
+   "label": "Senkronize Buz Pateni Uludağ Kupası Yarı...",
    "sample": [
-    "Junior Grand Prix Seçme Yarışması / ANKARA",
-    "2026 - 2027 Sezonu Artistik Buz Pateni Hakem Vize ...",
-    "ARTİSTİK BUZ PATENİ (TEKLER) BRANŞI JUNIOR GRAND P..."
+    "Senkronize Buz Pateni Türkiye Şampiyonası",
+    "Senkronize Buz Pateni Antrenör Gelişim Semineri ve...",
+    "SENKRONİZE BUZ PATENİ ULUDAĞ KUPASI"
    ]
   }
  ],
@@ -819,9 +899,9 @@
    "dated_ratio": 1.0,
    "label": "Haberler (render)",
    "sample": [
-    "Haber Ankara 3.Kademe Kursu Ders Programı Haber 04.08.2026",
-    "Haber 3. Kademe Antrenör Kursu Ankara'da Açılıyor! Haber 30.07.2026",
-    "Duyuru Kademe Kursları Ders Programları! Duyuru 27.06.2026"
+    "Haber 18 Yaş Altı Erkek Milli Takım - ORHIS Silk Road 2026 Hazırlık Maçları Kadrosu HABER 13.11.2026",
+    "Kurs Aday Hakem Kursları ve Telafi Seminerleri KURS 06.11.2026",
+    "Haber 2026–2027 TBHF Erkekler Süper Ligi Fikstürü Açıklandı HABER 30.10.2026"
    ]
   },
   {
@@ -832,9 +912,9 @@
    "dated_ratio": 1.0,
    "label": "ana sayfa (render)",
    "sample": [
-    "Haber Ankara 3.Kademe Kursu Ders Programı Haber 04.08.2026",
-    "Haber 3. Kademe Antrenör Kursu Ankara'da Açılıyor! Haber 30.07.2026",
-    "Duyuru Kademe Kursları Ders Programları! Duyuru 27.06.2026"
+    "Haber 18 Yaş Altı Erkek Milli Takım - ORHIS Silk Road 2026 Hazırlık Maçları Kadrosu HABER 13.11.2026",
+    "Haber 2026–2027 TBHF Erkekler Süper Ligi Fikstürü Açıklandı HABER 30.10.2026",
+    "Haber Kadın Milli Takımı Hazırlık Kampı Aday Kadrosu HABER 20.10.2026"
    ]
   }
  ],
@@ -862,9 +942,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "6. Mali Genel Kurul",
-    "Sporcu Sağlık Raporları Yönetmeliği, 11 Ağustos 2026 tarihli ve 33337 sayılı Resmî Gazete’de yayımlanarak yürürlüğe girmiştir.",
-    "2026 Yılı Türk Dünyası Turizm Başkenti Ankara Teknik Destek Programı’nda ilk imzalar atıldı"
+    "SEM CİMNASTİK SPOR DALI ALIM BAŞVURULARI BAŞLIYOR",
+    "Antrenör Gelişim Semineri Programları",
+    "2027 Yılı Antrenör ve Hakem Vize Seminerleri"
    ]
   },
   {
@@ -875,9 +955,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Sporcu Sağlık Raporları Yönetmeliği, 11 Ağustos 2026 tarihli ve 33337 sayılı Resmî Gazete’de yayımlanarak yürürlüğe girmiştir.",
-    "2026 Yılı Türk Dünyası Turizm Başkenti Ankara Teknik Destek Programı’nda ilk imzalar atıldı",
-    "İstanbul’da düzenlenen Aerobik Cimnastik Küçükler 15 Temmuz Demokrasi̇ ve Mi̇lli̇ Bi̇rli̇k Kupası sona erdi"
+    "SEM CİMNASTİK SPOR DALI ALIM BAŞVURULARI BAŞLIYOR",
+    "Antrenör Gelişim Semineri Programları",
+    "2027 Yılı Antrenör ve Hakem Vize Seminerleri"
    ]
   },
   {
@@ -888,9 +968,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Sporcu Sağlık Raporları Yönetmeliği, 11 Ağustos 2026 tarihli ve 33337 sayılı Resmî Gazete’de yayımlanarak yürürlüğe girmiştir.",
-    "2026 Yılı Türk Dünyası Turizm Başkenti Ankara Teknik Destek Programı’nda ilk imzalar atıldı",
-    "İstanbul’da düzenlenen Aerobik Cimnastik Küçükler 15 Temmuz Demokrasi̇ ve Mi̇lli̇ Bi̇rli̇k Kupası sona erdi"
+    "SEM CİMNASTİK SPOR DALI ALIM BAŞVURULARI BAŞLIYOR",
+    "Antrenör Gelişim Semineri Programları",
+    "2027 Yılı Antrenör ve Hakem Vize Seminerleri"
    ]
   }
  ],
@@ -903,9 +983,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Triathle Ulusal Sıralama 2 – Masterlar Ulusal Sıralama 2 ve Spor Toto Türkiye Şampiyonası Hk.",
-    "30 Ağustos Zafer Bayramı Lazer Run Yarışması – Adıyaman Hk.",
-    "Yeşilay Tetratlon Türkiye Şampiyonası Sporcu Kontrol Listesi"
+    "2027 Milli Takım Seçme Kriterleri Hk.",
+    "2027 Taslak Faaliyet Programı Hk.",
+    "Antrenör Gelişim Semineri Duyurusu"
    ]
   },
   {
@@ -916,9 +996,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Triathle Ulusal Sıralama 2 – Masterlar Ulusal Sıralama 2 ve Spor Toto Türkiye Şampiyonası Hk.",
-    "30 Ağustos Zafer Bayramı Lazer Run Yarışması – Adıyaman Hk.",
-    "Yeşilay Tetratlon Türkiye Şampiyonası Sporcu Kontrol Listesi"
+    "2027 Milli Takım Seçme Kriterleri Hk.",
+    "2027 Taslak Faaliyet Programı Hk.",
+    "Antrenör Gelişim Semineri Duyurusu"
    ]
   },
   {
@@ -929,50 +1009,50 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Triathle Ulusal Sıralama 2 – Masterlar Ulusal Sıralama 2 ve Spor Toto Türkiye Şampiyonası Hk.",
-    "30 Ağustos Zafer Bayramı Lazer Run Yarışması – Adıyaman Hk.",
-    "Yeşilay Tetratlon Türkiye Şampiyonası Sporcu Kontrol Listesi"
+    "2027 Milli Takım Seçme Kriterleri Hk.",
+    "2027 Taslak Faaliyet Programı Hk.",
+    "Antrenör Gelişim Semineri Duyurusu"
    ]
   }
  ],
  "kayak": [
   {
-   "url": "https://tkf.org.tr/wp-json/wp/v2/posts?per_page=20&_embed",
-   "kind": "wp_json",
-   "score": 69.5,
-   "item_count": 20,
+   "url": "https://tkf.org.tr/tr/duyurular",
+   "kind": "html",
+   "score": 59.0,
+   "item_count": 24,
    "dated_ratio": 1.0,
-   "label": "WordPress REST",
+   "label": "Duyurular",
    "sample": [
-    "Millî Savunma Bakanlığı Kara, Deniz ve Hava Kuvvetleri Komutanlıklarına 2026 Yılı (2026-2 Dönem) Sporcu Branşı Sözleşmeli Er Temini Başvuruları Başlamıştır.",
-    "ANALİG TEKERLEKLİ KAYAK TÜRKİYE ŞAMPİYONASI",
-    "ANALİG TEKERLEKLİ KAYAK TÜRKİYE ŞAMPİYONASI GÖREVLİ LİSTESİ"
+    "May 2025 Kayakla Atlama Milli Takımı Yaz Kampını Slovenya'da Gerçekleştirecek",
+    "May 2025 ALP DİSİPLİNİ PERFORMANS ÖLÇÜM TEST KAMPI BAŞLADI",
+    "Haz 2025 Türkiye Kayak Federasyonu’ndan Kayseri Ziyareti."
    ]
   },
   {
-   "url": "https://tkf.org.tr/feed/",
-   "kind": "rss",
-   "score": 54.0,
-   "item_count": 10,
+   "url": "https://tkf.org.tr/tr/duyurular#foto-galeri",
+   "kind": "html",
+   "score": 59.0,
+   "item_count": 24,
    "dated_ratio": 1.0,
-   "label": "RSS",
+   "label": "Foto Galeri ›",
    "sample": [
-    "Millî Savunma Bakanlığı Kara, Deniz ve Hava Kuvvetleri Komutanlıklarına 2026 Yılı (2026-2 Dönem) Sporcu Branşı Sözleşmeli Er Temini Başvuruları Başlamıştır.",
-    "ANALİG TEKERLEKLİ KAYAK TÜRKİYE ŞAMPİYONASI",
-    "ANALİG TEKERLEKLİ KAYAK TÜRKİYE ŞAMPİYONASI GÖREVLİ LİSTESİ"
+    "May 2025 Kayakla Atlama Milli Takımı Yaz Kampını Slovenya'da Gerçekleştirecek",
+    "May 2025 ALP DİSİPLİNİ PERFORMANS ÖLÇÜM TEST KAMPI BAŞLADI",
+    "Haz 2025 Türkiye Kayak Federasyonu’ndan Kayseri Ziyareti."
    ]
   },
   {
-   "url": "https://tkf.org.tr/rss",
-   "kind": "rss",
-   "score": 54.0,
-   "item_count": 10,
+   "url": "https://tkf.org.tr/tr/duyurular/kategori/kamp-duyurulari",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
    "dated_ratio": 1.0,
-   "label": "RSS",
+   "label": "Kamp Duyuruları ›",
    "sample": [
-    "Millî Savunma Bakanlığı Kara, Deniz ve Hava Kuvvetleri Komutanlıklarına 2026 Yılı (2026-2 Dönem) Sporcu Branşı Sözleşmeli Er Temini Başvuruları Başlamıştır.",
-    "ANALİG TEKERLEKLİ KAYAK TÜRKİYE ŞAMPİYONASI",
-    "ANALİG TEKERLEKLİ KAYAK TÜRKİYE ŞAMPİYONASI GÖREVLİ LİSTESİ"
+    "Biathlon Milli Takım Büyükler ve TOHM–EYOF IBU Bölgesel Yarışması Seçme Kampı",
+    "Biathlon Kar Üstü Gelişim Kampı",
+    "Biathlon Milli Takım Büyükler ve TOHM-EYOF Hazırlık Kampı"
    ]
   }
  ],
@@ -980,31 +1060,31 @@
   {
    "url": "https://tgf.org.tr/tr/duyurular/?yil=2026",
    "kind": "html",
-   "score": 51.33333333333333,
-   "item_count": 33,
-   "dated_ratio": 0.3333333333333333,
+   "score": 55.0,
+   "item_count": 48,
+   "dated_ratio": 0.20833333333333334,
    "label": "Duyurular",
    "sample": [
-    "20. Turkish Amateur Open 2026",
-    "Katılmaya Hak Kazanan Oyuncu İsim Listesi-2026 TGF Türkiye 18 Yaş Altı Şampiyonası (Gençler)",
-    "Yedek Liste-2026 TGF Türkiye 18 Yaş Altı Şampiyonası (Gençler)"
+    "2-6 Aralık 2026 2. Kademe Temel Antrenör Yetiştirme Kursu Katılımcı Listesi",
+    "10. Mali Genel Kurulu Duyurusu (Divan Kurulu Tutanağı)",
+    "TGF 10 Kasım Atatürk'ü Anma Günü Turnuvası Talimatı"
    ]
   },
   {
    "url": "https://tgf.org.tr/tr/haberler/?yil=2026",
    "kind": "html",
-   "score": 49.6,
+   "score": 50.0,
    "item_count": 50,
    "dated_ratio": 0.0,
    "label": "Haberler",
    "sample": [
-    "Milli Golfçümüz Deniz Sapmaz, 2026 Slovakya Kadınlar Golf Açık Turnuvası’nda Ülkemizi Temsil Edecek",
-    "Milli Golfçümüz Rüzgar Turgun, R&A 18 Yaş Altı Erkekler Amatör Şampiyonası’nda Ülkemizi Temsil Edecek",
-    "Milli Golfçümüz Ada Narin, R&A 18 Yaş Altı Kızlar Amatör Şampiyonası’nda Ülkemizi Temsil Edecek"
+    "TGF Türkiye Kulüpler Arası Golf Turu B Kategorisi 4. Ayak Müsabakası Sona Erdi",
+    "TGF Türkiye Kulüpler Arası Golf Turu B Kategorisi Şampiyonu Kemer Golf Kulübü Oldu",
+    "Milli Golfçümüz Mehmet Kazan'dan 2026 EDGA Tour Algarve Açık Turnuvası'nda Gururlandıran Başarı"
    ]
   },
   {
-   "url": "https://tgf.org.tr/tr/haber/milli-golfcumuz-deniz-sapmaz-2026-slovakya-kadinlar-golf-acik-turnuvasi%E2%80%99nda-ulkemizi-temsil-edecek",
+   "url": "https://tgf.org.tr/tr/haber/milli-golfcumuz-mehmet-kazandan-2026-edga-tour-algarve-acik-turnuvasinda-gururlandiran-basari",
    "kind": "html",
    "score": 35.57142857142857,
    "item_count": 35,
@@ -1026,22 +1106,9 @@
    "dated_ratio": 1.0,
    "label": "Tümü",
    "sample": [
-    "İzmir'de 2. Kademe Bocce Temel Antrenör Uygulama Eğitimi Yapılacak.",
-    "İzmir'de 1. Kademe Bocce Yardımcı Antrenör Uygulama Eğitimi Yapılacak.",
-    "İzmir'de Boccia Aday Hakem Yetiştirme Kursu Yapılacak."
-   ]
-  },
-  {
-   "url": "https://tbbdf.org.tr/bocce",
-   "kind": "html",
-   "score": 65.0,
-   "item_count": 30,
-   "dated_ratio": 1.0,
-   "label": "Bocce Haberleri",
-   "sample": [
-    "Uluslararası Çim Topu Turnuvası (LION CITY CUP) başarıyla tamamlandı.",
-    "Türkiye Bocce (Volo) Şampiyonası Ümitler Kadın-Erkek ve Büyükler Kadın-Erkek Yer Oyunları Müsabakaları Tamamlandı.",
-    "Türkiye Bocce (Volo) Şampiyonası Tamamlandı."
+    "İstanbul'da Bocce Aday Hakem Yetiştirme Kursu yapılacak.",
+    "İstanbul'da 1. Kademe Bowling Yardımcı Antrenör Uygulama Eğitimi Yapılacak.",
+    "Türkiye Bocce Raffa İkinci Ligi 2. Etap Müsabakaları Yapılacak (Güncellendi)"
    ]
   },
   {
@@ -1052,50 +1119,63 @@
    "dated_ratio": 1.0,
    "label": "Dart Haberleri",
    "sample": [
-    "35. WDF Avrupa Gençler Dart Kupası başarıyla tamamlandı.",
-    "Avrupa Elektronik Dart Şampiyonasında Milli Takımımızdan Büyük Başarı",
-    "Şehit Eren Bülbül Türkiye Dart Şampiyonası Sıralama Turları 6. Ayak Müsabakaları ve Ustalar Turnuvası Yapıldı."
+    "Şehit Eren Bülbül Türkiye Dart Şampiyonası Sıralama Turları 2. Ayak Müsabakaları Tamamlandı.",
+    "Şehit Eren Bülbül Türkiye Dart Şampiyonası Sıralama Turları 1. Ayak Müsabakaları sona erdi.",
+    "35. WDF Avrupa Gençler Dart Kupası başarıyla tamamlandı."
+   ]
+  },
+  {
+   "url": "https://tbbdf.org.tr/Duyurular",
+   "kind": "html",
+   "score": 65.0,
+   "item_count": 30,
+   "dated_ratio": 1.0,
+   "label": "Duyurular",
+   "sample": [
+    "İstanbul'da Bocce Aday Hakem Yetiştirme Kursu yapılacak.",
+    "İstanbul'da 1. Kademe Bowling Yardımcı Antrenör Uygulama Eğitimi Yapılacak.",
+    "Türkiye Bocce Raffa İkinci Ligi 2. Etap Müsabakaları Yapılacak (Güncellendi)"
    ]
   }
  ],
  "satranc": [
   {
-   "url": "https://www.tsf.org.tr/federasyon/duyurular",
+   "url": "https://www.tsf.org.tr/duyurular?kurul=egitim-kurulu",
    "kind": "html",
-   "score": 44.31372549019608,
-   "item_count": 51,
-   "dated_ratio": 0.0,
-   "label": "Duyurular",
+   "score": 54.5,
+   "item_count": 20,
+   "dated_ratio": 1.0,
+   "label": "Antrenörlük",
    "sample": [
-    "Vizyon ve Misyon",
-    "Stratejik Plan",
-    "Yönetim Kurulu"
+    "Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi",
+    "Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme",
+    "SPORCU LİSANS VE VİZE İŞLEMLERİNE İLİŞKİN DEĞİŞİKLİKLER İLE HAKEM, ANTRENÖR VE KULÜP VİZE ÜCRETLERİNE İLİŞKİN BİLGİLENDİRME"
    ]
   },
   {
-   "url": "https://www.tsf.org.tr/federasyon/duyurular/18761-uluslararasi-turnuvalara-katilim-kriterleri-hakkinda-duyuru",
+   "url": "https://www.tsf.org.tr/duyurular",
    "kind": "html",
-   "score": 44.31372549019608,
-   "item_count": 51,
-   "dated_ratio": 0.0,
-   "label": "Uluslararası Turnuvalara Katılım Kriterleri…",
+   "score": 54.5,
+   "item_count": 20,
+   "dated_ratio": 1.0,
+   "label": "Tüm duyurular",
    "sample": [
-    "Vizyon ve Misyon",
-    "Stratejik Plan",
-    "Yönetim Kurulu"
+    "Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi",
+    "Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme",
+    "SPORCU LİSANS VE VİZE İŞLEMLERİNE İLİŞKİN DEĞİŞİKLİKLER İLE HAKEM, ANTRENÖR VE KULÜP VİZE ÜCRETLERİNE İLİŞKİN BİLGİLENDİRME"
    ]
   },
   {
-   "url": "https://www.tsf.org.tr/federasyon/duyurular/17916-guncelleme-sporcu-lisans-tescil-ve-vize-islemleri-hakkinda",
+   "url": "https://www.tsf.org.tr/haberler",
    "kind": "html",
-   "score": 44.31372549019608,
-   "item_count": 51,
-   "dated_ratio": 0.0,
-   "label": "Güncelleme - Sporcu Lisans Tescil…",
+   "score": 44.0,
+   "item_count": 9,
+   "dated_ratio": 1.0,
+   "label": "Tüm haberler",
    "sample": [
-    "Vizyon ve Misyon",
-    "Stratejik Plan",
-    "Yönetim Kurulu"
+    "Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!",
+    "Fatma Nisa Çelik WCM Oldu!",
+    "Türkiye Satranç Şampiyonası Gaziantep'te Başladı"
    ]
   }
  ],
@@ -1103,122 +1183,122 @@
   {
    "url": "https://www.bilardo.org.tr/haberler.html",
    "kind": "html",
-   "score": 59.0,
+   "score": 58.583333333333336,
    "item_count": 24,
    "dated_ratio": 1.0,
    "label": "HABERLER",
    "sample": [
-    "2026 ARALIK AYI TÜRKİYE ŞAMPİYONASI KIRŞEHİR Haber Tarihi: 18 August 2026",
-    "Türkiye Bilardo Federasyonu 2026 Ağustos - Aralık Ayı Faaliyet Takvimi Ankara Haber Tarihi: 18 August 2026",
-    "ARTİSTİK BİLARDO 1. ETAP 2026 Yılı Artistik Bilardo Türkiye Şampiyonası 1. Etap başvuruları açılmıştır. Haber Tarihi: 10 August 2026"
-   ]
-  },
-  {
-   "url": "https://www.bilardo.org.tr/haberler/kurs-ve-seminer-haberleri",
-   "kind": "html",
-   "score": 59.0,
-   "item_count": 24,
-   "dated_ratio": 1.0,
-   "label": "Kurs ve Seminer Haberleri",
-   "sample": [
-    "3. KADEME VE 4. KADEME ANTRENÖR YETİŞTİRME KURSLARI BAŞLIYOR! Gölbaşı/ANKARA Haber Tarihi: 24 June 2026",
-    "ANTRENÖR TEMEL EĞİTİM 2026/2 DÖNEMİ 2026/2 DÖNEMİ Haber Tarihi: 11 May 2026",
-    "Antrenör Meslek Standartları Kamuoyu Görüşüne Açılıyor! Ankara Haber Tarihi: 03 April 2026"
+    "yılı Artistik Bilardo Genel Klasmanı belli oldu.",
+    "​ 2026 Yılı 3 Bant Bilardo Türkiye Şampiyonası Final Etabı Tamamlandı!",
+    "2026 3 Bant C Kategorisi Final Etabı"
    ]
   },
   {
    "url": "https://www.bilardo.org.tr/haberler/resmi-turnuva-haberleri",
    "kind": "html",
-   "score": 59.0,
+   "score": 58.583333333333336,
    "item_count": 24,
    "dated_ratio": 1.0,
    "label": "Resmi Turnuva Haberleri",
    "sample": [
-    "2026 ARALIK AYI TÜRKİYE ŞAMPİYONASI KIRŞEHİR Haber Tarihi: 18 August 2026",
-    "ARTİSTİK BİLARDO 1. ETAP 2026 Yılı Artistik Bilardo Türkiye Şampiyonası 1. Etap başvuruları açılmıştır. Haber Tarihi: 10 August 2026",
-    "GENÇ MİLLİ TAKIMIMIZDAN AVRUPA’DA ÇİFTE MADALYA! YUNANİSTAN Haber Tarihi: 10 August 2026"
+    "yılı Artistik Bilardo Genel Klasmanı belli oldu.",
+    "​ 2026 Yılı 3 Bant Bilardo Türkiye Şampiyonası Final Etabı Tamamlandı!",
+    "2026 3 Bant C Kategorisi Final Etabı"
+   ]
+  },
+  {
+   "url": "https://www.bilardo.org.tr/haberler/uluslararasi-turnuva-haberleri",
+   "kind": "html",
+   "score": 58.583333333333336,
+   "item_count": 24,
+   "dated_ratio": 1.0,
+   "label": "Uluslararası Turnuva Haberleri",
+   "sample": [
+    "1. KADEME VE 2. KADEME ANTRENÖR YETİŞTİRME KURSLARI BAŞLIYOR!",
+    "Kadın Milli Takımımız Avrupa Şampiyonası’nı Gümüş Madalya ile Tamamladı!",
+    "Tayfun Taşdemir’den Avrupa Şampiyonası’nda Bronz Madalya"
    ]
   }
  ],
  "halter": [
   {
-   "url": "https://halter.gov.tr/?rest_route=/wp/v2/posts&per_page=20",
+   "url": "https://www.halter.gov.tr/wp-json/wp/v2/posts?per_page=20&_embed",
    "kind": "wp_json",
-   "score": 69.5,
+   "score": 68.0,
    "item_count": 20,
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Milli Sporcularımız Priştine’de Avrupa Şampiyonası İçin Podyuma Çıkacak",
-    "KURS DUYURUSU",
-    "Milli Takımlarımıza Moral Ziyareti…"
+    "BALKAN ŞAMPİYONUYUZ!",
+    "5. KADEME KURS DUYURUSU",
+    "BALKAN HALTER ŞAMPİYONASI’NDA İLK GÜN 24 MADALYA"
    ]
   },
   {
-   "url": "https://halter.gov.tr/feed/",
+   "url": "https://www.halter.gov.tr/arsiv/",
+   "kind": "html",
+   "score": 65.0,
+   "item_count": 30,
+   "dated_ratio": 1.0,
+   "label": "Haber ve Duyuru Arşivi",
+   "sample": [
+    "Haberler 04 Aralık 2026 BALKAN ŞAMPİYONUYUZ! İncele",
+    "Duyurular 04 Aralık 2026 5. KADEME KURS DUYURUSU İncele",
+    "Haberler 03 Aralık 2026 BALKAN HALTER ŞAMPİYONASI’NDA İLK GÜN 24 MADALYA İncele"
+   ]
+  },
+  {
+   "url": "https://www.halter.gov.tr/feed",
    "kind": "rss",
-   "score": 54.0,
+   "score": 52.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Milli Sporcularımız Priştine’de Avrupa Şampiyonası İçin Podyuma Çıkacak",
-    "KURS DUYURUSU",
-    "Milli Takımlarımıza Moral Ziyareti…"
-   ]
-  },
-  {
-   "url": "https://halter.gov.tr/rss",
-   "kind": "rss",
-   "score": 54.0,
-   "item_count": 10,
-   "dated_ratio": 1.0,
-   "label": "RSS",
-   "sample": [
-    "Milli Sporcularımız Priştine’de Avrupa Şampiyonası İçin Podyuma Çıkacak",
-    "KURS DUYURUSU",
-    "Milli Takımlarımıza Moral Ziyareti…"
+    "BALKAN ŞAMPİYONUYUZ!",
+    "5. KADEME KURS DUYURUSU",
+    "BALKAN HALTER ŞAMPİYONASI’NDA İLK GÜN 24 MADALYA"
    ]
   }
  ],
  "vucutgelistirme": [
   {
-   "url": "https://tvgfbf.gov.tr/vucut-gelistirme-duyurulari",
+   "url": "https://tvgfbf.gov.tr/duyurular",
    "kind": "html",
-   "score": 47.0,
-   "item_count": 12,
-   "dated_ratio": 1.0,
-   "label": "Vücut Geliştirme ve Fitness",
+   "score": 74.09302325581395,
+   "item_count": 215,
+   "dated_ratio": 0.9767441860465116,
+   "label": "Duyurular",
    "sample": [
-    "19.08.2026 Vücut Geliştirme Duyuruları ANTENÖR GELİŞİM SEMİNERİ 30.08.2026... V.G FİTNESS ANTRENÖR GELİŞİM SEMİNERİ 30 AĞUSTOS 2026 (İSTANBUL FITNESS WEEK)Ön Kayıt: 19-27 Ağust... Devamını Oku",
-    "18.08.2026 Vücut Geliştirme Duyuruları ANKARA 1.KADEME Antrenör Kurs Duyur... ... Devamını Oku",
-    "18.08.2026 Vücut Geliştirme Duyuruları ONLİNE VÜCUT GELİŞTİRME ve FİTNESS ... Ön Kayıt: 18-20 Ağustos 2026Vize Eğitimi: 21.08.2026 Başvurular; E-Devlet/Spor Bilgi Sistemi/... Devamını Oku"
+    "İSTANBUL 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "CANLI YAYINDAYIZ",
+    "18.09.2026 NOTER HUZURUNDA DELEGE BELİRGE KURA ÇEKİMİ NOTER TUTANAĞI"
    ]
   },
   {
-   "url": "https://tvgfbf.gov.tr/bilek-guresi-duyurulari",
+   "url": "https://tvgfbf.gov.tr/duyuru",
    "kind": "html",
-   "score": 47.0,
-   "item_count": 12,
+   "score": 43.27272727272727,
+   "item_count": 11,
    "dated_ratio": 1.0,
-   "label": "Bilek Güreşi",
+   "label": "duyuru",
    "sample": [
-    "18.08.2026 Bilek Güreşi Duyuruları ANKARA 2. KADEME Antrenör Kurs Duyu... ... Devamını Oku",
-    "06.07.2026 Bilek Güreşi Duyuruları DÜNYA BİLEK GÜREŞİ ŞAMPİYONASI’NA K... 26 EKİM - 7 KASIM 2026 TARİHLERİ ARASINDA, HİNDİSTAN‘IN YENİ DELHİ ŞEHRİNDE DÜZENLENECEK OLAN, DÜNYA Bİ... Devamını Oku",
-    "20.05.2026 Bilek Güreşi Duyuruları Bilek Güreşi Aday Hakem Kursu 5- 6-... Bilek Güreşi Aday Hakem Kursu 5- 6- 7 HAZİRAN OSMANİYEKURS YERİ: Prof. ... Devamını Oku"
+    "Sponsorlarımız",
+    "İSTANBUL 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "CANLI YAYINDAYIZ"
    ]
   },
   {
-   "url": "https://tvgfbf.gov.tr/cocuk-fitness-duyurulari",
+   "url": "https://tvgfbf.gov.tr/haberler",
    "kind": "html",
-   "score": 47.0,
-   "item_count": 12,
+   "score": 43.27272727272727,
+   "item_count": 11,
    "dated_ratio": 1.0,
-   "label": "Çocuk Fitness",
+   "label": "haberler",
    "sample": [
-    "15.05.2026 Çocuk Fitness Duyuruları 08-10 Mayıs 2026 tarihleri arasında... 08-10 Mayıs 2026 tarihleri arasında Muğla ili Marmaris ilçesinde gerçekleştirilen Türkiye Çocuk Fitness Şamp... Devamını Oku",
-    "14.05.2026 Çocuk Fitness Duyuruları ÇOCUK FITNESS MİLLİ TAKIM KADROSU 12-15 Haziran 2026 tarihlerinde Sırbistan' da düzenlenecek olan Dünya Çocuk Fitness Şampiyonası için ülkemizi... Devamını Oku",
-    "08.05.2026 Çocuk Fitness Duyuruları Türkiye Çocuk Fitness Şampiyonası M... 08-10 Mayıs 2026 tarihleri arasında düzenlenecek olan Türkiye Çocuk Fitness Şampiyonası Milli Takım Seçmeler... Devamını Oku"
+    "Sponsorlarımız",
+    "İSTANBUL 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "CANLI YAYINDAYIZ"
    ]
   }
  ],
@@ -1226,47 +1306,55 @@
   {
    "url": "https://twkf.gov.tr/duyurular",
    "kind": "html",
-   "score": 40,
+   "score": 47.0,
    "item_count": 12,
-   "dated_ratio": 0,
-   "label": "duyurular",
-   "sample": []
+   "dated_ratio": 1.0,
+   "label": "DUYURULAR",
+   "sample": [
+    "YILI ANTRENÖR – HAKEM VİZE GELİŞİM SEMİNERİ",
+    "WUSHU KUNG FU GELENEKSEL TÜRKİYE ŞAMPİYONASI -BOLU",
+    "TÜRKİYE WUSHU KUNG FU FEDERASYONU 01.09.2024-31.08.2026 DÖNEMİ FAALİYET RAPORU"
+   ]
   },
   {
    "url": "https://twkf.gov.tr/haberler",
    "kind": "html",
-   "score": 40,
+   "score": 46.166666666666664,
    "item_count": 12,
-   "dated_ratio": 0,
-   "label": "haberler",
-   "sample": []
+   "dated_ratio": 1.0,
+   "label": "Haberler",
+   "sample": [
+    "Budokaido Milli Takımı’na Dünya Şampiyonası Öncesi Milli Moral",
+    "Şubat: Unutmadık, Unutmayacağız",
+    "Yeniden Büyük Türkiye İçin Erbakan'ın Planlarını Erdoğan İle Bugün Gerçekleştiriyoruz"
+   ]
   }
  ],
  "bric": [
   {
-   "url": "https://tbricfed.org.tr/posts",
-   "kind": "render",
-   "score": 46.0,
-   "item_count": 9,
-   "dated_ratio": 1.0,
-   "label": "Haberler (render)",
-   "sample": [
-    "Federasyonumuz tarafından tefrişi gerçekleştirilen yeni depo alanımızı, federasyonumuzun kullanımına ücretsiz olarak tahsis ederek sporumuza ve…",
-    "Noter Huzurunda Mali Genel Kurul Delege Belirleme ve Kura Çekilişi Gerçekleştirildi Canlı yayınlanan çekilişin kaydını YouTube Kanalımızdan…",
-    "TBF A Ligi Derece Alan Spor Kulüplerimizi Tebrik Ederiz Haberler 7 Ağustos 2026"
-   ]
-  },
-  {
    "url": "https://tbricfed.org.tr/duyurular",
    "kind": "render",
-   "score": 42.0,
-   "item_count": 5,
+   "score": 56.5,
+   "item_count": 20,
    "dated_ratio": 1.0,
    "label": "Duyurular (render)",
    "sample": [
-    "Sporcu Sağlık Raporları Yönetmeliği 11 Ağustos 2026",
-    "Yılı Mali Genel Kurulu Delege Kura Çekimi Yapıldı 11 Ağustos 2026",
-    "Türkiye Briç Federasyonu 2026 Mali Genel Kurul Çağırısı 11 Ağustos 2026"
+    "İL TAKIM VE İL İKİLİ ŞAMPİYONALARI HAKKINDA BİLGİLENDİRME",
+    "Simultane ve Online Turnuvalar ile ilgili Duyuru",
+    "Antrenörlük Ulusal Meslek Standardı"
+   ]
+  },
+  {
+   "url": "https://tbricfed.org.tr/posts",
+   "kind": "render",
+   "score": 42.5,
+   "item_count": 8,
+   "dated_ratio": 1.0,
+   "label": "Haberler (render)",
+   "sample": [
+    "11. EBL/WBF TD Çalıştayı Tamamlandı",
+    "EBL Hakem Çalıştayında sınav heyecanı",
+    "Türkiye Briç Federasyonu hakemlerimiz masa başı simülasyon çalışmaları kapsamında uygulamalı eğitim ve değerlendirme süreçlerine katılım…"
    ]
   },
   {
@@ -1277,28 +1365,28 @@
    "dated_ratio": 1.0,
    "label": "ana sayfa (render)",
    "sample": [
-    "Noter Huzurunda Mali Genel Kurul Delege Belirleme ve Kura Çekilişi Gerçekleştirildi Canlı yayınlanan çekilişin kaydını YouTube Kanalımızdan…",
-    "TBF A Ligi Derece Alan Spor Kulüplerimizi Tebrik Ederiz 07.08.2026 tarihinde paylaşıldı",
-    "TBF B Ligi Derece Alan Spor Kulüplerimizi Tebrik Ederiz 07.08.2026 tarihinde paylaşıldı"
+    "ANTRENÖR GELİŞİM SEMİNERİ-2 afişi",
+    "Ali Yalman Karışık Takımlar Şampiyonası afişi",
+    "Nermin Bingöl Karışık İkili Şampiyonası afişi"
    ]
   }
  ],
  "motosiklet": [
   {
-   "url": "https://www.tmf.org.tr/",
+   "url": "https://tmf.org.tr",
    "kind": "html",
-   "score": 70.0,
-   "item_count": 35,
+   "score": 66.0,
+   "item_count": 31,
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "İstanbul Park’ta Şampiyon Türkiye İstanbul Park’ta Şampiyon Türkiye 16.08.2026",
-    "Hızın Zirvesi İstanbul’da Buluşuyor Hızın Zirvesi İstanbul’da Buluşuyor 10.08.2026",
-    "İstanbul Park’ta Büyük Buluşma İstanbul Park’ta Büyük Buluşma 20.07.2026"
+    "Yağmur Altında Şampiyonluk Mücadelesi",
+    "Pistte Son Kupalar İstanbul Park’ta Sahibini Bulacak",
+    "İstanbul Park’ta Şampiyon Türkiye"
    ]
   },
   {
-   "url": "https://www.tmf.org.tr/Haberler/",
+   "url": "https://tmf.org.tr/Haberler/",
    "kind": "html",
    "score": 10.0,
    "item_count": 10,
@@ -1311,7 +1399,7 @@
    ]
   },
   {
-   "url": "https://www.tmf.org.tr/Duyurular/",
+   "url": "https://tmf.org.tr/Duyurular/",
    "kind": "html",
    "score": 10.0,
    "item_count": 10,
@@ -1326,19 +1414,6 @@
  ],
  "bedenselengelliler": [
   {
-   "url": "https://www.tbesf.org.tr/tr/duyurular",
-   "kind": "html",
-   "score": 35.0,
-   "item_count": 20,
-   "dated_ratio": 0.2,
-   "label": "Duyurular",
-   "sample": [
-    "AMPUTE FUTBOL MİLLİ TAKIMIMIZ RİVA'DA KAMPA GİRİYOR",
-    "TEKERLEKLİ SANDALYE BASKETBOL SPOR KULÜPLERİMİZİN DİKKATİNE",
-    "OTURARAK VOLEYBOL ANTRENÖR KURSU"
-   ]
-  },
-  {
    "url": "https://www.tbesf.org.tr/tr/haberler",
    "kind": "html",
    "score": 30.75,
@@ -1346,24 +1421,50 @@
    "dated_ratio": 0.05,
    "label": "Haberler",
    "sample": [
-    "2025-2026 Sezonu Tekerlekli Sandalye Basketbol Süper Ligi Sona Erdi",
-    "Oturarak Voleybol 1. Lig 2. Etap Müsabakaları Bolu'da Tamamlandı",
-    "AMPUTE FUTBOL MİLLİ TAKIMI 2026 DÜNYA KUPASI HAZIRLIK KAMP PROGRAMI"
+    "ULUSLARARASI HAKEMLERİMİZ DÜNYA ŞAMPİYONASI’NDA ÜLKEMİZİ TEMSİL EDECEK",
+    "AMPUTE FUTBOL HAKEMLİĞİMİZDE GURUR VEREN GELİŞME",
+    "Tekerlekli Sandalye Basketbol A Milli Takımımızda Mahmut Kemal Okur Dönemi"
+   ]
+  },
+  {
+   "url": "https://www.tbesf.org.tr/tr/Haberler",
+   "kind": "html",
+   "score": 30.75,
+   "item_count": 20,
+   "dated_ratio": 0.05,
+   "label": "Haberler",
+   "sample": [
+    "ULUSLARARASI HAKEMLERİMİZ DÜNYA ŞAMPİYONASI’NDA ÜLKEMİZİ TEMSİL EDECEK",
+    "AMPUTE FUTBOL HAKEMLİĞİMİZDE GURUR VEREN GELİŞME",
+    "Tekerlekli Sandalye Basketbol A Milli Takımımızda Mahmut Kemal Okur Dönemi"
+   ]
+  },
+  {
+   "url": "https://www.tbesf.org.tr/tr/duyurular",
+   "kind": "html",
+   "score": 30.0,
+   "item_count": 20,
+   "dated_ratio": 0.0,
+   "label": "Duyurular",
+   "sample": [
+    "2026-2027 Ampute Futbol Vizeli Hakem ve Vizeli Gözlemci Listesi",
+    "TEKERLEKLİ SANDALYE BASKETBOL HAKEM VE GÖZLEMCİ ATAMALARI",
+    "TEKERLEKLİ SANDALYE BASKETBOL HAKEM VE GÖZLEMCİ ATAMALARI"
    ]
   }
  ],
  "isitmeengelliler": [
   {
-   "url": "https://tiesf.org.tr/haberlerimiz/",
+   "url": "https://tiesf.org.tr",
    "kind": "html",
-   "score": 16.0,
-   "item_count": 6,
+   "score": 24.0,
+   "item_count": 19,
    "dated_ratio": 0.0,
-   "label": "Tüm Haberler",
+   "label": "ana sayfa",
    "sample": [
-    "İşitme Engelliler Erkekler Futsal Türkiye Şampiyonası",
-    "İŞİTME ENGELLİLER ORYANTİRİNG MİLLİ TAKIM SEÇME VE DEĞERLENDİRME KAMPI PROGRAM GÜNCELLENMİŞTİR",
-    "İşitme Engelliler Gençlik Oyunları Basketbol 3x3 Millî Takımı Seçme Ve Değerlendirme Kampı Hakkında İlgili Sporcuların Dikkatine"
+    "Teknik Delege ve İşaret Dili Tercümanı Başvuruları Başladı",
+    "İşitme Engelliler Futbol 1. ve 5. Kademe Antrenörlük Kursu - Kursiyer Listesi",
+    "İşitme Engelliler Güreş 1. 2. Ve 3. Kademe Antrenörlük Kursu - Kursiyer Listesi"
    ]
   }
  ],
@@ -1371,14 +1472,14 @@
   {
    "url": "https://www.gesf.org.tr/haberler",
    "kind": "render",
-   "score": 76.42028985507247,
-   "item_count": 69,
+   "score": 76.63963963963964,
+   "item_count": 111,
    "dated_ratio": 1.0,
    "label": "Haberler (render)",
    "sample": [
-    "Türkiye B1 Futbol Erkek Millî Takımımız Avrupa Şampiyonası’nda Sahaya Çıkıyor",
-    "Kadın Görme Engelliler Futbol Millî Takımımız Kayseri’de Kampa Giriyor",
-    "ÇORUM 9-13 AĞUSTOS 2026 ERKEKLER GOALBALL 1. LİG GÖREVLİ HAKEM LİSTESİ"
+    "B1 FUTBOL MİLLÎ TAKIMIMIZIN 2027 SEZONU SEÇME KAMPI KAYSERİ’DE GERÇEKLEŞTİRİLECEK",
+    "Goalball Erkek Millî Takımımız Gazi Üniversitesinde Öğrencilerle Buluştu",
+    "Genç Goalball Millî Takımlarımız Astana’da Dünya Sahnesine Çıkacak"
    ]
   },
   {
@@ -1389,9 +1490,9 @@
    "dated_ratio": 1.0,
    "label": "ana sayfa (render)",
    "sample": [
-    "Ağustos Ayı Göz Muayenesi ANKARA",
-    "Türkiye B1 Futbol Erkek Millî Takımımız Avrupa Şampiyonası’nda Sahaya Çıkıyor",
-    "Milli Takım Faaliyetlerine Katılım Esasları Hakkında"
+    "B1 FUTBOL MİLLÎ TAKIMIMIZIN 2027 SEZONU SEÇME KAMPI KAYSERİ’DE GERÇEKLEŞTİRİLECEK",
+    "Goalball Erkek Millî Takımımız Gazi Üniversitesinde Öğrencilerle Buluştu",
+    "Genç Goalball Millî Takımlarımız Astana’da Dünya Sahnesine Çıkacak"
    ]
   }
  ],
@@ -1404,9 +1505,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "04-06 Eylül 2026 İstanbul / Silivri Paletli Yüzme Açık Su Bireysel Türkiye Şampiyonası ve Milli Takım Seçmeleri Yarışma Reglamanı",
-    "09-12 Eylül 2026 Kaş / Antalya Altın Palet Sualtı Görüntüleme Türkiye Şampiyonası ve Millî Takım Seçmeleri Yarışma Bilgilendirme",
-    "09-12 Eylül 2026 Kaş / Antalya Altın Palet Sualtı Görüntüleme Türkiye Şampiyonası ve Millî Takım Seçmeleri Yarışma Reglamanı"
+    "Sportif Cankurtarmada Katıldığımız İlk Dünya Şampiyonası’nda İlk Altın Madalyamızı Kazandık",
+    "2026–2027 Sezonu Hakem Terfi Sınavı Duyurusu",
+    "Federasyonumuzun SAFE DIVE MED Projesi’ne Avrupa Birliği’nden 400 Bin Avro Hibe Desteği"
    ]
   },
   {
@@ -1417,9 +1518,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "04-06 Eylül 2026 İstanbul / Silivri Paletli Yüzme Açık Su Bireysel Türkiye Şampiyonası ve Milli Takım Seçmeleri Yarışma Reglamanı",
-    "09-12 Eylül 2026 Kaş / Antalya Altın Palet Sualtı Görüntüleme Türkiye Şampiyonası ve Millî Takım Seçmeleri Yarışma Bilgilendirme",
-    "09-12 Eylül 2026 Kaş / Antalya Altın Palet Sualtı Görüntüleme Türkiye Şampiyonası ve Millî Takım Seçmeleri Yarışma Reglamanı"
+    "Sportif Cankurtarmada Katıldığımız İlk Dünya Şampiyonası’nda İlk Altın Madalyamızı Kazandık",
+    "2026–2027 Sezonu Hakem Terfi Sınavı Duyurusu",
+    "Federasyonumuzun SAFE DIVE MED Projesi’ne Avrupa Birliği’nden 400 Bin Avro Hibe Desteği"
    ]
   },
   {
@@ -1445,9 +1546,9 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "GENÇLER 81 İLDE GENÇLİK VE SPOR FESTİVALLERİ İLE BULUŞUYOR 17 Haziran 2026, Çarşamba",
-    "ANTRENÖR TEMEL EĞİTİM 2026/2 DÖNEMİ BAŞLIYOR! 11 Mayıs 2026, Pazartesi",
-    "Tebrik ve Başarı Dileklerimizle 04 Nisan 2026, Cumartesi"
+    "Başkan Kerim Çomoğlu’ndan Antalya’da Üç Uluslararası İş Birliği İmzası",
+    "TÜRKİYE HERKES İÇİN SPOR FEDERASYONU’NUN 9. MALİ GENEL KURULU YAPILDI",
+    "GENÇLER 81 İLDE GENÇLİK VE SPOR FESTİVALLERİ İLE BULUŞUYOR"
    ]
   },
   {
@@ -1456,11 +1557,11 @@
    "score": 44.0,
    "item_count": 9,
    "dated_ratio": 1.0,
-   "label": "tr/duyurular",
+   "label": "tr/haberler",
    "sample": [
-    "17 Haziran 2026, Çarşamba GENÇLER 81 İLDE GENÇLİK VE SPOR FESTİVALLERİ İLE BULUŞUYOR",
-    "11 Mayıs 2026, Pazartesi ANTRENÖR TEMEL EĞİTİM 2026/2 DÖNEMİ BAŞLIYOR!",
-    "04 Nisan 2026, Cumartesi Tebrik ve Başarı Dileklerimizle"
+    "Başkan Kerim Çomoğlu’ndan Antalya’da Üç Uluslararası İş Birliği İmzası",
+    "TÜRKİYE HERKES İÇİN SPOR FEDERASYONU’NUN 9. MALİ GENEL KURULU YAPILDI",
+    "GENÇLER 81 İLDE GENÇLİK VE SPOR FESTİVALLERİ İLE BULUŞUYOR"
    ]
   },
   {
@@ -1481,27 +1582,27 @@
   {
    "url": "https://www.tosfed.org.tr/feed/",
    "kind": "rss",
-   "score": 84.7,
+   "score": 84.9,
    "item_count": 100,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Ralli Şampiyonası Kapadokya’da Toprağa Çıkıyor",
-    "2026 Extreme Kupası Bolu’da Başladı",
-    "Extreme Sezonu Bolu’da Açılıyor"
+    "Ayhancan Güven Formula E Şampiyonası’nda",
+    "Rallikros Şampiyonları Finalde Belirlendi",
+    "YEŞİLAY 2026 Türkiye Rallikros Finali Körfez’de"
    ]
   },
   {
    "url": "https://www.tosfed.org.tr/rss",
    "kind": "rss",
-   "score": 84.7,
+   "score": 84.9,
    "item_count": 100,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Ralli Şampiyonası Kapadokya’da Toprağa Çıkıyor",
-    "2026 Extreme Kupası Bolu’da Başladı",
-    "Extreme Sezonu Bolu’da Açılıyor"
+    "Ayhancan Güven Formula E Şampiyonası’nda",
+    "Rallikros Şampiyonları Finalde Belirlendi",
+    "YEŞİLAY 2026 Türkiye Rallikros Finali Körfez’de"
    ]
   },
   {
@@ -1512,9 +1613,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Ralli Şampiyonası Kapadokya’da Toprağa Çıkıyor",
-    "2026 Extreme Kupası Bolu’da Başladı",
-    "Extreme Sezonu Bolu’da Açılıyor"
+    "Ayhancan Güven Formula E Şampiyonası’nda",
+    "Rallikros Şampiyonları Finalde Belirlendi",
+    "YEŞİLAY 2026 Türkiye Rallikros Finali Körfez’de"
    ]
   }
  ],
@@ -1522,40 +1623,40 @@
   {
    "url": "https://muaythai.gov.tr/wp-json/wp/v2/posts?per_page=20&_embed",
    "kind": "wp_json",
-   "score": 66.5,
+   "score": 66.0,
    "item_count": 20,
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "JUJİTSU EĞİTİM KÖŞESİ",
-    "Jujitsu Dan Terfi Sınavı",
-    "JUJİTSU Antrenör Uygulama Eğitimi"
-   ]
-  },
-  {
-   "url": "https://muaythai.gov.tr/2023/05/30/jujitsu-haber/",
-   "kind": "html",
-   "score": 45.0,
-   "item_count": 10,
-   "dated_ratio": 1.0,
-   "label": "JUJİTSU HABER",
-   "sample": [
-    "İlgili yazı için tıklayınız…",
-    "Jujitsu Bilgi Belge Başvuru Listesi için tıklayınız…",
-    "Sonuçlar için tıklayınız…"
+    "ADAY HAKEM KURSU – BURSA",
+    "2027 YILI MUAYTHAİ VE JUJİTSU ANTRENÖR–HAKEM GELİŞİM SEMİNERİ",
+    "GENÇLERİMİZ DÜNYA İKİNCİSİ"
    ]
   },
   {
    "url": "https://muaythai.gov.tr/feed/",
    "kind": "rss",
-   "score": 44.857142857142854,
+   "score": 47.714285714285715,
    "item_count": 7,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "JUJİTSU EĞİTİM KÖŞESİ",
-    "Jujitsu Dan Terfi Sınavı",
-    "JUJİTSU Antrenör Uygulama Eğitimi"
+    "ADAY HAKEM KURSU – BURSA",
+    "2027 YILI MUAYTHAİ VE JUJİTSU ANTRENÖR–HAKEM GELİŞİM SEMİNERİ",
+    "GENÇLERİMİZ DÜNYA İKİNCİSİ"
+   ]
+  },
+  {
+   "url": "https://muaythai.gov.tr/rss",
+   "kind": "rss",
+   "score": 47.714285714285715,
+   "item_count": 7,
+   "dated_ratio": 1.0,
+   "label": "RSS",
+   "sample": [
+    "ADAY HAKEM KURSU – BURSA",
+    "2027 YILI MUAYTHAİ VE JUJİTSU ANTRENÖR–HAKEM GELİŞİM SEMİNERİ",
+    "GENÇLERİMİZ DÜNYA İKİNCİSİ"
    ]
   }
  ],
@@ -1563,14 +1664,14 @@
   {
    "url": "https://www.turkhokey.gov.tr",
    "kind": "html",
-   "score": 33.5,
-   "item_count": 20,
-   "dated_ratio": 0.4,
+   "score": 20.77777777777778,
+   "item_count": 18,
+   "dated_ratio": 0.0,
    "label": "ana sayfa",
    "sample": [
-    "2025-2026 SEZONU U16 HOKEY 5S 1. LİG 2. ETAP VE 2. LİG 2. ETAP DUYURUSU",
-    "2. KADEME ANTRENÖRLÜK KURS DUYURUSU",
-    "KADINLAR AÇIK ALAN SÜPER LİG SÜPER FİNAL"
+    "ERKEKLER AÇIK ALAN 1. LİG DUYURUSU",
+    "U14 ERKEKLER-KIZLAR İL KARMALARI GELİŞİM LİGİ DUYURUSU",
+    "U16 ERKEKLER-KIZLAR AÇIK ALAN 1. LİG DUYURUSU"
    ]
   }
  ],
@@ -1578,40 +1679,40 @@
   {
    "url": "https://tggf.org.tr/wp-json/wp/v2/posts?per_page=20&_embed",
    "kind": "wp_json",
-   "score": 69.5,
+   "score": 70.0,
    "item_count": 20,
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "KARAKUCAK GÜREŞİ DÜNYA ŞAMPİYONASI ANKARA’DA SONA ERDİ",
-    "GELİŞİM LİGİ-33. GELENEKSEL SEYDİKEMER SEKİ YAĞLI GÜREŞLERİ",
-    "KARAMÜRSEL BELEDİYESİ 42. GELENEKSEL ALTIN KEMER YAĞLI GÜREŞLERİ-KARAMÜRSEL-KOCAELİ"
+    "24 KASIM ÖĞRETMENLER GÜNÜ KUTLU OLSUN",
+    "YEŞİLAY MİNİK KADINLAR VE ERKEKLER KUŞAK GÜREŞİ TÜRKİYE ŞAMPİYONASI YOZGAT’TA SONA ERDİ",
+    "SAYGI VE MİNNETLE ANIYORUZ"
    ]
   },
   {
    "url": "https://tggf.org.tr/feed/",
    "kind": "rss",
-   "score": 54.0,
+   "score": 55.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "KARAKUCAK GÜREŞİ DÜNYA ŞAMPİYONASI ANKARA’DA SONA ERDİ",
-    "GELİŞİM LİGİ-33. GELENEKSEL SEYDİKEMER SEKİ YAĞLI GÜREŞLERİ",
-    "KARAMÜRSEL BELEDİYESİ 42. GELENEKSEL ALTIN KEMER YAĞLI GÜREŞLERİ-KARAMÜRSEL-KOCAELİ"
+    "24 KASIM ÖĞRETMENLER GÜNÜ KUTLU OLSUN",
+    "YEŞİLAY MİNİK KADINLAR VE ERKEKLER KUŞAK GÜREŞİ TÜRKİYE ŞAMPİYONASI YOZGAT’TA SONA ERDİ",
+    "SAYGI VE MİNNETLE ANIYORUZ"
    ]
   },
   {
    "url": "https://tggf.org.tr/rss",
    "kind": "rss",
-   "score": 54.0,
+   "score": 55.0,
    "item_count": 10,
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "KARAKUCAK GÜREŞİ DÜNYA ŞAMPİYONASI ANKARA’DA SONA ERDİ",
-    "GELİŞİM LİGİ-33. GELENEKSEL SEYDİKEMER SEKİ YAĞLI GÜREŞLERİ",
-    "KARAMÜRSEL BELEDİYESİ 42. GELENEKSEL ALTIN KEMER YAĞLI GÜREŞLERİ-KARAMÜRSEL-KOCAELİ"
+    "24 KASIM ÖĞRETMENLER GÜNÜ KUTLU OLSUN",
+    "YEŞİLAY MİNİK KADINLAR VE ERKEKLER KUŞAK GÜREŞİ TÜRKİYE ŞAMPİYONASI YOZGAT’TA SONA ERDİ",
+    "SAYGI VE MİNNETLE ANIYORUZ"
    ]
   }
  ],
@@ -1632,42 +1733,16 @@
  ],
  "beyzbol": [
   {
-   "url": "https://tbsf.org.tr/kategori.php?id=11",
+   "url": "https://tbsf.org.tr/arsiv/eski-ana-sayfa/",
    "kind": "html",
-   "score": 73.0,
-   "item_count": 185,
-   "dated_ratio": 1.0,
-   "label": "Haberler",
+   "score": 12.833333333333334,
+   "item_count": 12,
+   "dated_ratio": 0.0,
+   "label": "Eski ana sayfa: federasyon haberleri",
    "sample": [
-    "Misyon / Vizyon",
-    "Disiplin Kurulu",
-    "Denetleme Kurulu"
-   ]
-  },
-  {
-   "url": "https://tbsf.org.tr/kategori.php?id=30",
-   "kind": "html",
-   "score": 73.0,
-   "item_count": 185,
-   "dated_ratio": 1.0,
-   "label": "Arşiv Haberler",
-   "sample": [
-    "Misyon / Vizyon",
-    "Disiplin Kurulu",
-    "Denetleme Kurulu"
-   ]
-  },
-  {
-   "url": "https://tbsf.org.tr/incele.php?id=MTIw",
-   "kind": "html",
-   "score": 73.0,
-   "item_count": 185,
-   "dated_ratio": 1.0,
-   "label": "2009-2010 sezonu Amerikan Futbolu Kulüpler Ligi Duyurusu",
-   "sample": [
-    "Misyon / Vizyon",
-    "Disiplin Kurulu",
-    "Denetleme Kurulu"
+    "Eski ana sayfa: federasyon haberleri",
+    "Şampiyon Koç Üniv...",
+    "Türkiye 45-12 Finla..."
    ]
   }
  ],
@@ -1680,9 +1755,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Ragbi İl Hakemlik Kursu Başvuruları Başladı!",
-    "Ragbi Aday Hakemlik Kursu Başvuruları Başladı!",
-    "Milli Takım Kampları Sosyal Medya Kullanım Talimatı Yayınlanmıştır."
+    "Ragbi Hakem Vize Semineri (Çevrim İçi)",
+    "ICC Level 1 Kriket Antrenörlük Kursu Katılımcıları Açıklandı!",
+    "2027 Yılı 7’li Ragbi Kadınlar ve Erkekler Olimpik Kadro Seçimi"
    ]
   },
   {
@@ -1693,9 +1768,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Ragbi İl Hakemlik Kursu Başvuruları Başladı!",
-    "Ragbi Aday Hakemlik Kursu Başvuruları Başladı!",
-    "Milli Takım Kampları Sosyal Medya Kullanım Talimatı Yayınlanmıştır."
+    "Ragbi Hakem Vize Semineri (Çevrim İçi)",
+    "ICC Level 1 Kriket Antrenörlük Kursu Katılımcıları Açıklandı!",
+    "2027 Yılı 7’li Ragbi Kadınlar ve Erkekler Olimpik Kadro Seçimi"
    ]
   },
   {
@@ -1706,9 +1781,9 @@
    "dated_ratio": 1.0,
    "label": "Duyurular",
    "sample": [
+    "Flag Futbol 1. Kademe Yardımcı Antrenör Yetiştirme Kursu Başlıyor!",
     "Flag Futbol Büyük Kadınlar Milli Takımı İlk Kampına Katılmaya Hak Kazanan Sporcular Belli Oldu",
-    "FLAG FUTBOL MİLLİ TAKIM SEÇMELERİ",
-    "Flag Futbol Büyük Kadınlar Yeşilay Türkiye Şampiyonası 1. Lig Final Etabı!"
+    "FLAG FUTBOL MİLLİ TAKIM SEÇMELERİ"
    ]
   }
  ],
@@ -1721,9 +1796,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Sporcu Sağlık Raporları Yönetmeliği Resmî Gazete’de Yayımlandı",
-    "SUDS Dünya Şampiyonu olan Özel Sporcular Judown Milli Takımımız Yurda dönüşte Coşkuyla karşılandı 👏 🇹🇷🏆🥋",
-    "Özel Sporcular Down Judo Millî Takımımız Namağlup Dünya Şampiyonu! 🏆🇹🇷"
+    "DOWN FUTSAL MİLLÎ TAKIMIMIZDAN AİLE VE SOSYAL HİZMETLER BAKAN YARDIMCISI SAYIN SEVİM SAYIM MADAK’A ZİYARET 🇹🇷⚽",
+    "🇹🇷 DOWN FUTSAL MİLLÎ TAKIMIMIZDAN GENÇLİK VE SPOR BAKANIMIZ SAYIN DR. OSMAN AŞKIN BAK’A TEŞEKKÜR MESAJI!",
+    "ERZURUM’DAN GELEN OTİZMLİ ÖZEL SPORCULAR VE AİLELERİNDEN FEDERASYONUMUZA TEŞEKKÜR ZİYARETİ!"
    ]
   },
   {
@@ -1734,37 +1809,37 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Sporcu Sağlık Raporları Yönetmeliği Resmî Gazete’de Yayımlandı",
-    "SUDS Dünya Şampiyonu olan Özel Sporcular Judown Milli Takımımız Yurda dönüşte Coşkuyla karşılandı 👏 🇹🇷🏆🥋",
-    "Özel Sporcular Down Judo Millî Takımımız Namağlup Dünya Şampiyonu! 🏆🇹🇷"
+    "DOWN FUTSAL MİLLÎ TAKIMIMIZDAN AİLE VE SOSYAL HİZMETLER BAKAN YARDIMCISI SAYIN SEVİM SAYIM MADAK’A ZİYARET 🇹🇷⚽",
+    "🇹🇷 DOWN FUTSAL MİLLÎ TAKIMIMIZDAN GENÇLİK VE SPOR BAKANIMIZ SAYIN DR. OSMAN AŞKIN BAK’A TEŞEKKÜR MESAJI!",
+    "ERZURUM’DAN GELEN OTİZMLİ ÖZEL SPORCULAR VE AİLELERİNDEN FEDERASYONUMUZA TEŞEKKÜR ZİYARETİ!"
    ]
   },
   {
-   "url": "https://tossfed.gov.tr/futsal-milli-takimi-basin-haberleri/",
+   "url": "https://tossfed.gov.tr/turkiye-ozel-sporcular-spor-federasyonu-9-mali-genel-kurul-duyurusu/",
    "kind": "html",
-   "score": 36.5,
-   "item_count": 4,
+   "score": 49.75,
+   "item_count": 16,
    "dated_ratio": 1.0,
-   "label": "liste",
+   "label": "8 Ekim 2026 Türkiye Özel Sporcular Spor Federasyonu 9. Mali ",
    "sample": [
-    "Başkan Birol Aydın Nesilden Nesile Programında Canlı Yayın Konuğu Oluyor.",
-    "Basında Biz ”Özel sporcular, Avrupa Yaz Oyunları’nda 24 madalya kazandı”",
-    "Duygulandıran Mektup"
+    "9. Olağan Mali Genel Kurul Divan Başkanlığı Tutanağı 09.11.2026",
+    "BİLANÇO 27.10.2026",
+    "GELİR TABLOSU 27.10.2026"
    ]
   }
  ],
  "danssporlari": [
   {
-   "url": "https://tdsf.org.tr/haberler",
+   "url": "https://tdsf.org.tr/genel-kurul-duyurulari/",
    "kind": "html",
-   "score": 47.0,
-   "item_count": 12,
-   "dated_ratio": 1.0,
-   "label": "DUYURULAR",
+   "score": 50.529411764705884,
+   "item_count": 17,
+   "dated_ratio": 0.9411764705882353,
+   "label": "Genel Kurul Duyuruları",
    "sample": [
-    "26 Haziran 2026 HIP HOP BATTLE TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI HAKKINDA",
-    "26 Haziran 2026 BREAK DANS TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI",
-    "26 Haziran 2026 SERBEST STİL (HIP HOP) TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI"
+    "tdsf 7. olağan mali genel kurulu ve 3. olağanüstü seçimli genel kurulu divan tutanağı",
+    "tdsf başkan adaylığı tespit tutanağı (11.09.2026)",
+    "tdsf 3.olağanüstü seçimli genel kurulu ve 7. olağan mali genel kurulu tahkim kurulu kararı sonucu kesin delege listesi (11.09.2026)"
    ]
   },
   {
@@ -1775,9 +1850,9 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "9 Haziran 2026 SERBEST STİL (DANS ŞOV) YARIŞMA MÜZİKLERİ",
-    "5 Mayıs 2026 2025-2026 SEZONU SERBEST STİL (DANS ŞOV) TÜRKİYE ŞAMPİYONASI SPORCU KAYITLARI",
-    "23 Mart 2026 2025-2026 SEZONU SERBEST STİL DANSLAR TÜRKİYE ŞAMPİYONALARI"
+    "2026-2027 EĞİTİM-ÖĞRETİM DÖNEMİ OKUL SPORLARI DANS ŞOV BRANŞI PİLOT İL GÜNCELLEMESİ HAKKINDA BİLGİLENDİRME",
+    "SERBEST STİL (DANS ŞOV) TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI",
+    "SERBEST STİL (DANS ŞOV) YARIŞMA MÜZİKLERİ"
    ]
   },
   {
@@ -1788,91 +1863,91 @@
    "dated_ratio": 1.0,
    "label": "Haberler",
    "sample": [
-    "26 Haziran 2026 SERBEST STİL (HIP HOP) TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI",
-    "10 Haziran 2026 2025-2026 SEZONU SERBEST STİL (HIP HOP) TÜRKİYE ŞAMPİYONASI SPORCU KAYITLARI",
-    "13 Mayıs 2026 2025-2026 SEZONU SERBEST STİL (HIP HOP) ADAY HAKEM KURSU VE VİZE SEMİNERİ"
+    "SERBEST STİL HİP HOP İSTİŞARE TOPLANTISI HAKKINDA",
+    "HIP HOP BATTLE TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI HAKKINDA",
+    "SERBEST STİL (HIP HOP) TÜRKİYE ŞAMPİYONASI SPORCU LİSTELERİ VE PROGRAMI"
    ]
   }
  ],
  "gelismekteolan": [
   {
-   "url": "https://www.gosbf.org.tr/haberler-faaliyetler-faaliyetler",
-   "kind": "html",
-   "score": 64.75,
-   "item_count": 100,
-   "dated_ratio": 0.59,
-   "label": "FAALİYETLER",
+   "url": "https://www.gosbf.org.tr/wp-json/wp/v2/posts?per_page=20&_embed",
+   "kind": "wp_json",
+   "score": 69.5,
+   "item_count": 20,
+   "dated_ratio": 1.0,
+   "label": "WordPress REST",
    "sample": [
-    "10-13 EYLÜL 2026 HEMSBALL GENÇLER VE BÜYÜKLER TÜRKİYE ŞAMPİYONASI / MUĞLA-MENTEŞE",
-    "HEMSBALL 2026/2027 SEZONU ONLİNE HAKEM VİZE SEMİNERİ / 23 AĞUSTOS 2026",
-    "SAVATE BÜYÜKLER ASSAUT MİLLİ TAKIM SEÇMELERİ TALİMATI"
+    "20 ARALIK 2026 HEMSBALL ONLİNE HAKEM TERFİ SEMİNERİ (ADAY-BÖLGE)",
+    "AYAK TENİSİ VE TEQBALL BRANŞLARI FEDERASYONUMUZ BÜNYESİNE BAĞLANMIŞTIR!",
+    "BAŞSAĞLIĞI"
    ]
   },
   {
-   "url": "https://www.gosbf.org.tr/haberler-duyurular",
-   "kind": "html",
-   "score": 64.15,
-   "item_count": 100,
-   "dated_ratio": 0.57,
-   "label": "Tüm Duyurular",
+   "url": "https://www.gosbf.org.tr/feed/",
+   "kind": "rss",
+   "score": 54.0,
+   "item_count": 10,
+   "dated_ratio": 1.0,
+   "label": "RSS",
    "sample": [
-    "10-13 EYLÜL 2026 HEMSBALL GENÇLER VE BÜYÜKLER TÜRKİYE ŞAMPİYONASI / MUĞLA-MENTEŞE",
-    "HEMSBALL 2026/2027 SEZONU ONLİNE HAKEM VİZE SEMİNERİ / 23 AĞUSTOS 2026",
-    "SAVATE BÜYÜKLER ASSAUT MİLLİ TAKIM SEÇMELERİ TALİMATI"
+    "20 ARALIK 2026 HEMSBALL ONLİNE HAKEM TERFİ SEMİNERİ (ADAY-BÖLGE)",
+    "AYAK TENİSİ VE TEQBALL BRANŞLARI FEDERASYONUMUZ BÜNYESİNE BAĞLANMIŞTIR!",
+    "BAŞSAĞLIĞI"
    ]
   },
   {
-   "url": "https://www.gosbf.org.tr/haberdetay-duyurular-467-savate-buyukler-assaut-milli-takim-secmeleri-talimati",
-   "kind": "html",
-   "score": 46.666666666666664,
-   "item_count": 30,
-   "dated_ratio": 0.26666666666666666,
-   "label": "SAVATE BÜYÜKLER ASSAUT MİLLİ TAKIM SEÇMELERİ TALİMATI",
+   "url": "https://www.gosbf.org.tr/rss",
+   "kind": "rss",
+   "score": 54.0,
+   "item_count": 10,
+   "dated_ratio": 1.0,
+   "label": "RSS",
    "sample": [
-    "10-13 EYLÜL 2026 HEMSBALL GENÇLER VE BÜYÜKLER TÜRKİYE ŞAMPİYONASI / MUĞLA-MENTEŞE",
-    "HEMSBALL 2026/2027 SEZONU ONLİNE HAKEM VİZE SEMİNERİ / 23 AĞUSTOS 2026",
-    "SAVATE GENÇLER COMBAT TÜRKİYE ŞAMPİYONASI 13-16 AĞUSTOS 2026 ÇANKIRI"
+    "20 ARALIK 2026 HEMSBALL ONLİNE HAKEM TERFİ SEMİNERİ (ADAY-BÖLGE)",
+    "AYAK TENİSİ VE TEQBALL BRANŞLARI FEDERASYONUMUZ BÜNYESİNE BAĞLANMIŞTIR!",
+    "BAŞSAĞLIĞI"
    ]
   }
  ],
  "universitesporlari": [
   {
-   "url": "https://tusf.org.tr/Haber?b=40d32a06-0d4d-47d2-a105-346e5e23b137&bid=4383&_=BA%C5%9EKAN%20T%C3%9CRKMEN:%20GEN%C3%87LERE%20YEN%C4%B0%20YOLCULUKLARINDA%20BA%C5%9EARILAR",
+   "url": "https://tusf.org.tr/Default?p=220a2db0-cefd-4894-9fb5-e95385da8f25&category=1",
    "kind": "html",
-   "score": 43.0,
-   "item_count": 8,
+   "score": 54.0,
+   "item_count": 20,
    "dated_ratio": 1.0,
-   "label": "BAŞKAN TÜRKMEN: GENÇLERE YENİ YOLCULUKLARINDA BAŞARILAR",
+   "label": "TÜM DUYURULAR",
    "sample": [
-    "BAŞKAN TÜRKMEN: GENÇLERE YENİ YOLCULUKLARINDA BAŞARILAR",
-    "Başkan Türkmen’den 17 Ağustos Mesajı",
-    "TÜSF Triatlon Milli Kafilesini İsviçre'ye Uğurladı"
+    "KORUMALI FUTBOL LİGİ 1. HAFTA FİKSTÜRÜ HK.",
+    "ÜNİLİG KİCKBOKS TÜRKİYE ŞAMPİYONASI HK.",
+    "ÜNİLİG JUDO TÜRKİYE ŞAMPİYONASI HK."
    ]
   },
   {
-   "url": "https://tusf.org.tr/Haber?b=14ddd9cb-6a8a-4a6c-b492-207482291b42&bid=4382&_=Ba%C5%9Fkan%20T%C3%BCrkmen%E2%80%99den%2017%20A%C4%9Fustos%20Mesaj%C4%B1",
+   "url": "https://tusf.org.tr/Haber?b=c20cea70-54fd-424d-a4ea-3841c46d93f7&bid=4435&_=%C3%9CN%C4%B0L%C4%B0G%E2%80%99de%20Hedefe%20Tam%20%C4%B0sabet",
    "kind": "html",
    "score": 43.0,
    "item_count": 8,
    "dated_ratio": 1.0,
-   "label": "BAŞKAN TÜRKMEN’DEN 17 AĞUSTOS MESAJI",
+   "label": "ÜNİLİG’DE HEDEFE TAM İSABET",
    "sample": [
-    "BAŞKAN TÜRKMEN: GENÇLERE YENİ YOLCULUKLARINDA BAŞARILAR",
-    "Başkan Türkmen’den 17 Ağustos Mesajı",
-    "TÜSF Triatlon Milli Kafilesini İsviçre'ye Uğurladı"
+    "ÜNİLİG’de Hedefe Tam İsabet",
+    "ÜNİLİG Kick Boks’ta 647 Sporcu Burdur’da",
+    "Korumalı Futbol Ligi 1. Hafta Fikstürü Hk."
    ]
   },
   {
-   "url": "https://tusf.org.tr/Haber?b=023d7079-def7-40ff-a156-30124f1db311&bid=4380&_=T%C3%9CSF%20Triatlon%20Milli%20Kafilesini%20%C4%B0svi%C3%A7re",
+   "url": "https://tusf.org.tr/Haber?b=03c53b46-914b-4fff-bf35-cf8898109ef6&bid=4434&_=%C3%9CN%C4%B0L%C4%B0G%20Kick%20Boks%E2%80%99ta%20647%20Sporcu%20Burdur%E2%80%99da",
    "kind": "html",
    "score": 43.0,
    "item_count": 8,
    "dated_ratio": 1.0,
-   "label": "TÜSF TRİATLON MİLLİ KAFİLESİNİ İSVİÇRE'YE UĞURLADI",
+   "label": "ÜNİLİG KİCK BOKS’TA 647 SPORCU BURDUR’DA",
    "sample": [
-    "BAŞKAN TÜRKMEN: GENÇLERE YENİ YOLCULUKLARINDA BAŞARILAR",
-    "Başkan Türkmen’den 17 Ağustos Mesajı",
-    "TÜSF Triatlon Milli Kafilesini İsviçre'ye Uğurladı"
+    "ÜNİLİG’de Hedefe Tam İsabet",
+    "ÜNİLİG Kick Boks’ta 647 Sporcu Burdur’da",
+    "Korumalı Futbol Ligi 1. Hafta Fikstürü Hk."
    ]
   }
  ],
@@ -1880,41 +1955,44 @@
   {
    "url": "https://tif.org.tr/duyurular",
    "kind": "html",
-   "score": 43.55555555555556,
-   "item_count": 18,
-   "dated_ratio": 0.7777777777777778,
-   "label": "Tüm Duyurular",
+   "score": 45.333333333333336,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "Duyurular",
    "sample": [
-    "OLAĞAN MALİ GENEL KURUL DUYURUSU",
-    "ÖNEMLİ DUYURU – SAĞLIK RAPORU HAKKINDA",
-    "İLK YARDIM KURSU"
+    "ALLAHUEKBER DAĞLARI ŞEHİTLERİNİ ANMA MİLLÎ BİLİNÇ KAMPI – ÖNEMLİ DUYURU",
+    "Kas BAŞSAĞLIĞI 25 Kasım 2026",
+    "Kas BAŞSAĞLIĞI 20 Kasım 2026"
    ]
   },
   {
    "url": "https://tif.org.tr/haberler",
    "kind": "html",
-   "score": 31.0,
-   "item_count": 25,
-   "dated_ratio": 0.0,
-   "label": "Tüm Haberler",
+   "score": 40.333333333333336,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "Medya",
    "sample": [
-    "ZİYARET - KONYA GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
-    "ZİYARET - ANKARA GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
-    "ZİYARET - TİKA"
+    "DÜNYA GÖNÜLLÜLER GÜNÜ",
+    "MAURITIUS - HİNT OKYANUSU BÖLGE TOPLANTISI",
+    "ŞEHİTLERİMİZ..."
+   ]
+  },
+  {
+   "url": "https://tif.org.tr/duyurular/bassagligi-166",
+   "kind": "html",
+   "score": 34.666666666666664,
+   "item_count": 3,
+   "dated_ratio": 1.0,
+   "label": "25 Kas BAŞSAĞLIĞI 25 Kasım 2026",
+   "sample": [
+    "ALLAHUEKBER DAĞLARI ŞEHİTLERİNİ ANMA MİLLÎ BİLİNÇ KAMPI – ÖNEMLİ DUYURU",
+    "BAŞSAĞLIĞI 20 Kasım 2026",
+    "ZARARLARDAN KORUNMA İLE İLGİLİ ÖNEMLİ DUYURU"
    ]
   }
  ],
- "oryantiring": [
-  {
-   "url": "https://oryantiring.org.tr/haberler",
-   "kind": "headings",
-   "score": 30,
-   "item_count": 10,
-   "dated_ratio": 0,
-   "label": "baslik listesi",
-   "sample": []
-  }
- ],
+ "oryantiring": [],
  "gsb": [
   {
    "url": "https://gsb.gov.tr/tr/haberler",
@@ -1924,35 +2002,35 @@
    "dated_ratio": 1.0,
    "label": "Basın Odası",
    "sample": [
-    "BAKAN BAK AKDENİZ OYUNLARI’NDA MÜCADELE EDECEK MİLLİ SPORCULARA BAŞARI DİLEDİ",
-    "BAKAN BAK’TAN SÜPER LİG 2026-2027 SEZONU AÇILIŞ MESAJI",
-    "COP31 GENÇLİK İKLİM İDEATHONU BAŞVURULARI BAŞLADI"
+    "BAKAN BAK’TAN DÜNYA ŞAMPİYONU MİLLİ YÜZÜCÜ EMRE SAKÇI İÇİN TEBRİK MESAJI",
+    "“EN ÜCRA KÖŞELERE KADAR SPOR TESİSLERİ YAPIYORUZ”",
+    "BAKAN BAK’TAN HALKBANK GENÇİZ ZİRVESİ’NDE GENÇLERE MÜCADELE TAVSİYESİ"
    ]
   },
   {
-   "url": "https://gsb.gov.tr/tr/haber-detay/302555-bakan-bak-akdeniz-oyunlarinda-mucadele-edecek-milli-sporculara-basari-diledi",
+   "url": "https://gsb.gov.tr/tr/haber-detay/305980-bakan-baktan-dunya-sampiyonu-milli-yuzucu-emre-sakci-icin-tebrik-mesaji",
    "kind": "html",
    "score": 43.0,
    "item_count": 8,
    "dated_ratio": 1.0,
    "label": "Devamını Oku",
    "sample": [
-    "BAKAN BAK AKDENİZ OYUNLARI’NDA MÜCADELE EDECEK MİLLİ SPORCULARA BAŞARI DİLEDİ",
-    "BAKAN BAK’TAN SÜPER LİG 2026-2027 SEZONU AÇILIŞ MESAJI",
-    "COP31 GENÇLİK İKLİM İDEATHONU BAŞVURULARI BAŞLADI"
+    "BAKAN BAK’TAN DÜNYA ŞAMPİYONU MİLLİ YÜZÜCÜ EMRE SAKÇI İÇİN TEBRİK MESAJI",
+    "“EN ÜCRA KÖŞELERE KADAR SPOR TESİSLERİ YAPIYORUZ”",
+    "BAKAN BAK’TAN HALKBANK GENÇİZ ZİRVESİ’NDE GENÇLERE MÜCADELE TAVSİYESİ"
    ]
   },
   {
-   "url": "https://gsb.gov.tr/tr/haber-detay/302455-bakan-baktan-super-lig-2026-2027-sezonu-acilis-mesaji",
+   "url": "https://gsb.gov.tr/tr/haber-detay/305966-en-ucra-koselere-kadar-spor-tesisleri-yapiyoruz",
    "kind": "html",
    "score": 43.0,
    "item_count": 8,
    "dated_ratio": 1.0,
    "label": "Devamını Oku",
    "sample": [
-    "BAKAN BAK AKDENİZ OYUNLARI’NDA MÜCADELE EDECEK MİLLİ SPORCULARA BAŞARI DİLEDİ",
-    "BAKAN BAK’TAN SÜPER LİG 2026-2027 SEZONU AÇILIŞ MESAJI",
-    "COP31 GENÇLİK İKLİM İDEATHONU BAŞVURULARI BAŞLADI"
+    "BAKAN BAK’TAN DÜNYA ŞAMPİYONU MİLLİ YÜZÜCÜ EMRE SAKÇI İÇİN TEBRİK MESAJI",
+    "“EN ÜCRA KÖŞELERE KADAR SPOR TESİSLERİ YAPIYORUZ”",
+    "BAKAN BAK’TAN HALKBANK GENÇİZ ZİRVESİ’NDE GENÇLERE MÜCADELE TAVSİYESİ"
    ]
   }
  ],
@@ -1971,7 +2049,7 @@
    ]
   },
   {
-   "url": "https://olimpiyat.org.tr/Haber-Detay/tmok-destegiyle-plaj-voleybolu-antrenor-gelisim-kursu-duzenlendi/12053",
+   "url": "https://olimpiyat.org.tr/Haber-Detay/tmok-destegiyle-ijf-akademi-1-seviye-antrenor-pratik-egitim-semineri-duzenlendi/12118",
    "kind": "render",
    "score": 48.25,
    "item_count": 56,
@@ -1984,7 +2062,7 @@
    ]
   },
   {
-   "url": "https://olimpiyat.org.tr/Haber-Detay/los-angeles-2028-olimpiyat-oyunlarina-son-2-yil/12049",
+   "url": "https://olimpiyat.org.tr/Haber-Detay/2025-turkiye-fair-play-odulleri-sahiplerini-buldu/12117",
    "kind": "render",
    "score": 48.25,
    "item_count": 56,
@@ -1999,29 +2077,16 @@
  ],
  "kaykay": [
   {
-   "url": "https://kaykay.org.tr",
-   "kind": "html",
-   "score": 43.0,
-   "item_count": 8,
-   "dated_ratio": 1.0,
-   "label": "duyurular",
-   "sample": [
-    "Kayseri’de Kaykay ile Değişen Hayatlar TRT Spor Yıldız’... 13 Ağustos 2026",
-    "Karaman’da Tekerlekli Sürat Pateni Heyecanı Sona Erdi 12 Ağustos 2026",
-    "Tekerlekli Paten Türkiye Şampiyonası Final Etabı 12 Ağustos 2026"
-   ]
-  },
-  {
    "url": "https://kaykay.org.tr/blog",
    "kind": "html",
-   "score": 42.0,
-   "item_count": 7,
-   "dated_ratio": 1.0,
+   "score": 24.555555555555557,
+   "item_count": 9,
+   "dated_ratio": 0.2222222222222222,
    "label": "Duyurular",
    "sample": [
-    "Adana İl Temsilcimiz Resul Bozkurt, Başkanımız Fahrettin Yıldız'ı Makamında Ziyaret Etti",
-    "Mutlu Patenler Projesi Tekerlekli Paten 1. Kademe Yardımcı Antrenörlük Kursu",
-    "Başkanımız Fahrettin Yıldız, Yatırım ve İşletmeler Genel Müdürü Prof. Dr. Süleyman Şahin’i Makamında Ziyaret Etti"
+    "Federasyonumuzdan Türkiye Karate Şampiyonasına Ziyaret",
+    "Türkiye Ragbi Federasyonuna Ziyaret",
+    "Kayseri Bem-Bir-Sen Şube Başkanı Mehmet Karakaş’tan Federasyonumuza Ziyaret"
    ]
   }
  ],
@@ -2034,9 +2099,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Türkiye Yamaç Paraşütü Mesafe Yarışması Karapınar 2026 Başvuru Süresi Uzatıldı",
-    "Yamaç Paraşütü Kanatlarının Uçabilirlik Kontrolleri ve Teknik Uygunluk Testleri Yetkilendirme Süreci Hakkında Önemli Duyuru",
-    "İnsansız Hava Araçları (Drone Soccer) Yarışma Talimatı Yayımlandı"
+    "2027 Yılı Yamaç Paraşütü Mesafe ve Hedef Millî Takım Kadroları Açıklandı",
+    "Türkiye Yeşilay Paramotor Slalom Şampiyonası Kızkalesi’nde Düzenlenecek",
+    "Hava Modelciliği Aday Hakem Kursu Trabzon’da Düzenlenecek"
    ]
   },
   {
@@ -2047,9 +2112,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Türkiye Yamaç Paraşütü Mesafe Yarışması Karapınar 2026 Başvuru Süresi Uzatıldı",
-    "Yamaç Paraşütü Kanatlarının Uçabilirlik Kontrolleri ve Teknik Uygunluk Testleri Yetkilendirme Süreci Hakkında Önemli Duyuru",
-    "İnsansız Hava Araçları (Drone Soccer) Yarışma Talimatı Yayımlandı"
+    "2027 Yılı Yamaç Paraşütü Mesafe ve Hedef Millî Takım Kadroları Açıklandı",
+    "Türkiye Yeşilay Paramotor Slalom Şampiyonası Kızkalesi’nde Düzenlenecek",
+    "Hava Modelciliği Aday Hakem Kursu Trabzon’da Düzenlenecek"
    ]
   },
   {
@@ -2060,30 +2125,51 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Türkiye Yamaç Paraşütü Mesafe Yarışması Karapınar 2026 Başvuru Süresi Uzatıldı",
-    "Yamaç Paraşütü Kanatlarının Uçabilirlik Kontrolleri ve Teknik Uygunluk Testleri Yetkilendirme Süreci Hakkında Önemli Duyuru",
-    "İnsansız Hava Araçları (Drone Soccer) Yarışma Talimatı Yayımlandı"
+    "2027 Yılı Yamaç Paraşütü Mesafe ve Hedef Millî Takım Kadroları Açıklandı",
+    "Türkiye Yeşilay Paramotor Slalom Şampiyonası Kızkalesi’nde Düzenlenecek",
+    "Hava Modelciliği Aday Hakem Kursu Trabzon’da Düzenlenecek"
    ]
   }
  ],
  "shgm": [
   {
-   "url": "https://shgm.gsb.gov.tr/HaberListesi/1",
-   "kind": "render",
-   "score": 30,
-   "item_count": 16,
-   "dated_ratio": 0,
-   "label": "haber listesi (render)",
-   "sample": []
-  },
-  {
    "url": "https://shgm.gsb.gov.tr/Federasyonlar/28/2/Federasyonlar",
    "kind": "render",
-   "score": 20,
-   "item_count": 153,
-   "dated_ratio": 0,
-   "label": "federasyon duyurulari (render)",
-   "sample": []
+   "score": 74.92899408284023,
+   "item_count": 169,
+   "dated_ratio": 1.0,
+   "label": "Federasyon Duyuruları (render)",
+   "sample": [
+    "8. OLAĞAN MALİ GENEL KURULU DİVAN KURULU TOPLANTI TUTANAĞI",
+    "YÖNETİM KURULU FAALİYET RAPORU",
+    "YILI TASLAK FAALİYET PROGRAMI"
+   ]
+  },
+  {
+   "url": "https://shgm.gsb.gov.tr",
+   "kind": "render",
+   "score": 40.0,
+   "item_count": 8,
+   "dated_ratio": 1.0,
+   "label": "ana sayfa (render)",
+   "sample": [
+    "Aralık 2026 Pazar Brezilya’nın Rio de Janeiro kentinde düzenlenen ISF Gymnasiade 2026’da mücadele eden milli atletimiz Eylül Dönmez, üç adım atlama…",
+    "Aralık 2026 Pazar Brezilya’nın Rio de Janeiro kentinde düzenlenen ISF Gymnasiade 2026’da mücadele eden milli karatecilerimizden Mehdi Hüseyin Akçay…",
+    "Aralık 2026 Pazar Çin’de düzenlenen Dünya Kısa Kulvar Yüzme Şampiyonası’nda mücadele eden milli yüzücümüz Emre Sakçı, erkekler 50 metre kurbağalama…"
+   ]
+  },
+  {
+   "url": "https://shgm.gsb.gov.tr/HaberListesi/1",
+   "kind": "render",
+   "score": 28.0,
+   "item_count": 16,
+   "dated_ratio": 0.0,
+   "label": "SHGM Gündemi (render)",
+   "sample": [
+    "Milli bocce sporcularımızdan 6 madalya!",
+    "Eskrimcimiz Furkan’dan tarihi başarı!",
+    "Atletizmde altın madalya!"
+   ]
   }
  ],
  "sportoto": [
@@ -2095,9 +2181,9 @@
    "dated_ratio": 1.0,
    "label": "Haberler (render)",
    "sample": [
-    "BAKAN BAK’TAN SÜPER LİG 2026-2027 SEZONU AÇILIŞ MESAJI",
-    "BAKAN BAK’TAN DOWN JUDO MİLLİ TAKIMI İÇİN TEBRİK MESAJI",
-    "BAKAN BAK’TAN AVRUPA ŞAMPİYONU İLKE ÖZYÜKSEL MİHRİOĞLU İÇİN TEBRİK MESAJI"
+    "“EN ÜCRA KÖŞELERE KADAR SPOR TESİSLERİ YAPIYORUZ”",
+    "BAKAN BAK DOWN FUTSAL MİLLİ TAKIMI İLE MAÇ YAPTI",
+    "İSTANBUL 2027 AVRUPA OYUNLARI'NA 200 GÜN KALDI!"
    ]
   },
   {
@@ -2108,9 +2194,9 @@
    "dated_ratio": 0.0,
    "label": "ana sayfa (render)",
    "sample": [
-    "BAKAN BAK, ÖZEL SPORCULAR İLE BİR ARAYA GELDİ",
-    "BAKAN BAK’TAN MİLLİ ATICILAR İÇİN TEBRİK MESAJI.",
-    "BAKAN BAK 18 YAŞ ALTI KADIN VOLEYBOL MİLLİ TAKIMINI TEBRİK ETTİ"
+    "BAKAN BAK’TAN ABDULLAH ÖZTÜRK VE EBRU ACER İÇİN TEBRİK MESAJI",
+    "BAKAN BAK ÖZEL SPORCULAR DOWN YÜZME MİLLİ TAKIMINI KABUL ETTİ",
+    "BAKAN DR. OSMAN AŞKIN BAK RİZE’DE"
    ]
   }
  ],
@@ -2123,9 +2209,9 @@
    "dated_ratio": 1.0,
    "label": "WordPress REST",
    "sample": [
-    "Türkiye Milli ParalimpikKomitesi’nden Los Angeles 2028 Yolculuğuna Stratejik Rehber: “Paralimpik Sporlar El Kitabı” Yayımlandı",
-    "Türkiye, Mersin’de Düzenlenen 2026 IBSA Görme Engelliler Avrupa Halter Şampiyonası’nı 29 Madalya İl Tamamladı",
-    "Dünya Bedensel Engelliler Gençlik Oyunları Mersin’de Tamamlandı"
+    "TMPK 2026–2032 Stratejik Planı Yayımlandı",
+    "IBSA Powerlifting & Bench Press Dünya Şampiyonası İstanbul’da Başlıyor",
+    "2028 Olimpiyat ve Paralimpik Oyunları’nın Resmî Sloganını Açıkladı"
    ]
   },
   {
@@ -2136,9 +2222,9 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Türkiye Milli ParalimpikKomitesi’nden Los Angeles 2028 Yolculuğuna Stratejik Rehber: “Paralimpik Sporlar El Kitabı” Yayımlandı",
-    "Türkiye, Mersin’de Düzenlenen 2026 IBSA Görme Engelliler Avrupa Halter Şampiyonası’nı 29 Madalya İl Tamamladı",
-    "Dünya Bedensel Engelliler Gençlik Oyunları Mersin’de Tamamlandı"
+    "TMPK 2026–2032 Stratejik Planı Yayımlandı",
+    "IBSA Powerlifting & Bench Press Dünya Şampiyonası İstanbul’da Başlıyor",
+    "2028 Olimpiyat ve Paralimpik Oyunları’nın Resmî Sloganını Açıkladı"
    ]
   },
   {
@@ -2149,28 +2235,67 @@
    "dated_ratio": 1.0,
    "label": "RSS",
    "sample": [
-    "Türkiye Milli ParalimpikKomitesi’nden Los Angeles 2028 Yolculuğuna Stratejik Rehber: “Paralimpik Sporlar El Kitabı” Yayımlandı",
-    "Türkiye, Mersin’de Düzenlenen 2026 IBSA Görme Engelliler Avrupa Halter Şampiyonası’nı 29 Madalya İl Tamamladı",
-    "Dünya Bedensel Engelliler Gençlik Oyunları Mersin’de Tamamlandı"
+    "TMPK 2026–2032 Stratejik Planı Yayımlandı",
+    "IBSA Powerlifting & Bench Press Dünya Şampiyonası İstanbul’da Başlıyor",
+    "2028 Olimpiyat ve Paralimpik Oyunları’nın Resmî Sloganını Açıkladı"
    ]
   }
  ],
  "gelenekselsporlar": [
   {
-   "url": "https://www.gsdf.gov.tr/tr/haberler",
+   "url": "https://gsdf.gov.tr/tr/haberler/haberler",
    "kind": "html",
-   "score": 74.06323185011709,
-   "item_count": 427,
-   "dated_ratio": 0.9625292740046838,
-   "label": "tr/haberler",
+   "score": 75.0,
+   "item_count": 181,
+   "dated_ratio": 1.0,
+   "label": "HABERLER",
    "sample": [
-    "Halat Çekme Aday Hakem Kursu Ağustos 2026 14.08.2026 Duyurular",
-    "Mangala Oyunu Aday Hakem Kursu Sonuçları 2026 03.07.2026 Duyurular",
-    "Büyük Heyecanın İkinci Adımı: Minikler ve Yıldızlar Türkiye Şampiyonası 15.06.2026 Duyurular"
+    "Mas Güreşinde Tarihi Başarı: İlk Katılımda Dünya Üçüncülüğü",
+    "Geleneksel Oyunlar Kosova’da Gençlerle Buluştu.",
+    "GSDF Riyad'daki Etnospor Kültür Festivalinde Yerini Aldı."
+   ]
+  },
+  {
+   "url": "https://gsdf.gov.tr/tr/haberler/duyurular",
+   "kind": "html",
+   "score": 73.0,
+   "item_count": 260,
+   "dated_ratio": 0.9384615384615385,
+   "label": "DUYURULAR",
+   "sample": [
+    "TGSDF 9. Mali Genel Kurul Toplantı Tutanağı",
+    "Onikitaş Oyunu Aday Hakem Kursu İstanbul Sınav Sonuçları-Eylül 2026",
+    "Mangala Oyunu Aday Hakem Kursu İstanbul Sınav Sonuçları-Eylül 2026"
+   ]
+  },
+  {
+   "url": "https://www.gsdf.gov.tr/tr/haberler/duyurular",
+   "kind": "html",
+   "score": 73.0,
+   "item_count": 260,
+   "dated_ratio": 0.9384615384615385,
+   "label": "liste",
+   "sample": [
+    "TGSDF 9. Mali Genel Kurul Toplantı Tutanağı",
+    "Onikitaş Oyunu Aday Hakem Kursu İstanbul Sınav Sonuçları-Eylül 2026",
+    "Mangala Oyunu Aday Hakem Kursu İstanbul Sınav Sonuçları-Eylül 2026"
    ]
   }
  ],
  "kurek": [
+  {
+   "url": "https://tkf.gov.tr/tr/duyurular",
+   "kind": "html",
+   "score": 47.0,
+   "item_count": 12,
+   "dated_ratio": 1.0,
+   "label": "DUYURULAR",
+   "sample": [
+    "Beach Sprint 2027 - Yeni Yeteneklerin Belirlenmesi ve İzlenmesi - Milli Takım Aday Sporcu Havuzunun Genişletilmesi",
+    "Hakem Vize ve Gelişim Semineri",
+    "Klasik Kürek Milli Takım Seçme Testi - Aralık 2026"
+   ]
+  },
   {
    "url": "https://tkf.gov.tr/tr/haberler",
    "kind": "html",
@@ -2179,22 +2304,9 @@
    "dated_ratio": 1.0,
    "label": "MEDYA MERKEZİ",
    "sample": [
-    "03 Temmuz 2026 Olimpik Eğitimde Yeni Dönem - detay >",
-    "17 Nisan 2026 Federasyon Başkanımız Sayın Erhan Ertürk'ten Adana Valisi Sayın Mustafa Yavuz'a ziyaret - detay >",
-    "11 Şubat 2026 Los Angeles 2028 Olimpiyatlarında Kürek Dalında 1500 Metrelik Yarışma Mesafesi Neleri Değiştirebilir? - Makale - Sn. Recep Selim AKICI - detay >"
-   ]
-  },
-  {
-   "url": "https://tkf.gov.tr/tr/duyurular",
-   "kind": "html",
-   "score": 46.166666666666664,
-   "item_count": 12,
-   "dated_ratio": 1.0,
-   "label": "DUYURULAR",
-   "sample": [
-    "9. MALİ GENEL KURUL",
-    "2026 Yeşilay Gençler Türkiye Şampiyonası Hakem Görevlendirme",
-    "9. MALİ GENEL KURUL KURA ÇEKİMİ"
+    "Sakarya Mollaköy Kürek Parkuru İçin Tarihi Adım Atıldı",
+    "Başkanımız Erhan Ertürk’ten Sakarya Gençlik ve Spor İl Müdürü Cemil Boz’a Ziyaret",
+    "Olimpik Eğitimde Yeni Dönem"
    ]
   }
  ]

@@ -1,5 +1,74 @@
 [
  {
+  "id": "4747248530e12fcb",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52205",
+  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-17T21:09:17+00:00",
+  "first_seen_at": "2026-12-17T21:09:17+00:00",
+  "source": "html"
+ },
+ {
+  "id": "93d0ecc04e96c2d9",
+  "federation": "triatlon",
+  "federation_name": "Türkiye Triatlon Federasyonu",
+  "federation_short": "TTF",
+  "title": "Triatlon faaliyet takviminde değişiklik",
+  "url": "https://triatlon.org.tr",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-17T21:07:54+00:00",
+  "first_seen_at": "2026-12-17T21:07:54+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "dca3ad0c10d60f76",
+  "federation": "eskrim",
+  "federation_name": "Türkiye Eskrim Federasyonu",
+  "federation_short": "TEF",
+  "title": "Eskrim faaliyet takviminde değişiklik",
+  "url": "https://www.eskrim.org.tr/faaliyet-takvimine-alinan-kamplar-hakkinda-2196.html",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-17T21:07:52+00:00",
+  "first_seen_at": "2026-12-17T21:07:52+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "38a4f0afb43366dc",
+  "federation": "voleybol",
+  "federation_name": "Türkiye Voleybol Federasyonu",
+  "federation_short": "TVF",
+  "title": "Voleybol faaliyet takviminde değişiklik",
+  "url": "https://tvf.org.tr/_dosyalar/Lig_Sezon_Arsivi/Genel_Fiksturler/2026-2027_genel_fikstur.xlsx",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-17T21:07:50+00:00",
+  "first_seen_at": "2026-12-17T21:07:50+00:00",
+  "source": "takvim-excel"
+ },
+ {
   "id": "a430cc2ee8a6ef11",
   "federation": "hentbol",
   "federation_name": "Türkiye Hentbol Federasyonu",
@@ -15,6 +84,21 @@
   "published_at": "2026-12-17T18:27:10+00:00",
   "first_seen_at": "2026-12-17T16:29:21+00:00",
   "source": "api"
+ },
+ {
+  "id": "52caf6992050627b",
+  "federation": "okculuk",
+  "federation_name": "Türkiye Okçuluk Federasyonu",
+  "federation_short": "TOF",
+  "title": "Milli Takımımız 2028 Olimpiyat Oyunları Hazırlık Kampında",
+  "url": "https://www.okculuk.org.tr/milli-takimimiz-2028-olimpiyat-oyunlari-hazirlik-kampinda/",
+  "summary": "2028 Los Angeles Olimpiyat Oyunları hazırlıklarını sürdüren Okçuluk Milli Takımımız, 14–18 Aralık 2026 tarihleri arasında Antalya Gloria Sports Arena’da çalışmalarına devam ediyor. Almanya, Belçika, Hindistan ve İspanya milli takımlarının katılımlarıyla uluslararası nitelik kazanan hazırlık kampı, farklı ülkelerin sporcularını ve teknik ekiplerini bir araya getiriyor. Türk okçuluğunun elde ettiği başarılar ve antrenman sistemimize duyulan ilgi doğrultusunda […]",
+  "image": "https://www.okculuk.org.tr/wp-content/uploads/2026/12/kamp1-264.jpg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-17T16:54:57+00:00",
+  "first_seen_at": "2026-12-17T21:09:17+00:00",
+  "source": "wp_json"
  },
  {
   "id": "4ec5cd1763eb26ba",
@@ -386,23 +470,6 @@
   "source": "wp_json"
  },
  {
-  "id": "70dd7296ced88329",
-  "federation": "futbol",
-  "federation_name": "Türkiye Futbol Federasyonu",
-  "federation_short": "TFF",
-  "title": "TFF'den Mesajlar Detay Sayfası TFF",
-  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52185",
-  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-17T02:16:28+00:00",
-  "first_seen_at": "2026-12-17T02:16:28+00:00",
-  "source": "html"
- },
- {
   "id": "aa1bad35214e2314",
   "federation": "boks",
   "federation_name": "Türkiye Boks Federasyonu",
@@ -499,6 +566,25 @@
   "published_at": "2026-12-17T02:15:21+00:00",
   "first_seen_at": "2026-12-17T02:15:21+00:00",
   "source": "mevzuat"
+ },
+ {
+  "id": "f2b4a0ce94ad9381",
+  "federation": "yuzme",
+  "federation_name": "Türkiye Yüzme Federasyonu",
+  "federation_short": "TYF",
+  "title": "Antrenör Belgesi Denklik Başvuru Sürecinde Yapılan Değişiklik Hakkında Duyuru",
+  "url": "https://www.tyf.gov.tr/haber/antrenor-belgesi-denklik-basvuru-surecinde-yapilan-degisiklik-hakkinda-duyuru.html",
+  "summary": "ANTRENÖR BELGESİ DENKLİK BAŞVURU SÜRECİNDE YAPILAN DEĞİŞİKLİK HAKKINDA DUYURU Türkiye Yüzme Federasyonu Başkanlığına yapılan antrenör belgesi denklik başvurularında, başvuru süreçlerinin dijital ortamda yürütülmesi amacıyla fiziki evrak gönderim uygulaması kaldırılmıştır. Bu kapsamda, daha önce dilekçe ve transkript belgelerinin kargo yoluyla Federasyonumuza gönderilmesi şeklinde yürütülen başvuru süreci, bundan böyle yalnızca e-Devlet üzerinden Spor Bilgi Sistemi aracılığıyla gerçekleştirilecektir. 1 ARALIK 2026 tarihine kadar başvuru evraklarını fiziki olarak Federasyonumuza göndermemiş olan",
+  "image": "https://dosya.tyf.gov.tr/public/image/news/default/default_y.jpg",
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "vize",
+   "burs"
+  ],
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T21:09:17+00:00",
+  "source": "html"
  },
  {
   "id": "c517c392787e7598",
@@ -3192,6 +3278,24 @@
   "source": "html"
  },
  {
+  "id": "85591c497711d1dd",
+  "federation": "voleybol",
+  "federation_name": "Türkiye Voleybol Federasyonu",
+  "federation_short": "TVF",
+  "title": "3. Kademe Kıdemli Antrenör Uygulama Eğitim Kursu Katılımcı İsim Listesi, Bütünleme Adayları İsim Listesi, Ders Programı ve Ders Notları Açıklandı - Türkiye Voleybol Federasyonu | TVF",
+  "url": "https://tvf.org.tr/icerik/3-kademe-kidemli-antrenor-uygulama-egitim-kursu-katilimci-isim-listesi-butunleme-adaylari-isim-listesi-ders-programi-ve-ders-notlari-aciklandi",
+  "summary": "17 Aralık 2026 3. Kademe Kıdemli Antrenör Uygulama Eğitim Kursu Katılımcı İsim Listesi, Bütünleme Adayları İsim Listesi, Ders Programı ve Ders Notları Açıklandı 23-27 Aralık 2026 tarihleri arasında Sakarya’da yapılacak 3. Kademe Kıdemli Antrenör Uygulama Eğitim Kursu’na katılmaya hak kazanan adayların isim listesi, bütünleme adaylarının isim listesi, ders programı ve ders notları yayınlanmıştır. -Katılımcı isim listesi -Bütünleme katılımcı isim listesi -Ders programı -Ders notları Müsabaka ve Antrenman Analizi Voleybola Özel Atletik Performans ve Metotları Liderlik ve Üst Düzey Yönetim İlkeler",
+  "image": null,
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "kurs"
+  ],
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T21:09:17+00:00",
+  "source": "html"
+ },
+ {
   "id": "88d5d779f92c49a6",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -4863,6 +4967,23 @@
   "source": "headings"
  },
  {
+  "id": "5cd3b491251958f8",
+  "federation": "bric",
+  "federation_name": "Türkiye Briç Federasyonu",
+  "federation_short": "TBF",
+  "title": "Nermin Bingöl Karışık İkili Şampiyonasından kareler",
+  "url": "https://tbricfed.org.tr/posts/2026-nermin-bingol-karisik-ikili-sampiyonasindan-kareler",
+  "summary": "",
+  "image": null,
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-13T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T21:09:17+00:00",
+  "source": "html"
+ },
+ {
   "id": "04badd76b2c56aa7",
   "federation": "yuzme",
   "federation_name": "Türkiye Yüzme Federasyonu",
@@ -5031,121 +5152,5 @@
   "published_at": "2026-12-12T11:05:27+00:00",
   "first_seen_at": "2026-12-12T11:05:27+00:00",
   "source": "html"
- },
- {
-  "id": "effc04a1f33e453b",
-  "federation": "hokey",
-  "federation_name": "Türkiye Hokey Federasyonu",
-  "federation_short": "THF",
-  "title": "FAALİYET DUYURUSU",
-  "url": "https://www.turkhokey.gov.tr/haber/10223/faaliyet-duyurusu",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-12T11:05:27+00:00",
-  "first_seen_at": "2026-12-12T11:05:27+00:00",
-  "source": "html"
- },
- {
-  "id": "c64e30b9a17abea1",
-  "federation": "hokey",
-  "federation_name": "Türkiye Hokey Federasyonu",
-  "federation_short": "THF",
-  "title": "2025-2026 Sezonu Kadınlar & Erkekler Açık Alan Hokeyi 1. Lig Duyurusu",
-  "url": "https://www.turkhokey.gov.tr/haber/10196/2025-2026-sezonu-kadinlar-erkekler-acik-alan-hokeyi-1-lig-duyurusu",
-  "summary": "",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-12T11:05:27+00:00",
-  "first_seen_at": "2026-12-12T11:05:27+00:00",
-  "source": "html"
- },
- {
-  "id": "6a61aec60177551a",
-  "federation": "hokey",
-  "federation_name": "Türkiye Hokey Federasyonu",
-  "federation_short": "THF",
-  "title": "DİSİPLİN DUYURUSU",
-  "url": "https://www.turkhokey.gov.tr/haber/10192/disiplin-duyurusu",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-12T11:05:27+00:00",
-  "first_seen_at": "2026-12-12T11:05:27+00:00",
-  "source": "html"
- },
- {
-  "id": "5e1f25622864c465",
-  "federation": "hokey",
-  "federation_name": "Türkiye Hokey Federasyonu",
-  "federation_short": "THF",
-  "title": "Tertip Komitesi Kararı",
-  "url": "https://www.turkhokey.gov.tr/haber/10182/tertip-komitesi-karari",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-12T11:05:27+00:00",
-  "first_seen_at": "2026-12-12T11:05:27+00:00",
-  "source": "html"
- },
- {
-  "id": "6ea318334e820f7f",
-  "federation": "gelismekteolan",
-  "federation_name": "Türkiye Gelişmekte Olan Spor Branşları Federasyonu",
-  "federation_short": "GOSBF",
-  "title": "Gelişmekte Olan Branşlar faaliyet takviminde değişiklik",
-  "url": "https://www.gosbf.org.tr/10-13-eylul-2026-hemsball-gencler-ve-buyukler-turkiye-sampiyonasi-mugla-mentese/",
-  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
-  "image": null,
-  "category": "takvim",
-  "tags": [
-   "takvim",
-   "faaliyet"
-  ],
-  "published_at": "2026-12-12T10:59:07+00:00",
-  "first_seen_at": "2026-12-12T10:59:07+00:00",
-  "source": "takvim-html"
- },
- {
-  "id": "21c1ba4952e77874",
-  "federation": "cimnastik",
-  "federation_name": "Türkiye Cimnastik Federasyonu",
-  "federation_short": "TCF",
-  "title": "Cimnastik faaliyet takviminde değişiklik",
-  "url": "https://www.tcf.gov.tr/faaliyetler/",
-  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin. Takvimde 502 faaliyet listeleniyor.",
-  "image": null,
-  "category": "takvim",
-  "tags": [
-   "takvim",
-   "faaliyet"
-  ],
-  "published_at": "2026-12-12T10:58:58+00:00",
-  "first_seen_at": "2026-12-12T10:58:58+00:00",
-  "source": "takvim-html"
- },
- {
-  "id": "7e51be93c4c1bbaa",
-  "federation": "triatlon",
-  "federation_name": "Türkiye Triatlon Federasyonu",
-  "federation_short": "TTF",
-  "title": "Triatlon faaliyet takviminde değişiklik",
-  "url": "https://triatlon.org.tr",
-  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
-  "image": null,
-  "category": "takvim",
-  "tags": [
-   "takvim",
-   "faaliyet"
-  ],
-  "published_at": "2026-12-12T10:58:57+00:00",
-  "first_seen_at": "2026-12-12T10:58:57+00:00",
-  "source": "takvim-html"
  }
 ]

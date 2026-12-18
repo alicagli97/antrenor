@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T21:09:18+00:00",
- "total": 5998,
- "new_in_last_run": 516,
+ "generated_at": "2026-12-18T00:30:56+00:00",
+ "total": 5999,
+ "new_in_last_run": 518,
  "sources_ok": 64,
  "sources_failed": [
   "basketbol"
@@ -13,12 +13,12 @@
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-12-17T21:09:17+00:00",
+ "latest_published_at": "2026-12-18T00:30:55+00:00",
  "categories": {
-  "duyuru": 567,
+  "musabaka": 185,
+  "duyuru": 568,
   "takvim": 37,
-  "musabaka": 179,
-  "mevzuat": 5008,
+  "mevzuat": 5002,
   "kurs": 167,
   "haber": 40
  },
@@ -40,7 +40,7 @@
   }
  ],
  "federation_counts": {
-  "futbol": 130,
+  "futbol": 132,
   "triatlon": 196,
   "eskrim": 123,
   "voleybol": 115,
@@ -49,7 +49,7 @@
   "bedenselengelliler": 16,
   "masatenisi": 32,
   "dagcilik": 548,
-  "ragbi": 67,
+  "ragbi": 66,
   "boks": 26,
   "beyzbol": 11,
   "gormeengelliler": 42,
@@ -63,7 +63,7 @@
   "buzpateni": 433,
   "gelismekteolan": 29,
   "badminton": 28,
-  "gsb": 705,
+  "gsb": 700,
   "ozelsporcular": 145,
   "izcilik": 583,
   "oryantiring": 64,
@@ -90,7 +90,7 @@
   "taekwondo": 10,
   "karate": 6,
   "sportoto": 12,
-  "bric": 8,
+  "bric": 13,
   "hokey": 21,
   "paralimpik": 2,
   "otomobil": 30,

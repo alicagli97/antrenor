@@ -1,24 +1,27 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T00:30:56+00:00",
+ "generated_at": "2026-12-18T06:34:40+00:00",
  "total": 5999,
- "new_in_last_run": 518,
- "sources_ok": 64,
+ "new_in_last_run": 506,
+ "sources_ok": 60,
  "sources_failed": [
-  "basketbol"
+  "basketbol",
+  "bisiklet",
+  "boks",
+  "dagcilik",
+  "isitmeengelliler"
  ],
  "sources_empty": [
-  "bisiklet",
   "kayak"
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-12-18T00:30:55+00:00",
+ "latest_published_at": "2026-12-18T06:30:03+00:00",
  "categories": {
+  "mevzuat": 5002,
   "musabaka": 185,
   "duyuru": 568,
   "takvim": 37,
-  "mevzuat": 5002,
   "kurs": 167,
   "haber": 40
  },
@@ -40,8 +43,8 @@
   }
  ],
  "federation_counts": {
+  "triatlon": 197,
   "futbol": 132,
-  "triatlon": 196,
   "eskrim": 123,
   "voleybol": 115,
   "hentbol": 43,
@@ -49,7 +52,7 @@
   "bedenselengelliler": 16,
   "masatenisi": 32,
   "dagcilik": 548,
-  "ragbi": 66,
+  "ragbi": 65,
   "boks": 26,
   "beyzbol": 11,
   "gormeengelliler": 42,

@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T08:04:18+00:00",
+ "generated_at": "2026-12-19T09:00:37+00:00",
  "total": 5998,
- "new_in_last_run": 373,
+ "new_in_last_run": 0,
  "sources_ok": 44,
  "sources_failed": [
   "atletizm",
@@ -31,7 +31,10 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": null,
+ "partial_run": [
+  "basketbol",
+  "binicilik"
+ ],
  "latest_published_at": "2026-12-19T08:04:17+00:00",
  "categories": {
   "duyuru": 605,

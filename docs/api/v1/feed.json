@@ -1,17 +1,19 @@
 [
  {
-  "id": "073d9202fff976f9",
+  "id": "e55db90fe4703b5c",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
   "federation_short": "TFF",
   "title": "TFF'den Mesajlar Detay Sayfası TFF",
-  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52218",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52210",
   "summary": "",
   "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-20T00:54:26+00:00",
-  "first_seen_at": "2026-12-20T00:54:26+00:00",
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-20T06:14:27+00:00",
+  "first_seen_at": "2026-12-20T06:14:27+00:00",
   "source": "html"
  },
  {
@@ -4728,6 +4730,21 @@
   "source": "html"
  },
  {
+  "id": "88d5d779f92c49a6",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "Tahkim Kurulu Kararları TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=247&ftxtID=52194",
+  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-17T09:40:11+00:00",
+  "source": "html"
+ },
+ {
   "id": "4fb85ac513039e6f",
   "federation": "yuzme",
   "federation_name": "Türkiye Yüzme Federasyonu",
@@ -5106,23 +5123,5 @@
   "published_at": "2026-12-14T14:41:28+00:00",
   "first_seen_at": "2026-12-15T05:03:06+00:00",
   "source": "api"
- },
- {
-  "id": "af4b702aea7e3b10",
-  "federation": "taekwondo",
-  "federation_name": "Türkiye Taekwondo Federasyonu",
-  "federation_short": "TTF",
-  "title": "Çevrim İçi Gelişim ve Vize Seminerleri (Katılım Yöntemi)",
-  "url": "https://www.turkiyetaekwondofed.gov.tr/cevrim-ici-gelisim-ve-vize-seminerleri-katilim-yontemi/",
-  "summary": "Federasyonumuzca 15-16-17-18 Aralık 2026 tarihleri arasında düzenlenecek olan Çevrim İçi Gelişim ve Vize Seminerleri için kullanıcı adı ve şifre bilgileriniz, e-Devlet Kapısı (Spor Bilgi Sistemi) üzerinden başvuru esnasında beyan ettiğiniz e-posta adreslerinize gönderilmiştir. Ders Başlangıç Saati: 09.00 – Ders Bitiş Saati: 17.45 Seminer Giriş Bilgileri 15-16-17 Aralık 2026 tarihli seminerler için: Kullanıcı Adı: T.C. Kimlik […]",
-  "image": "https://www.turkiyetaekwondofed.gov.tr/wp-content/uploads/2024/04/onemli-duyuru.jpg",
-  "category": "kurs",
-  "tags": [
-   "vize",
-   "burs"
-  ],
-  "published_at": "2026-12-14T12:47:52+00:00",
-  "first_seen_at": "2026-12-15T05:03:06+00:00",
-  "source": "wp_json"
  }
 ]

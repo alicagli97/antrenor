@@ -1,5 +1,55 @@
 [
  {
+  "id": "34647bbe3d884998",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "WADA 2027 Kullanımı Yasak Maddeler Listesi Yayınlandı",
+  "url": "https://www.tff.org/default.aspx?pageID=625&ftxtID=52220",
+  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-22T01:25:01+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "html"
+ },
+ {
+  "id": "e55db90fe4703b5c",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52210",
+  "summary": "",
+  "image": null,
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-22T01:25:01+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "html"
+ },
+ {
+  "id": "4b7760c7110dea48",
+  "federation": "eskrim",
+  "federation_name": "Türkiye Eskrim Federasyonu",
+  "federation_short": "TEF",
+  "title": "Eskrim faaliyet takviminde değişiklik",
+  "url": "https://www.eskrim.org.tr/faaliyet-takvimine-alinan-kamplar-hakkinda-2196.html",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-22T01:19:27+00:00",
+  "first_seen_at": "2026-12-22T01:19:27+00:00",
+  "source": "takvim-html"
+ },
+ {
   "id": "e361320614c09a48",
   "federation": "hentbol",
   "federation_name": "Türkiye Hentbol Federasyonu",
@@ -300,6 +350,25 @@
   "published_at": "2026-12-21T15:54:45+00:00",
   "first_seen_at": "2026-12-21T18:58:54+00:00",
   "source": "api"
+ },
+ {
+  "id": "8ad68e29422e44ad",
+  "federation": "dagcilik",
+  "federation_name": "Türkiye Dağcılık Federasyonu",
+  "federation_short": "TDF",
+  "title": "2027 Yılı Bilgilendirme Duyurusu",
+  "url": "https://tdf.tr/2027-yili-bilgilendirme-duyurusu/",
+  "summary": "2027 YILI BİLGİLENDİRME NOTU Türkiye Dağcılık Federasyonu olarak, 2027 yılı itibarıyla uygulanacak eğitim süreçleri, vize işlemleri, eğitimlere katılım koşulları, ücretlendirmeler, kargo işlemleri ve Spor Bilgi Sistemi (SBS) üzerinden yapılması gereken bilgi güncellemelerine ilişkin bilgilendirmeler hazırlanmıştır. Kulüplerimizin, il temsilcilerimizin, antrenörlerimizin, sporcularımızın, hakemlerimizin ve diğer görevlilerimizin herhangi bir mağduriyet yaşamamaları adına yayımlanan bilgilendirmeleri dikkatle incelemeleri ve belirtilen […]",
+  "image": "https://tdf.tr/wp-content/uploads/2026/12/2027-Bilgilendirme-Duyurusu-ve-Dag-Manzarasi.png",
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "vize",
+   "transfer"
+  ],
+  "published_at": "2026-12-21T14:35:50+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "wp_json"
  },
  {
   "id": "957068ce36151d4e",
@@ -4943,6 +5012,21 @@
   "published_at": "2026-12-21T01:58:48+00:00",
   "first_seen_at": "2026-12-21T01:58:48+00:00",
   "source": "takvim-html"
+ },
+ {
+  "id": "98d318af77aba9b9",
+  "federation": "kurek",
+  "federation_name": "Türkiye Kürek Federasyonu",
+  "federation_short": "TKF",
+  "title": "Team Türkiye Olimpik Sporcular Zirvesi’ndeyiz!",
+  "url": "https://tkf.gov.tr/tr/haberler/detay/team-turkiye-olimpik-sporcular-zirvesindeyiz",
+  "summary": "",
+  "image": "https://tkf.gov.tr/Content/31/news/foto1-detail-127656.jpeg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "html"
  },
  {
   "id": "c8870982e97b8f17",
@@ -107436,60 +107520,6 @@
   ],
   "published_at": "2026-11-28T12:23:49+00:00",
   "first_seen_at": "2026-11-28T12:23:49+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "e06ac5f04b7d1588",
-  "federation": "gsb",
-  "federation_name": "Gençlik ve Spor Bakanlığı",
-  "federation_short": "GSB",
-  "title": "Mevzuat güncellendi: Milli Takım Mensuplarının Sigortalanmaları Hakkında Yönetmelik",
-  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4151&MevzuatTur=7&MevzuatTertip=5",
-  "summary": "Gençlik ve Spor Bakanlığı mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-11-28T12:23:46+00:00",
-  "first_seen_at": "2026-11-28T12:23:46+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "6ce0298f442c4150",
-  "federation": "gsb",
-  "federation_name": "Gençlik ve Spor Bakanlığı",
-  "federation_short": "GSB",
-  "title": "Mevzuat güncellendi: İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik",
-  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5",
-  "summary": "Gençlik ve Spor Bakanlığı mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-11-28T12:23:43+00:00",
-  "first_seen_at": "2026-11-28T12:23:43+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "79db283817671bc5",
-  "federation": "gsb",
-  "federation_name": "Gençlik ve Spor Bakanlığı",
-  "federation_short": "GSB",
-  "title": "Mevzuat güncellendi: Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik",
-  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5",
-  "summary": "Gençlik ve Spor Bakanlığı mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-11-28T12:23:43+00:00",
-  "first_seen_at": "2026-11-28T12:23:43+00:00",
   "source": "mevzuat"
  }
 ]

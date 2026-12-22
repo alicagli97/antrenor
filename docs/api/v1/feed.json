@@ -1,5 +1,55 @@
 [
  {
+  "id": "34647bbe3d884998",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "WADA 2027 Kullanımı Yasak Maddeler Listesi Yayınlandı",
+  "url": "https://www.tff.org/default.aspx?pageID=625&ftxtID=52220",
+  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-22T01:25:01+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "html"
+ },
+ {
+  "id": "e55db90fe4703b5c",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52210",
+  "summary": "",
+  "image": null,
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-22T01:25:01+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "html"
+ },
+ {
+  "id": "4b7760c7110dea48",
+  "federation": "eskrim",
+  "federation_name": "Türkiye Eskrim Federasyonu",
+  "federation_short": "TEF",
+  "title": "Eskrim faaliyet takviminde değişiklik",
+  "url": "https://www.eskrim.org.tr/faaliyet-takvimine-alinan-kamplar-hakkinda-2196.html",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-22T01:19:27+00:00",
+  "first_seen_at": "2026-12-22T01:19:27+00:00",
+  "source": "takvim-html"
+ },
+ {
   "id": "e361320614c09a48",
   "federation": "hentbol",
   "federation_name": "Türkiye Hentbol Federasyonu",
@@ -300,6 +350,25 @@
   "published_at": "2026-12-21T15:54:45+00:00",
   "first_seen_at": "2026-12-21T18:58:54+00:00",
   "source": "api"
+ },
+ {
+  "id": "8ad68e29422e44ad",
+  "federation": "dagcilik",
+  "federation_name": "Türkiye Dağcılık Federasyonu",
+  "federation_short": "TDF",
+  "title": "2027 Yılı Bilgilendirme Duyurusu",
+  "url": "https://tdf.tr/2027-yili-bilgilendirme-duyurusu/",
+  "summary": "2027 YILI BİLGİLENDİRME NOTU Türkiye Dağcılık Federasyonu olarak, 2027 yılı itibarıyla uygulanacak eğitim süreçleri, vize işlemleri, eğitimlere katılım koşulları, ücretlendirmeler, kargo işlemleri ve Spor Bilgi Sistemi (SBS) üzerinden yapılması gereken bilgi güncellemelerine ilişkin bilgilendirmeler hazırlanmıştır. Kulüplerimizin, il temsilcilerimizin, antrenörlerimizin, sporcularımızın, hakemlerimizin ve diğer görevlilerimizin herhangi bir mağduriyet yaşamamaları adına yayımlanan bilgilendirmeleri dikkatle incelemeleri ve belirtilen […]",
+  "image": "https://tdf.tr/wp-content/uploads/2026/12/2027-Bilgilendirme-Duyurusu-ve-Dag-Manzarasi.png",
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "vize",
+   "transfer"
+  ],
+  "published_at": "2026-12-21T14:35:50+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "wp_json"
  },
  {
   "id": "957068ce36151d4e",
@@ -2259,6 +2328,21 @@
   "published_at": "2026-12-21T01:58:48+00:00",
   "first_seen_at": "2026-12-21T01:58:48+00:00",
   "source": "takvim-html"
+ },
+ {
+  "id": "98d318af77aba9b9",
+  "federation": "kurek",
+  "federation_name": "Türkiye Kürek Federasyonu",
+  "federation_short": "TKF",
+  "title": "Team Türkiye Olimpik Sporcular Zirvesi’ndeyiz!",
+  "url": "https://tkf.gov.tr/tr/haberler/detay/team-turkiye-olimpik-sporcular-zirvesindeyiz",
+  "summary": "",
+  "image": "https://tkf.gov.tr/Content/31/news/foto1-detail-127656.jpeg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T01:25:01+00:00",
+  "source": "html"
  },
  {
   "id": "c8870982e97b8f17",
@@ -4541,36 +4625,6 @@
   "source": "html"
  },
  {
-  "id": "a325ad5810a32491",
-  "federation": "basketbol",
-  "federation_name": "Türkiye Basketbol Federasyonu",
-  "federation_short": "TBF",
-  "title": "Türkiye Basketbol 2.Ligi'nde 11.Hafta Maçları Oynanacak 17.12.2026",
-  "url": "https://www.tbf.org.tr/haber/turkiye-basketbol-2-ligi-nde-11-hafta-maclari-oynanacak-2026-12-17",
-  "summary": "Türkiye Basketbol 2.Ligi 2026-2027 sezonunda 11.hafta 18 Aralık Cuma günü oynanacak tek karşılaşmayla başlayacak. Devamını Gör",
-  "image": "https://tbf.org.tr/sitefiny-tbf-media//haber/3a7b18a4d222466091f6a2cd333b14f6_tb2lwebcover_.jpg.jpeg",
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-17T00:00:00+00:00",
-  "first_seen_at": "2026-12-18T21:00:19+00:00",
-  "source": "html"
- },
- {
-  "id": "b4ce5c7f23217bd5",
-  "federation": "basketbol",
-  "federation_name": "Türkiye Basketbol Federasyonu",
-  "federation_short": "TBF",
-  "title": "Halkbank Türkiye Kadınlar Basketbol Ligi’nde 10.Hafta Heyecanı Yaşanacak 17.12.2026",
-  "url": "https://www.tbf.org.tr/haber/halkbank-turkiye-kadinlar-basketbol-ligi-nde-10-hafta-heyecani-yasanacak-2026-12-17",
-  "summary": "Halkbank Türkiye Kadınlar Basketbol Ligi 2026-2027 sezonunda 10.hafta 18 Aralık Cuma günü oynanacak tek karşılaşmayla başlayacak. Devamını Gör",
-  "image": "https://tbf.org.tr/sitefiny-tbf-media//haber/48adb214bbd94fe8bab0a49dd9b7e481_tkblweb.jpg",
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-17T00:00:00+00:00",
-  "first_seen_at": "2026-12-18T21:00:19+00:00",
-  "source": "html"
- },
- {
   "id": "503bc884c4c8cc46",
   "federation": "voleybol",
   "federation_name": "Türkiye Voleybol Federasyonu",
@@ -5062,60 +5116,5 @@
   "published_at": "2026-12-16T00:00:00+00:00",
   "first_seen_at": "2026-12-16T12:22:20+00:00",
   "source": "html"
- },
- {
-  "id": "f5c03d47d8b44178",
-  "federation": "atletizm",
-  "federation_name": "Türkiye Atletizm Federasyonu",
-  "federation_short": "TAF",
-  "title": "Selahattin Yıldız Salon Kupası/salon Rekor Deneme Yarışmaları Statüsü",
-  "url": "https://taf.org.tr/selahattin-yildiz-salon-kupasi-salon-rekor-deneme-yarismalari-statusu/",
-  "summary": "",
-  "image": "https://taf.org.tr/wp-content/uploads/2026/06/DUYURU-1.png",
-  "category": "kurs",
-  "tags": [
-   "antrenor",
-   "musabaka"
-  ],
-  "published_at": "2026-12-15T14:13:05+00:00",
-  "first_seen_at": "2026-12-16T01:09:08+00:00",
-  "source": "wp_json"
- },
- {
-  "id": "4c8e1eb4961a3f3d",
-  "federation": "dagcilik",
-  "federation_name": "Türkiye Dağcılık Federasyonu",
-  "federation_short": "TDF",
-  "title": "Dağ Kayağı 1. Kademe Yardımcı Antrenör Yetiştirme Kursu Katılımcı Listesi – Erzurum",
-  "url": "https://tdf.tr/dag-kayagi-1-kademe-yardimci-antrenor-yetistirme-kursu-basvurulari-erzurum-copy/",
-  "summary": "Dağ Kayağı 1. Kademe Yardımcı Antrenör Yetiştirme Kursu Katılımcı Listesi – Erzurum 21-27 Aralık 2026 tarihleri arasında Erzurum’da gerçekleştirilecek olan Dağ Kayağı 1. Kademe Yardımcı Antrenör Yetiştirme Kursu Katılımcı Listesi KATILIMCI LİSTESİ Kurs Takvimi ve Yer Bilgisi Tarih : 21-27 Aralık 2026 Yer : Palandöken Yerleşkesi- Erzurum Kontenjan:40 Kişi Kurs Ücreti: 2.950 TL Başvuru Tarihleri Başlangıç:03 Aralık 2026 […]",
-  "image": "https://tdf.tr/wp-content/uploads/2026/11/Palandokende-Dag-Kayagi-Antrenor-Kursu-1.png",
-  "category": "kurs",
-  "tags": [
-   "antrenor",
-   "kurs",
-   "burs"
-  ],
-  "published_at": "2026-12-15T14:11:51+00:00",
-  "first_seen_at": "2026-12-17T02:16:28+00:00",
-  "source": "wp_json"
- },
- {
-  "id": "a0b5fc1b558d6d8f",
-  "federation": "atletizm",
-  "federation_name": "Türkiye Atletizm Federasyonu",
-  "federation_short": "TAF",
-  "title": "19-20 Aralık Salon Olimpik Deneme Yarışması Statü ve Taslak Program",
-  "url": "https://taf.org.tr/19-20-aralik-salon-olimpik-deneme-statu-taslak-program/",
-  "summary": "5-6 Aralık 2026 tarihlerinde Bursa Osmangazi Atletizm Salonunda yapılması planlanan Olimpik Deneme Salon Yarışmaları 19-20 Aralık 2026 tarihlerinde aynı yerde yapılacak şekilde planlanmıştır ve statüsü paylaşılmıştır. Tüm antrenör, idareci ve sporcularımıza önemle duyurulur. STATÜ SALON OLİMPİK DENEME YARIŞMALARI STATÜSÜ-19-20 ARALIK 2026 – BURSA TASLAK PROGRAM 19-20 ARALIK 2026 SALON OLİMPİK DENEME TASLAK PROGRAM",
-  "image": "https://taf.org.tr/wp-content/uploads/2026/10/DUYURU.png",
-  "category": "kurs",
-  "tags": [
-   "antrenor",
-   "musabaka"
-  ],
-  "published_at": "2026-12-15T08:48:11+00:00",
-  "first_seen_at": "2026-12-16T01:09:08+00:00",
-  "source": "wp_json"
  }
 ]

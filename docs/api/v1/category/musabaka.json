@@ -1,5 +1,22 @@
 [
  {
+  "id": "e55db90fe4703b5c",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "Türkiye Futbol Federasyonu 1. Başkan Vekili ve Süper Lig’den Sorumlu Yönetim Kurulu Üyemiz İbrahim Özbay’ın yaşadığı sağlık sorunu nedeniyle…",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52210",
+  "summary": "",
+  "image": null,
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-22T21:59:01+00:00",
+  "first_seen_at": "2026-12-22T21:59:01+00:00",
+  "source": "html"
+ },
+ {
   "id": "87e8b90f126ab4f5",
   "federation": "hentbol",
   "federation_name": "Türkiye Hentbol Federasyonu",
@@ -17,23 +34,6 @@
   "published_at": "2026-12-22T17:21:00+00:00",
   "first_seen_at": "2026-12-22T16:47:59+00:00",
   "source": "api"
- },
- {
-  "id": "f71335035312469c",
-  "federation": "futbol",
-  "federation_name": "Türkiye Futbol Federasyonu",
-  "federation_short": "TFF",
-  "title": "TFF'den Mesajlar Detay Sayfası TFF",
-  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52230",
-  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-22T16:47:59+00:00",
-  "first_seen_at": "2026-12-22T16:47:59+00:00",
-  "source": "html"
  },
  {
   "id": "b5fe288a07b304d8",
@@ -788,6 +788,23 @@
   ],
   "published_at": "2026-12-16T01:09:08+00:00",
   "first_seen_at": "2026-12-16T01:09:08+00:00",
+  "source": "html"
+ },
+ {
+  "id": "3bcfae2d54cf12e7",
+  "federation": "masatenisi",
+  "federation_name": "Türkiye Masa Tenisi Federasyonu",
+  "federation_short": "TMTF",
+  "title": "2024-2025 Sezonu Süper Lig Fikstürü",
+  "url": "https://tmtf.gov.tr/haberler/2024-2025-sezonu-super-lig-fiksturu",
+  "summary": "",
+  "image": null,
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "first_seen_at": "2026-12-22T21:59:01+00:00",
   "source": "html"
  },
  {

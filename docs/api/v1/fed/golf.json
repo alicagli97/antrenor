@@ -1,5 +1,39 @@
 [
  {
+  "id": "0aea15dc38e21bda",
+  "federation": "golf",
+  "federation_name": "Türkiye Golf Federasyonu",
+  "federation_short": "TGF",
+  "title": "TGF Hakemlik Terfi Sınavı Katılımcı Listesi",
+  "url": "https://tgf.org.tr/upload/27-aralik-hakem-terfi-sinavi-katilimci-listesi_29bae4_duyuru.pdf",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [
+   "terfi"
+  ],
+  "published_at": "2026-12-23T09:59:52+00:00",
+  "first_seen_at": "2026-12-23T09:59:52+00:00",
+  "source": "html"
+ },
+ {
+  "id": "cccd7a15da25bfde",
+  "federation": "golf",
+  "federation_name": "Türkiye Golf Federasyonu",
+  "federation_short": "TGF",
+  "title": "TGF Aday Hakem Sınavı Katılımcı Listesi",
+  "url": "https://tgf.org.tr/upload/27-aralik-aday-hakem-sinavi-katilimci-listesi_9c132d_duyuru.pdf",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [
+   "hakem"
+  ],
+  "published_at": "2026-12-23T09:59:52+00:00",
+  "first_seen_at": "2026-12-23T09:59:52+00:00",
+  "source": "html"
+ },
+ {
   "id": "fca886fcbd4fa3a2",
   "federation": "golf",
   "federation_name": "Türkiye Golf Federasyonu",
@@ -1049,43 +1083,6 @@
   ],
   "published_at": "2026-12-20T09:46:21+00:00",
   "first_seen_at": "2026-12-20T09:46:21+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "ac8ef4ea2687c33f",
-  "federation": "golf",
-  "federation_name": "Türkiye Golf Federasyonu",
-  "federation_short": "TGF",
-  "title": "Mevzuat güncellendi: Golf Kuralları",
-  "url": "https://tgf.org.tr/tr/golf-kurallari",
-  "summary": "Türkiye Golf Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-12-20T09:46:21+00:00",
-  "first_seen_at": "2026-12-20T09:46:21+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "a8a48268e1b6fcbd",
-  "federation": "golf",
-  "federation_name": "Türkiye Golf Federasyonu",
-  "federation_short": "TGF",
-  "title": "Mevzuat güncellendi: TGF Eğitim, Altyapı ve Kulüplere Yardım Talimatı",
-  "url": "https://tgf.org.tr/tr/talimatlar/tgf-egitim-altyapi-ve-kuluplere-yardim-talimati",
-  "summary": "Türkiye Golf Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat",
-   "antrenor"
-  ],
-  "published_at": "2026-12-20T09:46:20+00:00",
-  "first_seen_at": "2026-12-20T09:46:20+00:00",
   "source": "mevzuat"
  }
 ]

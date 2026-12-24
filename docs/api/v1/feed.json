@@ -1,5 +1,58 @@
 [
  {
+  "id": "c27d8c4e59f59a46",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52250",
+  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
+  "image": null,
+  "category": "duyuru",
+  "tags": [
+   "transfer"
+  ],
+  "published_at": "2026-12-24T23:31:43+00:00",
+  "first_seen_at": "2026-12-24T23:31:43+00:00",
+  "source": "html"
+ },
+ {
+  "id": "9970a6b6eee403da",
+  "federation": "danssporlari",
+  "federation_name": "Türkiye Dans Sporları Federasyonu",
+  "federation_short": "TDSF",
+  "title": "Dans Sporları faaliyet takviminde değişiklik",
+  "url": "https://tdsf.org.tr/faaliyet-takvimi",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin. Takvimde 23 faaliyet listeleniyor.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-24T23:25:50+00:00",
+  "first_seen_at": "2026-12-24T23:25:50+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "8b37744a29e7cd34",
+  "federation": "voleybol",
+  "federation_name": "Türkiye Voleybol Federasyonu",
+  "federation_short": "TVF",
+  "title": "Voleybol faaliyet takviminde değişiklik",
+  "url": "https://tvf.org.tr/_dosyalar/Lig_Sezon_Arsivi/Genel_Fiksturler/2026-2027_genel_fikstur.xlsx",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-24T23:25:40+00:00",
+  "first_seen_at": "2026-12-24T23:25:40+00:00",
+  "source": "takvim-excel"
+ },
+ {
   "id": "540507d9b1078bc6",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -2244,23 +2297,6 @@
   "source": "wp_json"
  },
  {
-  "id": "f71335035312469c",
-  "federation": "futbol",
-  "federation_name": "Türkiye Futbol Federasyonu",
-  "federation_short": "TFF",
-  "title": "TFF'den Mesajlar Detay Sayfası TFF",
-  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52230",
-  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-24T03:15:20+00:00",
-  "first_seen_at": "2026-12-24T03:15:20+00:00",
-  "source": "html"
- },
- {
   "id": "b7b6f9e321dcdb2e",
   "federation": "bedenselengelliler",
   "federation_name": "Türkiye Bedensel Engelliler Spor Federasyonu",
@@ -2275,6 +2311,25 @@
   ],
   "published_at": "2026-12-24T00:00:00+00:00",
   "first_seen_at": "2026-12-24T18:44:58+00:00",
+  "source": "html"
+ },
+ {
+  "id": "e72f9aae2e776fa1",
+  "federation": "karate",
+  "federation_name": "Türkiye Karate Federasyonu",
+  "federation_short": "TKF",
+  "title": "Yılı Hakem ve Antrenör Eğitim ve Gelişim Semineri Yalova’da Başladı",
+  "url": "https://karate.gov.tr/blog_detay.php?id=125",
+  "summary": "HABER 2027 Ulusal Haberler 2027 Yılı Hakem ve Antrenör Eğitim ve Gelişim Semineri, Federasyon Başkanımız Ercüment Taşdemir’in açılış konuşmasıyla başladı.... DEVAMINI OKU",
+  "image": "https://karate.gov.tr/uploads/blog/blog_1798140362_264.webp",
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "kurs",
+   "hakem"
+  ],
+  "published_at": "2026-12-24T00:00:00+00:00",
+  "first_seen_at": "2026-12-24T23:31:43+00:00",
   "source": "html"
  },
  {
@@ -4453,21 +4508,6 @@
   "source": "html"
  },
  {
-  "id": "eb294d45d9a36642",
-  "federation": "tenis",
-  "federation_name": "Türkiye Tenis Federasyonu",
-  "federation_short": "TTF",
-  "title": "Türkiye Tenis Ligi’nde Kupalar Sahiplerini Buldu",
-  "url": "http://www.ttf.org.tr/tr/haber-detay/619",
-  "summary": "Haberler Tüm Yıllar 2026 2025 2024 2023 Türkiye Tenis Federasyonu tarafından 14- tarihleri arasında İstanbul’da düzenlenen Türkiye Tenis Ligi Finalleri tamamlandı. Taçspor Kulübü’nün üst üste üçüncü kez ev sahipliği yaptığı organizasyonda, Türkiye’nin dört bir yanından 20 kulüp, 13 kadın ve 15 erkek takımı olmak üzere toplam 28 takım ve 150 sporcu Türkiye şampiyonluğu için mücad Detaylar Türkiye T",
-  "image": "http://www.ttf.org.tr/public/news_post/6b27efa6c6851_1797779366.jpg",
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-20T00:00:00+00:00",
-  "first_seen_at": "2026-12-20T18:27:15+00:00",
-  "source": "html"
- },
- {
   "id": "f8b4b3da6650b514",
   "federation": "sualti",
   "federation_name": "Türkiye Sualtı Sporları Federasyonu",
@@ -5089,41 +5129,5 @@
   "published_at": "2026-12-17T09:40:11+00:00",
   "first_seen_at": "2026-12-17T09:40:11+00:00",
   "source": "html"
- },
- {
-  "id": "2bf7e8884a1331af",
-  "federation": "dagcilik",
-  "federation_name": "Türkiye Dağcılık Federasyonu",
-  "federation_short": "TDF",
-  "title": "Dağ Kayağı 1. Kademe Yardımcı Antrenör Yetiştirme Kursu – Erzurum (Erteleme Duyurusu)",
-  "url": "https://tdf.tr/dag-kayagi-1-kademe-yardimci-antrenor-yetistirme-kursu-erzurum-erteleme-duyurusu/",
-  "summary": "Federasyonumuz tarafından Erzurum ilinde düzenlenmesi planlanan Dağ Kayağı 1. Kademe Yardımcı Antrenör Yetiştirme Kursu ileri bir tarihe ertelenmiştir. Kursun yeni tarihi belirlendiğinde Federasyonumuzun resmî internet sitesi üzerinden kamuoyuna ve katılımcılara duyurulacaktır. İlgili tüm katılımcılarımızın bilgisine sunar, anlayışları için teşekkür ederiz. Türkiye Dağcılık Federasyonu",
-  "image": "https://tdf.tr/wp-content/uploads/2026/12/Dag-Kayagi-Kursu-Bilgilendirmesi-1.png",
-  "category": "kurs",
-  "tags": [
-   "antrenor",
-   "kurs"
-  ],
-  "published_at": "2026-12-17T09:11:12+00:00",
-  "first_seen_at": "2026-12-17T09:40:11+00:00",
-  "source": "wp_json"
- },
- {
-  "id": "80033da16b499b64",
-  "federation": "ragbi",
-  "federation_name": "Türkiye Ragbi Federasyonu",
-  "federation_short": "TRF",
-  "title": "Softbol Hakem Vize Semineri (çevrim İçi)",
-  "url": "https://trf.gov.tr/?p=11259",
-  "summary": "Softbol Hakem Vize Semineri 29 Aralık 2026 Salı günü saat 20:00’de çevrim içi olarak gerçekleştirilecektir. 2027 yılında hakemlik yapmak isteyenlerin",
-  "image": null,
-  "category": "kurs",
-  "tags": [
-   "vize",
-   "hakem"
-  ],
-  "published_at": "2026-12-17T06:38:12+00:00",
-  "first_seen_at": "2026-12-17T09:40:11+00:00",
-  "source": "wp_json"
  }
 ]

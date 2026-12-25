@@ -1,5 +1,23 @@
 [
  {
+  "id": "01a0a40677d61467",
+  "federation": "boks",
+  "federation_name": "Türkiye Boks Federasyonu",
+  "federation_short": "TBF",
+  "title": "Aydın Boks Aday Hakem Kursu Duyurusu",
+  "url": "https://www.turkboks.gov.tr/aydin-boks-aday-hakem-kursu-duyurusu/",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [
+   "kurs",
+   "hakem"
+  ],
+  "published_at": "2026-12-25T23:59:48+00:00",
+  "first_seen_at": "2026-12-25T23:59:48+00:00",
+  "source": "html"
+ },
+ {
   "id": "4c5add28100b6ca7",
   "federation": "halter",
   "federation_name": "Türkiye Halter Federasyonu",
@@ -1013,6 +1031,25 @@
   ],
   "published_at": "2026-12-11T14:39:34+00:00",
   "first_seen_at": "2026-12-11T20:49:28+00:00",
+  "source": "wp_json"
+ },
+ {
+  "id": "2caf75c14ebdae75",
+  "federation": "dagcilik",
+  "federation_name": "Türkiye Dağcılık Federasyonu",
+  "federation_short": "TDF",
+  "title": "Niğde- Dağcılık 4. Kademe Başantrenör Uygulama Kursu Katılımcı Listesi",
+  "url": "https://tdf.tr/dagcilik-4-kademe-basantrenor-uygulama-kursu/",
+  "summary": "18-26 Aralık 2026 tarihleri arasında Niğde- Mümtaz Çankaya Dağ evi’nde Dağcılık 4. Kademe Başantrenör Uygulama Kursu, Katılımcı Listesi KATILIMCI LİSTESİ Başvurular e-Devlet sistemi üzerinden yapılacak olup, kursa katılacak adayların aşağıdaki şartları yerine getirmesi gerekmektedir: Kurs Bilgileri Kurs Adı: Dağcılık 4. Kademe Başantrenör Uygulama Kursu Kurs Tarihi: 18-26 Aralık 2026 (9 gün) Kurs Yeri: Mümtaz Çankaya Dağ Evi Ön Kayıt Başlangıç: 04 […]",
+  "image": "https://tdf.tr/wp-content/uploads/2026/12/TDF_Dagcilik_4_Kademe_Web_780x380.png",
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "kurs",
+   "burs"
+  ],
+  "published_at": "2026-12-11T12:39:08+00:00",
+  "first_seen_at": "2026-12-25T23:59:48+00:00",
   "source": "wp_json"
  },
  {

@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T19:49:49+00:00",
- "total": 5996,
- "new_in_last_run": 544,
+ "generated_at": "2026-12-25T21:03:49+00:00",
+ "total": 6000,
+ "new_in_last_run": 9,
  "sources_ok": 63,
  "sources_failed": [
   "basketbol",
@@ -15,11 +15,14 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": null,
+ "partial_run": [
+  "basketbol",
+  "binicilik"
+ ],
  "latest_published_at": "2026-12-25T19:49:49+00:00",
  "categories": {
   "musabaka": 176,
-  "duyuru": 575,
+  "duyuru": 579,
   "kurs": 144,
   "mevzuat": 5034,
   "takvim": 40,
@@ -70,8 +73,8 @@
   "aticilik": 54,
   "voleybol": 113,
   "bedenselengelliler": 37,
+  "basketbol": 48,
   "tenis": 14,
-  "basketbol": 44,
   "kano": 7,
   "wushu": 2,
   "danssporlari": 21,

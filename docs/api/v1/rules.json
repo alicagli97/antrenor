@@ -1,10 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T17:15:42+00:00",
+ "generated_at": "2026-12-25T19:44:39+00:00",
  "total_libraries": 49,
- "total_documents": 1454,
+ "total_documents": 1458,
  "coach_documents": 403,
- "changed_in_last_run": [],
+ "changed_in_last_run": [
+  "eskrim",
+  "gelismekteolan",
+  "havasporlari",
+  "kurek",
+  "triatlon"
+ ],
  "libraries": [
   {
    "federation": "aticilik",
@@ -222,7 +228,7 @@
      "parmak_izi": "2669510a2378c16d"
     }
    ],
-   "checked_at": "2026-12-23T17:15:22+00:00",
+   "checked_at": "2026-12-25T19:44:29+00:00",
    "list_fingerprint": "e3801cd82791c76a"
   },
   {
@@ -547,7 +553,7 @@
      "guncellendi": "2026-11-14T10:55:00+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:21+00:00",
+   "checked_at": "2026-12-25T19:44:29+00:00",
    "list_fingerprint": "2b4ef4ac15775096"
   },
   {
@@ -626,7 +632,7 @@
      "guncellendi": "2026-11-14T10:53:46+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:20+00:00",
+   "checked_at": "2026-12-25T19:44:28+00:00",
    "list_fingerprint": "3d0d86deb3f36070"
   },
   {
@@ -683,7 +689,7 @@
      "parmak_izi": "dfde645582345636"
     }
    ],
-   "checked_at": "2026-12-23T17:15:28+00:00",
+   "checked_at": "2026-12-25T19:44:34+00:00",
    "list_fingerprint": "1babaf544b0e9803"
   },
   {
@@ -733,7 +739,7 @@
      "parmak_izi": "15a06ec1a7f85e0a"
     }
    ],
-   "checked_at": "2026-12-23T17:15:29+00:00",
+   "checked_at": "2026-12-25T19:44:35+00:00",
    "list_fingerprint": "a434c9ab3b242a1e"
   },
   {
@@ -764,7 +770,7 @@
      "guncellendi": "2026-12-23T10:53:19+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:25+00:00",
+   "checked_at": "2026-12-25T19:44:32+00:00",
    "list_fingerprint": "2d67975cd87fce37"
   },
   {
@@ -1003,7 +1009,7 @@
      "guncellendi": "2026-12-23T10:52:11+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:22+00:00",
+   "checked_at": "2026-12-25T19:44:29+00:00",
    "list_fingerprint": "532e4ecf5dbb9c3b"
   },
   {
@@ -1245,7 +1251,7 @@
      "guncellendi": "2026-11-14T10:54:00+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:20+00:00",
+   "checked_at": "2026-12-25T19:44:28+00:00",
    "list_fingerprint": "bc25cfa96ffb223e"
   },
   {
@@ -1608,7 +1614,7 @@
      "guncellendi": "2026-12-23T10:53:26+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:26+00:00",
+   "checked_at": "2026-12-25T19:44:32+00:00",
    "list_fingerprint": "7b5ec3292ac1b4e8"
   },
   {
@@ -2056,7 +2062,7 @@
      "guncellendi": "2026-12-23T10:53:12+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:25+00:00",
+   "checked_at": "2026-12-25T19:44:32+00:00",
    "list_fingerprint": "c56f11d664f587da"
   },
   {
@@ -2235,7 +2241,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-23T17:15:22+00:00",
+   "checked_at": "2026-12-25T19:44:30+00:00",
    "list_fingerprint": "d394ae1d05fed22a"
   },
   {
@@ -3007,7 +3013,7 @@
      "parmak_izi": "5e22928d2a876c61"
     }
    ],
-   "checked_at": "2026-12-23T17:15:31+00:00",
+   "checked_at": "2026-12-25T19:44:36+00:00",
    "list_fingerprint": "a05143c89894e7ff"
   },
   {
@@ -3018,7 +3024,7 @@
     "https://www.eskrim.org.tr/mevzuat-66.html",
     "https://www.eskrim.org.tr/u10-u12-u14-kilic-federasyon-kupasi-talimati-16-18-ekim-2026-samsun-2602.html"
    ],
-   "document_count": 32,
+   "document_count": 33,
    "coach_document_count": 10,
    "documents": [
     {
@@ -3238,6 +3244,13 @@
      "guncellendi": "2026-12-23T10:52:34+00:00"
     },
     {
+     "baslik": "» Yıldızlar U17 ve Gençler Flöre Türkiye Kupası ve Büyükler Flöre Federasyon Kupası Talimatı - 08-10 Ocak 2027 Bursa",
+     "url": "https://www.eskrim.org.tr/yildizlar-u17-ve-gencler-flore-turkiye-kupasi-ve-buyukler-flore-federasyon-kupasi-talimati-08-10-ocak-2027-bursa-2768.html",
+     "tur": "html",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "» Yıldızlar U17, Gençler ve Büyükler Kılıç Türkiye Şampiyonası Talimatı - 25-27 Aralık 2026 Ankara",
      "url": "https://www.eskrim.org.tr/yildizlar-u17-gencler-ve-buyukler-kilic-turkiye-sampiyonasi-talimati-25-27-aralik-2026-ankara-2719.html",
      "tur": "html",
@@ -3261,8 +3274,8 @@
      "guncellendi": "2026-11-27T13:06:54+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:23+00:00",
-   "list_fingerprint": "94e86bbc187a705f"
+   "checked_at": "2026-12-25T19:44:30+00:00",
+   "list_fingerprint": "f04bf4b513fb63fb"
   },
   {
    "federation": "gelenekselguresler",
@@ -3550,7 +3563,7 @@
      "guncellendi": "2026-11-14T10:57:23+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:29+00:00",
+   "checked_at": "2026-12-25T19:44:35+00:00",
    "list_fingerprint": "57b1aa9d6a1b13f5"
   },
   {
@@ -3704,7 +3717,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-23T17:15:30+00:00",
+   "checked_at": "2026-12-25T19:44:36+00:00",
    "list_fingerprint": "e40b4177784ef055"
   },
   {
@@ -3715,8 +3728,8 @@
     "https://www.gosbf.org.tr/mevzuatlar/",
     "https://www.gosbf.org.tr/savate-buyukler-assaut-milli-takim-secmeleri-talimati/"
    ],
-   "document_count": 31,
-   "coach_document_count": 15,
+   "document_count": 32,
+   "coach_document_count": 16,
    "documents": [
     {
      "baslik": "PDF TGOSBF Antrenör Eğitim Talimatı PDF · 706 KB · Görüntüle / indir",
@@ -3915,6 +3928,13 @@
      "parmak_izi": "f07e56161d9a1089"
     },
     {
+     "baslik": "07 Ara 2026 Duyurular 20 ARALIK 2026 HEMSBALL ONLİNE HAKEM TERFİ SEMİNERİ (ADAY-BÖLGE) Mevcut Hemsball Hakem Talimatı’nda yer alan Bölge Hakemliği şartlarını sağlayan aday hakemlerin terfi işlemlerinin gerçekleştirilebil",
+     "url": "https://www.gosbf.org.tr/20-aralik-2026-hemsball-online-hakem-terfi-semineri-aday-bolge/",
+     "tur": "html",
+     "onemli": true,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "17 Ara 2026 Duyurular 2026/2027 SEZONU KORFBOL LİGİ VE LİGE YÜKSELME MÜSABAKALARI TALİMATI",
      "url": "https://www.gosbf.org.tr/2026-2027-sezonu-korfbol-ligi-ve-lige-yukselme-musabakalari-talimati/",
      "tur": "html",
@@ -3938,8 +3958,8 @@
      "parmak_izi": "4055b2570944027a"
     }
    ],
-   "checked_at": "2026-12-23T17:15:35+00:00",
-   "list_fingerprint": "82b2ff10e1d89dcb"
+   "checked_at": "2026-12-25T19:44:39+00:00",
+   "list_fingerprint": "138d20a82e02f800"
   },
   {
    "federation": "golf",
@@ -4172,7 +4192,7 @@
      "guncellendi": "2026-11-27T13:07:18+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:25+00:00",
+   "checked_at": "2026-12-25T19:44:32+00:00",
    "list_fingerprint": "7421ac0d16825275"
   },
   {
@@ -4991,7 +5011,7 @@
      "guncellendi": "2026-11-14T11:01:37+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:33+00:00",
+   "checked_at": "2026-12-25T19:44:38+00:00",
    "list_fingerprint": "588fc7d5f005ac8e"
   },
   {
@@ -5244,7 +5264,7 @@
     "https://thsf.org.tr/mevzuat/",
     "https://thsf.org.tr/mevzuat/"
    ],
-   "document_count": 28,
+   "document_count": 30,
    "coach_document_count": 8,
    "documents": [
     {
@@ -5348,6 +5368,13 @@
      "parmak_izi": "31789ace8fdb0fae"
     },
     {
+     "baslik": "HAVA SPORLARI UÇUŞ ÖNCESİ KONTROL MERKEZİ TALİMATI Onay Tarihi: 25.12.2026",
+     "url": "https://thsf.org.tr/wp-content/uploads/2026/12/Hava-Sporlari-Ucus-Oncesi-Kontrol-Merkezi-Talimati.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "HAVA SPORLARINDA UÇUŞA ELVERİŞLİLİK TALİMATI Onay Tarihi: 11.09.2026",
      "url": "https://thsf.org.tr/wp-content/uploads/2026/09/Hava-Sporlarinda-Ususa-Elverislilik-ve-Alkol-Kontrolleri-Talimati.pdf",
      "tur": "pdf",
@@ -5433,6 +5460,13 @@
      "parmak_izi": "1eb6dc46114aa00c"
     },
     {
+     "baslik": "YAMAÇ PARAŞÜTÜ KANATLARININ UÇABİLİRLİK KONTROLLERİ VE TEKNİK UYGUNLUK TESTLERİ TALİMATI Onay Tarihi: 25.12.2026",
+     "url": "https://thsf.org.tr/wp-content/uploads/2026/12/Yamac-Parasutu-Kanatlarinin-Ucabilirlik-Kontrolleri-ve-Teknik-Uygunluk-Testleri-Talimati.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "YAMAÇ PARAŞÜTÜ MESAFE YARIŞMASI TALİMATI Onay Tarihi: 06.05.2024",
      "url": "https://thsf.org.tr/wp-content/uploads/2026/01/thsf-yamac-parasutu-mesafe-yarisma-talimati.pdf",
      "tur": "pdf",
@@ -5447,8 +5481,8 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-23T17:15:34+00:00",
-   "list_fingerprint": "497774e98ea65104"
+   "checked_at": "2026-12-25T19:44:38+00:00",
+   "list_fingerprint": "87475e5fb96a0c7a"
   },
   {
    "federation": "herkesicinspor",
@@ -5512,7 +5546,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-23T17:15:29+00:00",
+   "checked_at": "2026-12-25T19:44:35+00:00",
    "list_fingerprint": "e9b02385c685a478"
   },
   {
@@ -5773,7 +5807,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-23T17:15:30+00:00",
+   "checked_at": "2026-12-25T19:44:35+00:00",
    "list_fingerprint": "04034845fb8817a0"
   },
   {
@@ -5958,7 +5992,7 @@
      "guncellendi": "2026-11-14T10:56:38+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:28+00:00",
+   "checked_at": "2026-12-25T19:44:34+00:00",
    "list_fingerprint": "4c8107e78218ab39"
   },
   {
@@ -6212,7 +6246,7 @@
      "guncellendi": "2026-12-23T10:55:34+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:33+00:00",
+   "checked_at": "2026-12-25T19:44:37+00:00",
    "list_fingerprint": "caaf155ac4f106b1"
   },
   {
@@ -6660,7 +6694,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-23T17:15:17+00:00",
+   "checked_at": "2026-12-25T19:44:26+00:00",
    "list_fingerprint": "19cf071fdacdb52a"
   },
   {
@@ -6908,7 +6942,7 @@
      "parmak_izi": "813bf5e5cb9da85c"
     }
    ],
-   "checked_at": "2026-12-23T17:15:24+00:00",
+   "checked_at": "2026-12-25T19:44:31+00:00",
    "list_fingerprint": "8bb56c7a09dffdaf"
   },
   {
@@ -7112,7 +7146,7 @@
      "parmak_izi": "0d91d54d9fbc151e"
     }
    ],
-   "checked_at": "2026-12-23T17:15:25+00:00",
+   "checked_at": "2026-12-25T19:44:32+00:00",
    "list_fingerprint": "f0107648a349338a"
   },
   {
@@ -7122,8 +7156,8 @@
    "sources": [
     "https://kaykay.org.tr/mevzuat"
    ],
-   "document_count": 28,
-   "coach_document_count": 10,
+   "document_count": 27,
+   "coach_document_count": 9,
    "documents": [
     {
      "baslik": "Belgeyi Aç : Antrenör Eğitim Talimatı",
@@ -7131,13 +7165,6 @@
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": "dd7cbe17421b5609"
-    },
-    {
-     "baslik": "Belgeyi Aç : Antrenör Eğitim Talimatı",
-     "url": "https://kaykay.org.tr/uploads/documents/2026-08-03-p71NQRaU.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
     },
     {
      "baslik": "Belgeyi Aç : Hakem Talimatı",
@@ -7322,186 +7349,176 @@
      "parmak_izi": "aa1d3befd5ac60ad"
     }
    ],
-   "checked_at": "2026-12-22T21:53:32+00:00",
-   "list_fingerprint": "73380337f305dfb3"
+   "checked_at": "2026-12-25T19:44:38+00:00",
+   "list_fingerprint": "10ade06e7dbb551c"
   },
   {
    "federation": "kurek",
    "federation_name": "Türkiye Kürek Federasyonu",
    "federation_short": "TKF",
    "sources": [
-    "https://tkf.gov.tr/tr/federasyon/talimatlar"
+    "https://www.tkf.gov.tr/tr/federasyon/talimatlar"
    ],
    "document_count": 22,
    "coach_document_count": 7,
    "documents": [
     {
      "baslik": "Antrenör Eğitim Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/antrenoregitimitalimati-123630.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/antrenoregitimitalimati-123630.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
+     "parmak_izi": ""
     },
     {
      "baslik": "Hakem ve Gözlemci Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/41551tkf-hakem-ve-gozlemci-talimati-123632.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/41551tkf-hakem-ve-gozlemci-talimati-123632.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
+     "parmak_izi": ""
     },
     {
      "baslik": "Kulüp Branş Tescil Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/kulup-brans-tescil-talimati-123637.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/kulup-brans-tescil-talimati-123637.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "7228c8cf3d8c552f",
-     "guncellendi": "2026-11-27T13:06:46+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Ozel Beden Egitimi ve Spor Tesisleri Yeterlilik Belgesi Talimati",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/ozel-beden-egitimi-ve-spor-tesisleri-yeterlilik-belgesi-talimati-126852.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/ozel-beden-egitimi-ve-spor-tesisleri-yeterlilik-belgesi-talimati-126852.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "7d832aad6a5642dd"
+     "parmak_izi": ""
     },
     {
      "baslik": "Spor Dalı Tescil Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/spor-dali-tescil-talimati-126504.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/spor-dali-tescil-talimati-126504.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "b8b72f44f428a76a"
+     "parmak_izi": ""
     },
     {
      "baslik": "Sporcu Kamp ve Eğitim Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/kurek-federasyonu-sporcu-kamp-ve-egitim-talimati-123628.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/kurek-federasyonu-sporcu-kamp-ve-egitim-talimati-123628.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "5b681d3db62b0e1b",
-     "guncellendi": "2026-11-14T10:55:03+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Sporcu Lisans Tescil, Vize ve Transfer Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/sporcu-lisans-vize-ve-transfer-talimati-123639.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/sporcu-lisans-vize-ve-transfer-talimati-123639.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
+     "parmak_izi": ""
     },
     {
      "baslik": "Ana Statümüz",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/turkiye-kurek-federasyonu-ana-statusu-123918.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/turkiye-kurek-federasyonu-ana-statusu-123918.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "3212f2b65592c154"
+     "parmak_izi": ""
     },
     {
      "baslik": "Disiplin Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/disiplin-talimati-123631.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/disiplin-talimati-123631.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "54cc4512d7b749a7",
-     "guncellendi": "2026-11-14T10:55:05+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Etik Kurulu Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/34762etikkurulutalimati-123638.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/34762etikkurulutalimati-123638.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "31789ace8fdb0fae"
+     "parmak_izi": ""
     },
     {
      "baslik": "Federasyon Kurulları Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/federasyon-kurullari-talimat-123625.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/federasyon-kurullari-talimat-123625.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "76497651d587741b",
-     "guncellendi": "2026-11-14T10:55:05+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Hizmet Pasaportu Verilmesine İliskin Talimat",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/hizmet-pasaportu-verilmesine-iliskin-talimat-126869.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/hizmet-pasaportu-verilmesine-iliskin-talimat-126869.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "bb1cdcb407bf45a0"
+     "parmak_izi": ""
     },
     {
      "baslik": "Hukuk Kurulu Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/hukuk-kurulu-talimati-123636.docx",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/hukuk-kurulu-talimati-123636.docx",
      "tur": "word",
      "onemli": false,
-     "parmak_izi": "7de2131db3331acc"
+     "parmak_izi": ""
     },
     {
      "baslik": "Milli Takım Mensuplarının Sigortalanması Hakkındaki Talimat",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/kurek-federasyonu-milli-takim-sigortalanma-talimat-123629.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/kurek-federasyonu-milli-takim-sigortalanma-talimat-123629.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "ba0d62f285870243",
-     "guncellendi": "2026-11-14T10:55:07+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Reklam Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/reklam-talimati-123627.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/reklam-talimati-123627.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "32fd8985b41b42a0",
-     "guncellendi": "2026-11-14T10:55:08+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Römorkla Tekne Taşıma Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/romorkla-tekne-tasima-talimati-123634.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/romorkla-tekne-tasima-talimati-123634.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "7c338ed2840d2bf5"
+     "parmak_izi": ""
     },
     {
      "baslik": "Satın Alma ve İhale Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/satin-alma-ve-ihale-talimati-123635.doc",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/satin-alma-ve-ihale-talimati-123635.doc",
      "tur": "word",
      "onemli": false,
-     "parmak_izi": "2708ea68cb6d0b99"
+     "parmak_izi": ""
     },
     {
      "baslik": "Satın Alma ve Taşınır Mal İşlemleri Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/satin-alma-ve-tasinir-mal-123624.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/satin-alma-ve-tasinir-mal-123624.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "b23da674883d3a84",
-     "guncellendi": "2026-11-14T10:55:10+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "SATIN ALINACAK, BASTIRILACAK, TELİF VE TERCÜME ÜCRETİ ÖDENECEK YAZILI VE GÖRSEL ESERLERLE İLGİLİ YAYIM VE YAYINLAR TALİMATI",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/kurek-federasyonu-personel-talimati-123626.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/kurek-federasyonu-personel-talimati-123626.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "e06839433959e6de",
-     "guncellendi": "2026-11-14T10:55:11+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Yarışma Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/kurekfederasyonuyarismatalimati-123623.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/kurekfederasyonuyarismatalimati-123623.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "eb0abdaeadadb1c1",
-     "guncellendi": "2026-11-14T10:55:11+00:00"
+     "parmak_izi": ""
     },
     {
      "baslik": "Ödül Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/odul-talimati-123633.docx",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/odul-talimati-123633.docx",
      "tur": "word",
      "onemli": false,
-     "parmak_izi": "7ce156efe5bd8b52"
+     "parmak_izi": ""
     },
     {
      "baslik": "Ücret Ödeme Talimatı",
-     "url": "https://tkf.gov.tr/Content/31/SiteMap/ucret-odeme-talimati-123640.pdf",
+     "url": "https://www.tkf.gov.tr/Content/31/SiteMap/ucret-odeme-talimati-123640.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "a9dd8d99611ee7f4",
-     "guncellendi": "2026-11-14T10:55:13+00:00"
+     "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-23T17:15:22+00:00",
-   "list_fingerprint": "a29d2698c91c6646"
+   "checked_at": "2026-12-25T19:44:30+00:00",
+   "list_fingerprint": "76c38d30e2e12ecd"
   },
   {
    "federation": "masatenisi",
@@ -7957,7 +7974,7 @@
      "guncellendi": "2026-11-14T10:56:12+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:27+00:00",
+   "checked_at": "2026-12-25T19:44:34+00:00",
    "list_fingerprint": "523919e58b16a5a4"
   },
   {
@@ -8275,7 +8292,7 @@
      "parmak_izi": "e16b19564d06e19c"
     }
    ],
-   "checked_at": "2026-12-23T17:15:27+00:00",
+   "checked_at": "2026-12-25T19:44:33+00:00",
    "list_fingerprint": "294402b7b7fc4cde"
   },
   {
@@ -8515,7 +8532,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-23T17:15:22+00:00",
+   "checked_at": "2026-12-25T19:44:30+00:00",
    "list_fingerprint": "37b8220bdf42eb46"
   },
   {
@@ -8562,7 +8579,7 @@
      "guncellendi": "2026-12-23T10:54:48+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:32+00:00",
+   "checked_at": "2026-12-25T19:44:37+00:00",
    "list_fingerprint": "1255cf3a8bd73311"
   },
   {
@@ -9020,7 +9037,7 @@
      "parmak_izi": "18801731769caa0c"
     }
    ],
-   "checked_at": "2026-12-23T17:15:31+00:00",
+   "checked_at": "2026-12-25T19:44:34+00:00",
    "list_fingerprint": "9a0ed34a50290825"
   },
   {
@@ -9193,7 +9210,7 @@
      "guncellendi": "2026-12-23T10:54:05+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:29+00:00",
+   "checked_at": "2026-12-25T19:44:34+00:00",
    "list_fingerprint": "4b12d8168c4fd7e4"
   },
   {
@@ -9477,7 +9494,7 @@
      "parmak_izi": "522c8d51c4e07ea9"
     }
    ],
-   "checked_at": "2026-12-23T17:15:32+00:00",
+   "checked_at": "2026-12-25T19:44:37+00:00",
    "list_fingerprint": "34c2f3c3c99789e1"
   },
   {
@@ -9683,7 +9700,7 @@
      "guncellendi": "2026-12-23T10:53:18+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:26+00:00",
+   "checked_at": "2026-12-25T19:44:32+00:00",
    "list_fingerprint": "2e5f73e22eb15d64"
   },
   {
@@ -10033,7 +10050,7 @@
      "guncellendi": "2026-11-14T11:01:26+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:27+00:00",
+   "checked_at": "2026-12-25T19:44:33+00:00",
    "list_fingerprint": "e234fce010a1944d"
   },
   {
@@ -10238,7 +10255,7 @@
      "parmak_izi": "e74514c671972af7"
     }
    ],
-   "checked_at": "2026-12-23T17:15:23+00:00",
+   "checked_at": "2026-12-25T19:44:30+00:00",
    "list_fingerprint": "a3be3a2abb9c70f1"
   },
   {
@@ -10570,7 +10587,7 @@
      "parmak_izi": "17b7b23916751d22"
     }
    ],
-   "checked_at": "2026-12-23T17:15:18+00:00",
+   "checked_at": "2026-12-25T19:44:26+00:00",
    "list_fingerprint": "1e480bfb1ebea5ee"
   },
   {
@@ -10581,7 +10598,7 @@
     "https://triatlon.org.tr/talimatlar.html",
     "https://triatlon.org.tr/kural-kitabi.html"
    ],
-   "document_count": 22,
+   "document_count": 23,
    "coach_document_count": 10,
    "documents": [
     {
@@ -10748,10 +10765,17 @@
      "tur": "html",
      "onemli": false,
      "parmak_izi": "a1caa666f647bfc7"
+    },
+    {
+     "baslik": "TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
+     "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
+     "tur": "html",
+     "onemli": false,
+     "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-23T17:15:24+00:00",
-   "list_fingerprint": "096a9c6fc2f59432"
+   "checked_at": "2026-12-25T19:44:31+00:00",
+   "list_fingerprint": "938eabb48179e648"
   },
   {
    "federation": "universitesporlari",
@@ -10850,7 +10874,7 @@
      "guncellendi": "2026-12-23T10:54:54+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:32+00:00",
+   "checked_at": "2026-12-25T19:44:37+00:00",
    "list_fingerprint": "3889dac0e0ca78cf"
   },
   {
@@ -11112,7 +11136,7 @@
      "guncellendi": "2026-12-23T10:51:34+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:17+00:00",
+   "checked_at": "2026-12-25T19:44:26+00:00",
    "list_fingerprint": "415f1366c9d1a4fa"
   },
   {
@@ -11162,7 +11186,7 @@
      "guncellendi": "2026-11-14T10:56:17+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:26+00:00",
+   "checked_at": "2026-12-25T19:44:33+00:00",
    "list_fingerprint": "fb5d3bdd2eacbeee"
   },
   {
@@ -11233,7 +11257,7 @@
      "guncellendi": "2026-12-23T10:52:47+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:23+00:00",
+   "checked_at": "2026-12-25T19:44:30+00:00",
    "list_fingerprint": "3a9014f2337e89fa"
   },
   {
@@ -11494,7 +11518,7 @@
      "guncellendi": "2026-12-19T09:37:56+00:00"
     }
    ],
-   "checked_at": "2026-12-23T17:15:19+00:00",
+   "checked_at": "2026-12-25T19:44:27+00:00",
    "list_fingerprint": "f945f89439b77e80"
   }
  ]

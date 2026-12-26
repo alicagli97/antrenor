@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T13:00:39+00:00",
+ "generated_at": "2026-12-26T15:54:54+00:00",
  "total": 6000,
- "new_in_last_run": 502,
+ "new_in_last_run": 8,
  "sources_ok": 58,
  "sources_failed": [
   "basketbol",
@@ -17,14 +17,17 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": null,
+ "partial_run": [
+  "basketbol",
+  "binicilik"
+ ],
  "latest_published_at": "2026-12-26T12:53:04+00:00",
  "categories": {
   "mevzuat": 5087,
-  "duyuru": 532,
-  "kurs": 137,
-  "musabaka": 176,
-  "takvim": 42,
+  "duyuru": 533,
+  "kurs": 136,
+  "musabaka": 177,
+  "takvim": 41,
   "haber": 26
  },
  "silent_sources": [
@@ -45,7 +48,7 @@
   }
  ],
  "federation_counts": {
-  "triatlon": 207,
+  "triatlon": 206,
   "ozelsporcular": 143,
   "gsb": 733,
   "sualti": 62,
@@ -70,19 +73,19 @@
   "binicilik": 566,
   "voleybol": 119,
   "badminton": 26,
+  "basketbol": 51,
   "boks": 23,
   "wushu": 3,
   "danssporlari": 22,
   "futbol": 126,
   "beyzbol": 12,
-  "hentbol": 35,
+  "hentbol": 34,
   "havasporlari": 5,
   "kurek": 12,
   "dagcilik": 435,
-  "halter": 5,
+  "halter": 4,
   "pentatlon": 3,
   "bedenselengelliler": 37,
-  "basketbol": 48,
   "tenis": 14,
   "kano": 7,
   "hokey": 15,

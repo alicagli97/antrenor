@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T23:59:48+00:00",
- "total": 5999,
- "new_in_last_run": 539,
+ "generated_at": "2026-12-26T05:45:32+00:00",
+ "total": 6000,
+ "new_in_last_run": 526,
  "sources_ok": 63,
  "sources_failed": [
   "basketbol",
@@ -10,13 +10,15 @@
  ],
  "sources_empty": [
   "bisiklet",
+  "boks",
+  "dagcilik",
   "kayak"
  ],
  "sources_missing": [],
  "partial_run": null,
  "latest_published_at": "2026-12-25T23:59:48+00:00",
  "categories": {
-  "musabaka": 180,
+  "musabaka": 181,
   "duyuru": 582,
   "takvim": 44,
   "kurs": 147,
@@ -79,7 +81,7 @@
   "gormeengelliler": 41,
   "taekwondo": 8,
   "gures": 14,
-  "karate": 5,
+  "karate": 6,
   "gelenekselguresler": 18,
   "shgm": 41,
   "buzhokeyi": 13,

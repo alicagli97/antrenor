@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T18:10:39+00:00",
- "total": 6051,
- "new_in_last_run": 0,
+ "generated_at": "2026-12-26T18:56:34+00:00",
+ "total": 6000,
+ "new_in_last_run": 6,
  "sources_ok": 58,
  "sources_failed": [
   "basketbol",
@@ -18,20 +18,26 @@
  ],
  "sources_missing": [],
  "partial_run": [
-  "yeniden-uretim"
+  "basketbol",
+  "binicilik"
  ],
  "latest_published_at": "2026-12-26T18:10:09+00:00",
  "categories": {
-  "musabaka": 179,
-  "kurs": 140,
-  "duyuru": 577,
+  "musabaka": 168,
+  "kurs": 130,
+  "duyuru": 552,
   "haber": 27,
-  "mevzuat": 5087,
+  "mevzuat": 5082,
   "takvim": 41
  },
  "silent_sources": [
   {
    "federation": "curling",
+   "last_published_at": null,
+   "days": null
+  },
+  {
+   "federation": "halkoyunlari",
    "last_published_at": null,
    "days": null
   },
@@ -42,11 +48,11 @@
   }
  ],
  "federation_counts": {
-  "hokey": 18,
+  "hokey": 12,
   "gelismekteolan": 43,
   "tmok": 40,
   "triatlon": 206,
-  "ozelsporcular": 143,
+  "ozelsporcular": 142,
   "gsb": 733,
   "sualti": 62,
   "izcilik": 612,
@@ -58,23 +64,23 @@
   "bocce": 407,
   "satranc": 365,
   "bilardo": 40,
-  "golf": 460,
+  "golf": 449,
   "buzpateni": 463,
   "yelken": 96,
   "atletizm": 52,
   "okculuk": 42,
-  "eskrim": 145,
+  "eskrim": 135,
   "cimnastik": 25,
   "aticilik": 57,
   "binicilik": 566,
   "voleybol": 119,
   "badminton": 26,
-  "basketbol": 52,
+  "basketbol": 53,
   "boks": 23,
   "wushu": 3,
   "danssporlari": 22,
-  "futbol": 126,
-  "beyzbol": 12,
+  "futbol": 122,
+  "beyzbol": 11,
   "hentbol": 34,
   "havasporlari": 5,
   "kurek": 12,
@@ -84,13 +90,13 @@
   "bedenselengelliler": 37,
   "tenis": 14,
   "kano": 7,
-  "gormeengelliler": 41,
+  "gormeengelliler": 36,
   "taekwondo": 8,
   "gures": 14,
   "karate": 5,
   "shgm": 38,
   "buzhokeyi": 13,
-  "isitmeengelliler": 11,
+  "isitmeengelliler": 8,
   "bisiklet": 14,
   "herkesicinspor": 4,
   "masatenisi": 25,
@@ -100,10 +106,9 @@
   "paralimpik": 3,
   "sportoto": 11,
   "judo": 14,
-  "kaykay": 7,
+  "kaykay": 5,
   "gelenekselsporlar": 2,
   "bric": 9,
-  "otomobil": 5,
-  "halkoyunlari": 9
+  "otomobil": 5
  }
 }

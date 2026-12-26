@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T18:00:34+00:00",
- "total": 6000,
- "new_in_last_run": 6,
+ "generated_at": "2026-12-26T18:10:39+00:00",
+ "total": 6051,
+ "new_in_last_run": 0,
  "sources_ok": 58,
  "sources_failed": [
   "basketbol",
@@ -18,26 +18,20 @@
  ],
  "sources_missing": [],
  "partial_run": [
-  "basketbol",
-  "binicilik"
+  "yeniden-uretim"
  ],
- "latest_published_at": "2026-12-26T12:53:04+00:00",
+ "latest_published_at": "2026-12-26T18:10:09+00:00",
  "categories": {
+  "musabaka": 179,
+  "kurs": 140,
+  "duyuru": 577,
+  "haber": 27,
   "mevzuat": 5087,
-  "duyuru": 533,
-  "kurs": 136,
-  "musabaka": 177,
-  "takvim": 41,
-  "haber": 26
+  "takvim": 41
  },
  "silent_sources": [
   {
    "federation": "curling",
-   "last_published_at": null,
-   "days": null
-  },
-  {
-   "federation": "tmok",
    "last_published_at": null,
    "days": null
   },
@@ -48,12 +42,14 @@
   }
  ],
  "federation_counts": {
+  "hokey": 18,
+  "gelismekteolan": 43,
+  "tmok": 40,
   "triatlon": 206,
   "ozelsporcular": 143,
   "gsb": 733,
   "sualti": 62,
   "izcilik": 612,
-  "gelismekteolan": 35,
   "ragbi": 74,
   "universitesporlari": 69,
   "oryantiring": 58,
@@ -88,7 +84,6 @@
   "bedenselengelliler": 37,
   "tenis": 14,
   "kano": 7,
-  "hokey": 15,
   "gormeengelliler": 41,
   "taekwondo": 8,
   "gures": 14,

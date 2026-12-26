@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T18:56:34+00:00",
+ "generated_at": "2026-12-26T21:00:37+00:00",
  "total": 6000,
- "new_in_last_run": 6,
+ "new_in_last_run": 9,
  "sources_ok": 58,
  "sources_failed": [
   "basketbol",
@@ -23,12 +23,12 @@
  ],
  "latest_published_at": "2026-12-26T18:10:09+00:00",
  "categories": {
-  "musabaka": 168,
+  "musabaka": 167,
   "kurs": 130,
-  "duyuru": 552,
+  "duyuru": 555,
   "haber": 27,
   "mevzuat": 5082,
-  "takvim": 41
+  "takvim": 39
  },
  "silent_sources": [
   {
@@ -72,16 +72,16 @@
   "eskrim": 135,
   "cimnastik": 25,
   "aticilik": 57,
-  "binicilik": 566,
-  "voleybol": 119,
+  "binicilik": 565,
+  "voleybol": 118,
   "badminton": 26,
-  "basketbol": 53,
+  "basketbol": 57,
   "boks": 23,
   "wushu": 3,
   "danssporlari": 22,
   "futbol": 122,
   "beyzbol": 11,
-  "hentbol": 34,
+  "hentbol": 33,
   "havasporlari": 5,
   "kurek": 12,
   "dagcilik": 435,
@@ -109,6 +109,6 @@
   "kaykay": 5,
   "gelenekselsporlar": 2,
   "bric": 9,
-  "otomobil": 5
+  "otomobil": 4
  }
 }

@@ -1,27 +1,27 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T06:56:37+00:00",
- "total": 6000,
- "new_in_last_run": 4,
- "sources_ok": 62,
+ "generated_at": "2026-12-27T08:49:53+00:00",
+ "total": 5999,
+ "new_in_last_run": 510,
+ "sources_ok": 61,
  "sources_failed": [
   "basketbol",
+  "masatenisi",
   "satranc",
   "shgm"
  ],
  "sources_empty": [
   "bisiklet",
+  "boks",
+  "dagcilik",
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": [
-  "basketbol",
-  "binicilik"
- ],
- "latest_published_at": "2026-12-27T01:32:21+00:00",
+ "partial_run": null,
+ "latest_published_at": "2026-12-27T08:49:53+00:00",
  "categories": {
-  "kurs": 139,
   "duyuru": 568,
+  "kurs": 138,
   "musabaka": 177,
   "mevzuat": 5053,
   "haber": 26,
@@ -67,7 +67,7 @@
   "okculuk": 42,
   "cimnastik": 24,
   "aticilik": 54,
-  "binicilik": 554,
+  "binicilik": 553,
   "voleybol": 113,
   "badminton": 26,
   "basketbol": 57,

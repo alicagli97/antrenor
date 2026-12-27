@@ -1,10 +1,31 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T08:44:44+00:00",
+ "generated_at": "2026-12-27T10:48:14+00:00",
  "total_libraries": 49,
- "total_documents": 1457,
+ "total_documents": 1458,
  "coach_documents": 403,
- "changed_in_last_run": [],
+ "changed_in_last_run": [
+  "aticilik",
+  "atletizm",
+  "bilardo",
+  "binicilik",
+  "bocce",
+  "buzpateni",
+  "cimnastik",
+  "dagcilik",
+  "golf",
+  "gsb",
+  "izcilik",
+  "motosiklet",
+  "okculuk",
+  "oryantiring",
+  "ozelsporcular",
+  "ragbi",
+  "triatlon",
+  "universitesporlari",
+  "voleybol",
+  "yelken"
+ ],
  "libraries": [
   {
    "federation": "aticilik",
@@ -158,8 +179,8 @@
      "url": "https://www.taf.gov.tr/tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "54a659ce88fe4be8",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "dc74bc1fefd6117d",
+     "guncellendi": "2026-12-27T10:42:31+00:00"
     },
     {
      "baslik": "TAŞINIR MAL İŞLEMLERİ TALİMATI (16.08.2018)",
@@ -180,16 +201,16 @@
      "url": "https://www.taf.gov.tr/tr/yonetmelik",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "380383b21009f0c7",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "a4dc649bb444bd87",
+     "guncellendi": "2026-12-27T10:42:32+00:00"
     },
     {
      "baslik": "ISSF Kuralları",
      "url": "https://www.taf.gov.tr/tr/issf-kurallari",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0f5c38da2db13b2d",
-     "guncellendi": "2026-12-26T10:35:18+00:00"
+     "parmak_izi": "15cb3c35dec17297",
+     "guncellendi": "2026-12-27T10:42:32+00:00"
     },
     {
      "baslik": "DÜNYA ATICILIK PARA SPORU TEKNİK KURALLARI VE YÖNETMELİKLERİ",
@@ -222,7 +243,7 @@
      "parmak_izi": "2669510a2378c16d"
     }
    ],
-   "checked_at": "2026-12-27T08:42:53+00:00",
+   "checked_at": "2026-12-27T10:42:34+00:00",
    "list_fingerprint": "e3801cd82791c76a"
   },
   {
@@ -255,8 +276,8 @@
      "url": "http://www.mevzuat.gov.tr/Metin.Aspx?MevzuatKod=7.5.14978&MevzuatIliski=0&sourceXmlSearch=milli%20sporcu%20belgesi",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "f128d57731dae3b6",
-     "guncellendi": "2026-12-26T10:34:55+00:00"
+     "parmak_izi": "bf5a2650fe436321",
+     "guncellendi": "2026-12-27T10:42:09+00:00"
     },
     {
      "baslik": "Spor Kondisyonerliği Eğitim Yönergesi",
@@ -370,8 +391,8 @@
      "url": "http://www.mevzuat.gov.tr/Metin.Aspx?MevzuatKod=7.5.16396&MevzuatIliski=0&sourceXmlSearch=",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "7f75104374f1ee33",
-     "guncellendi": "2026-12-26T10:35:44+00:00"
+     "parmak_izi": "43f74ef2d8cd8f97",
+     "guncellendi": "2026-12-27T10:42:52+00:00"
     },
     {
      "baslik": "Spor Hizmet ve Faaliyetlerinde Üstün Başarı Gösterenlerin Ödüllendirilmesine Dair Yönetmelik",
@@ -547,7 +568,7 @@
      "guncellendi": "2026-11-14T10:55:00+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:54+00:00",
+   "checked_at": "2026-12-27T10:43:53+00:00",
    "list_fingerprint": "2b4ef4ac15775096"
   },
   {
@@ -626,7 +647,7 @@
      "guncellendi": "2026-11-14T10:53:46+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:52+00:00",
+   "checked_at": "2026-12-27T10:42:18+00:00",
    "list_fingerprint": "3d0d86deb3f36070"
   },
   {
@@ -683,7 +704,7 @@
      "parmak_izi": "dfde645582345636"
     }
    ],
-   "checked_at": "2026-12-27T08:42:59+00:00",
+   "checked_at": "2026-12-27T10:44:03+00:00",
    "list_fingerprint": "1babaf544b0e9803"
   },
   {
@@ -733,7 +754,7 @@
      "parmak_izi": "15a06ec1a7f85e0a"
     }
    ],
-   "checked_at": "2026-12-27T08:43:00+00:00",
+   "checked_at": "2026-12-27T10:45:11+00:00",
    "list_fingerprint": "a434c9ab3b242a1e"
   },
   {
@@ -752,19 +773,19 @@
      "url": "https://www.bilardo.org.tr/kurallar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "07a79347431fcdf2",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "4bfd7a8a81565600",
+     "guncellendi": "2026-12-27T10:43:34+00:00"
     },
     {
      "baslik": "Talimatlar",
      "url": "https://www.bilardo.org.tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d24bc73654ef239d",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "008bfc86969dc727",
+     "guncellendi": "2026-12-27T10:43:35+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:57+00:00",
+   "checked_at": "2026-12-27T10:43:35+00:00",
    "list_fingerprint": "2d67975cd87fce37"
   },
   {
@@ -783,227 +804,227 @@
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/71",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "e14eba19b4cfccf9",
-     "guncellendi": "2026-12-26T10:35:12+00:00"
+     "parmak_izi": "29f494270965511a",
+     "guncellendi": "2026-12-27T10:42:26+00:00"
     },
     {
      "baslik": "At Tescil ve Vizesi Talimatı - Onay Tarihi 01.02.2022",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/73",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "e814bea000c86375",
-     "guncellendi": "2026-12-26T10:35:12+00:00"
+     "parmak_izi": "6fd16449935362d2",
+     "guncellendi": "2026-12-27T10:42:26+00:00"
     },
     {
      "baslik": "HAKEM TALİMATI - ONAY TARİHİ 17.05.2024",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/89",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "413914b6181b5b09",
-     "guncellendi": "2026-12-26T10:35:12+00:00"
+     "parmak_izi": "25dcef56627b6820",
+     "guncellendi": "2026-12-27T10:42:27+00:00"
     },
     {
      "baslik": "Para Binicilik Spor Dalı Sporcu Lisans Vize ve Transfer Talimatı - Onay Tarihi 01.08.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/103",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "9a56e548268a437f",
-     "guncellendi": "2026-12-26T10:35:13+00:00"
+     "parmak_izi": "113ef4194c1ce5ff",
+     "guncellendi": "2026-12-27T10:42:27+00:00"
     },
     {
      "baslik": "Spor Dalı Tescil Talimatı - Onay Tarihi 06.11.2024",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/111",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "0d701408e9a45c56",
-     "guncellendi": "2026-12-26T10:35:13+00:00"
+     "parmak_izi": "101a8cea1c6cc946",
+     "guncellendi": "2026-12-27T10:42:27+00:00"
     },
     {
      "baslik": "Sporcu Lisans Vize ve Transfer Talimatı - Onay Tarihi 21.02.2023",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/113",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "caa3d4653f705b6f",
-     "guncellendi": "2026-12-26T10:35:13+00:00"
+     "parmak_izi": "1d7f8ee44f1965c1",
+     "guncellendi": "2026-12-27T10:42:27+00:00"
     },
     {
      "baslik": "At Terbiyesi Talimatı - Onay Tarihi 02.01.2026",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/77",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f7fa49c199741543",
-     "guncellendi": "2026-12-26T10:35:13+00:00"
+     "parmak_izi": "0061b0dd208fe188",
+     "guncellendi": "2026-12-27T10:42:28+00:00"
     },
     {
      "baslik": "Atatürk ve İsmet İnönü Kupası Talimatı - Onay Tarihi 11.11.2022",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/78",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "721b1f920e16733c",
-     "guncellendi": "2026-12-26T10:35:13+00:00"
+     "parmak_izi": "0889ae6bd8b7e278",
+     "guncellendi": "2026-12-27T10:42:28+00:00"
     },
     {
      "baslik": "Atlı Cimnastik Talimatı- Onay Tarihi 09.11.2026",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/79",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1bde2c6f019939e9",
-     "guncellendi": "2026-12-26T10:35:14+00:00"
+     "parmak_izi": "11128254e2e7a8ab",
+     "guncellendi": "2026-12-27T10:42:28+00:00"
     },
     {
      "baslik": "Atlı Dayanıklılık Yarışma Talimatı - Onay Tarihi 19.03.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/80",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1f21bfb50f6edfc8",
-     "guncellendi": "2026-12-26T10:35:14+00:00"
+     "parmak_izi": "afc827286c895383",
+     "guncellendi": "2026-12-27T10:42:28+00:00"
     },
     {
      "baslik": "Binicilik Tesisleri Yeterlilik Talimatı - Onay Tarihi 08.10.2026",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/133",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "42a73bcdf88c981e",
-     "guncellendi": "2026-12-26T10:35:14+00:00"
+     "parmak_izi": "cd7a147be3e661c9",
+     "guncellendi": "2026-12-27T10:42:29+00:00"
     },
     {
      "baslik": "Disiplin Talimatı - Onay Tarihi 31.07.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/87",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "32da0fca93236fcb",
-     "guncellendi": "2026-12-26T10:35:14+00:00"
+     "parmak_izi": "42a90ce0fc54baf0",
+     "guncellendi": "2026-12-27T10:42:29+00:00"
     },
     {
      "baslik": "Engel Atlama Türkiye Şampiyonası Yarışmaları Özel Talimatı",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/81",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "47c8a97a2f6c94bb",
-     "guncellendi": "2026-12-26T10:35:15+00:00"
+     "parmak_izi": "b424daf1ccf169c3",
+     "guncellendi": "2026-12-27T10:42:29+00:00"
     },
     {
      "baslik": "Engel Atlama Yarışma Talimatı - Onay Tarihi 30.7.2024",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/82",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1b2f68229801f160",
-     "guncellendi": "2026-12-26T10:35:15+00:00"
+     "parmak_izi": "d3004ebba1f152a0",
+     "guncellendi": "2026-12-27T10:42:29+00:00"
     },
     {
      "baslik": "Harcırah Talimatı - Onay Tarihi 07.06.2024",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/91",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "95576690fab99873",
-     "guncellendi": "2026-12-26T10:35:15+00:00"
+     "parmak_izi": "15959e9b5582e791",
+     "guncellendi": "2026-12-27T10:42:30+00:00"
     },
     {
      "baslik": "Hizmet Pasaportu Verilmesine İlişkin Talimat – Onay Tarihi 17.04.2026",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/93",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b5f0312d6d314451",
-     "guncellendi": "2026-12-26T10:35:15+00:00"
+     "parmak_izi": "2307c5f348997a4b",
+     "guncellendi": "2026-12-27T10:42:30+00:00"
     },
     {
      "baslik": "Kategori Belgesi Talimatı-Onay Tarihi 30.04.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/95",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "eadd126ce5a550e3",
-     "guncellendi": "2026-12-26T10:35:16+00:00"
+     "parmak_izi": "a8ac3d7a5ac23323",
+     "guncellendi": "2026-12-27T10:42:30+00:00"
     },
     {
      "baslik": "MİLLİ TAKIMLAR SEÇME TALİMATI - ONAY TARİHİ 13.10.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/97",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "29c482922763ae7d",
-     "guncellendi": "2026-12-26T10:35:16+00:00"
+     "parmak_izi": "635bba49a8e66ef8",
+     "guncellendi": "2026-12-27T10:42:30+00:00"
     },
     {
      "baslik": "NORM KADRO İLKE VE STANDARTLARINA DAİR TALİMAT - ONAY TARİHİ 16.09.2022",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/99",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d6dac3834a67acfd",
-     "guncellendi": "2026-12-26T10:35:16+00:00"
+     "parmak_izi": "b822c38190ac1b6b",
+     "guncellendi": "2026-12-27T10:42:31+00:00"
     },
     {
      "baslik": "Para At Terbiyesi Yarışma Talimatı - Onay Tarihi 07.08.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/83",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "537b89f45b3d8f2d",
-     "guncellendi": "2026-12-26T10:35:16+00:00"
+     "parmak_izi": "db049b9e05f85446",
+     "guncellendi": "2026-12-27T10:42:31+00:00"
     },
     {
      "baslik": "Personel Talimatı - Onay Tarihi 16.09.2022",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/105",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "92a826fbf44be981",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "6170ae2b0e5cc0b8",
+     "guncellendi": "2026-12-27T10:42:31+00:00"
     },
     {
      "baslik": "Pony Talimatı - Onay Tarihi 10.12.2026",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/84",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0bb820fccf5f8eda",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "8e55459b4a757439",
+     "guncellendi": "2026-12-27T10:42:31+00:00"
     },
     {
      "baslik": "Satın Alma ve İhale Talimatı - Onay Tarihi 24.06.2022",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/107",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "2a32dc961d755b2a",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "171c4cf411dfedd6",
+     "guncellendi": "2026-12-27T10:42:32+00:00"
     },
     {
      "baslik": "Spor Atları Taşıma Talimatı - 21.03.2018",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/109",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d96d964868521b19",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "39fe0f2d40ed9200",
+     "guncellendi": "2026-12-27T10:42:32+00:00"
     },
     {
      "baslik": "Veteriner Talimatı - Onay Tarihi 12.01.2023",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/115",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8995cfa57b591312",
-     "guncellendi": "2026-12-26T10:35:17+00:00"
+     "parmak_izi": "d62504e9b0215b34",
+     "guncellendi": "2026-12-27T10:42:32+00:00"
     },
     {
      "baslik": "Yarışma Talimatı",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/117",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "912072275523d0ce",
-     "guncellendi": "2026-12-26T10:35:18+00:00"
+     "parmak_izi": "a5c4c5d4e79bd1b5",
+     "guncellendi": "2026-12-27T10:42:32+00:00"
     },
     {
      "baslik": "Ödül ve Yardım Talimatı - Onay Tarihi 19.03.2026",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/101",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "043c89467ebeb623",
-     "guncellendi": "2026-12-26T10:35:18+00:00"
+     "parmak_izi": "03a2cf146a5939bd",
+     "guncellendi": "2026-12-27T10:42:33+00:00"
     },
     {
      "baslik": "Üç Günlük Yarışma Talimatı - Onay Tarihi 24.11.2025",
      "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/132",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0c6f41b3a1a0d702",
-     "guncellendi": "2026-12-26T10:35:18+00:00"
+     "parmak_izi": "1daac9816049f0e8",
+     "guncellendi": "2026-12-27T10:42:33+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:53+00:00",
+   "checked_at": "2026-12-27T10:42:33+00:00",
    "list_fingerprint": "532e4ecf5dbb9c3b"
   },
   {
@@ -1245,7 +1266,7 @@
      "guncellendi": "2026-11-14T10:54:00+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:52+00:00",
+   "checked_at": "2026-12-27T10:42:23+00:00",
    "list_fingerprint": "bc25cfa96ffb223e"
   },
   {
@@ -1264,32 +1285,32 @@
      "url": "https://tbbdf.org.tr/tr/antrenor_egitim_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "2d81b6b85b7075ba",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "d845fd6b1e548c6b",
+     "guncellendi": "2026-12-27T10:43:25+00:00"
     },
     {
      "baslik": "Boccia Sporcu Lisans, Vize ve...",
      "url": "https://tbbdf.org.tr/tr/boccia-sporcu-lisans-vize-ve-transfer-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "3c910e904b9ca632",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "9faf0191fd1440d4",
+     "guncellendi": "2026-12-27T10:43:25+00:00"
     },
     {
      "baslik": "Eğitim Altyapı ve Yardım...",
      "url": "https://tbbdf.org.tr/tr/egitim__altyapi_ve_kuluplere_yardim_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "6e3720e55ef42b2e",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "c0df33176d5457b4",
+     "guncellendi": "2026-12-27T10:43:25+00:00"
     },
     {
      "baslik": "Hakem Talimatı",
      "url": "https://tbbdf.org.tr/tr/hakem_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "57f2a48c02d405bd",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "1b9f251d4a64733f",
+     "guncellendi": "2026-12-27T10:43:25+00:00"
     },
     {
      "baslik": "Hakem Yönergesi",
@@ -1303,24 +1324,24 @@
      "url": "https://tbbdf.org.tr/tr/milli-sporcu-belgesi-verilmesi-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "4fb2e43527a36726",
-     "guncellendi": "2026-12-26T10:36:11+00:00"
+     "parmak_izi": "41f43305de21cc9c",
+     "guncellendi": "2026-12-27T10:43:26+00:00"
     },
     {
      "baslik": "Spor Dalı Tescil Talimatı",
      "url": "https://tbbdf.org.tr/tr/spor-dali-tescil-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "739dcb372e9fd2bf",
-     "guncellendi": "2026-12-26T10:36:12+00:00"
+     "parmak_izi": "85d2ebe52f62035e",
+     "guncellendi": "2026-12-27T10:43:26+00:00"
     },
     {
      "baslik": "Tescil Vize Talimatı",
      "url": "https://tbbdf.org.tr/tr/tescil_vize_transfer_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "dfa1e4893d2c7a40",
-     "guncellendi": "2026-12-26T10:36:12+00:00"
+     "parmak_izi": "378496ed32955cea",
+     "guncellendi": "2026-12-27T10:43:26+00:00"
     },
     {
      "baslik": "Alt Kurullar Talimatı",
@@ -1334,144 +1355,144 @@
      "url": "https://tbbdf.org.tr/tr/bocce_yarisma_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "867448c27be16f47",
-     "guncellendi": "2026-12-26T10:36:12+00:00"
+     "parmak_izi": "f0cf48d83307896e",
+     "guncellendi": "2026-12-27T10:43:26+00:00"
     },
     {
      "baslik": "Bowling Salonları Denetleme...",
      "url": "https://tbbdf.org.tr/tr/bowling_salonlari_denetleme_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a65c58dfd1aa0466",
-     "guncellendi": "2026-12-26T10:36:12+00:00"
+     "parmak_izi": "cbcc1a162c192966",
+     "guncellendi": "2026-12-27T10:43:26+00:00"
     },
     {
      "baslik": "Bowling Salonları Yeterlilik...",
      "url": "https://tbbdf.org.tr/tr/bowling_salonlar_yeterlilik_talimat",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "63f9d1b662656fcf",
-     "guncellendi": "2026-12-26T10:36:13+00:00"
+     "parmak_izi": "0c8c61172e313862",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Bowling Yarışma Talimatı",
      "url": "https://tbbdf.org.tr/tr/bowling_yarisma_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "abe45971802fe039",
-     "guncellendi": "2026-12-26T10:36:13+00:00"
+     "parmak_izi": "6bc2702a7b4fa7fc",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Bütçe Muhasebe Talimatı",
      "url": "https://tbbdf.org.tr/tr/butce-muhasebe-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ec05df6438920c9b",
-     "guncellendi": "2026-12-26T10:36:13+00:00"
+     "parmak_izi": "c9605f520625dba9",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Dart Yarışma Talimatı",
      "url": "https://tbbdf.org.tr/tr/dart_yarisma_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1cb1f20275fae921",
-     "guncellendi": "2026-12-26T10:36:13+00:00"
+     "parmak_izi": "d1df461293880e4e",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Disiplin Talimatı",
      "url": "https://tbbdf.org.tr/tr/disiplin_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4fbc63e8734b7cc4",
-     "guncellendi": "2026-12-26T10:36:13+00:00"
+     "parmak_izi": "3bcf0e8656461d69",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Harcırah Talimatı",
      "url": "https://tbbdf.org.tr/tr/harcirah___harcama_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "dd2706dd26e5f1e9",
-     "guncellendi": "2026-12-26T10:36:13+00:00"
+     "parmak_izi": "891f1c78a4d34faf",
+     "guncellendi": "2026-12-27T10:43:28+00:00"
     },
     {
      "baslik": "Milli Takımlar Yönergesi",
      "url": "https://tbbdf.org.tr/tr/milli-takimlar-yonergesi",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "05afb08e22e09d98",
-     "guncellendi": "2026-12-26T10:36:14+00:00"
+     "parmak_izi": "4e325963b8974947",
+     "guncellendi": "2026-12-27T10:43:28+00:00"
     },
     {
      "baslik": "Satınalma Talimatı",
      "url": "https://tbbdf.org.tr/tr/satinalma___butce_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "052a8ddf384f05de",
-     "guncellendi": "2026-12-26T10:36:14+00:00"
+     "parmak_izi": "bf0d817e1418104b",
+     "guncellendi": "2026-12-27T10:43:29+00:00"
     },
     {
      "baslik": "Sözleşmeli Personel Talimatı",
      "url": "https://tbbdf.org.tr/tr/sozlesmeli_personel_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "80f6d877a0ebd756",
-     "guncellendi": "2026-12-26T10:36:14+00:00"
+     "parmak_izi": "edb74fe675377600",
+     "guncellendi": "2026-12-27T10:43:29+00:00"
     },
     {
      "baslik": "Talimatlar",
      "url": "https://tbbdf.org.tr/tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "07e39bfa5bd64a87",
-     "guncellendi": "2026-12-26T10:36:14+00:00"
+     "parmak_izi": "b8c70370cfbf7722",
+     "guncellendi": "2026-12-27T10:43:29+00:00"
     },
     {
      "baslik": "Talimatlar",
      "url": "https://tbbdf.org.tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "66df5149b3fe5bcb",
-     "guncellendi": "2026-12-26T10:36:14+00:00"
+     "parmak_izi": "cd83593d8b13d1c9",
+     "guncellendi": "2026-12-27T10:43:29+00:00"
     },
     {
      "baslik": "Ödül ve Yardım Talimatı",
      "url": "https://tbbdf.org.tr/tr/odul_ve_yardim_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "6ae8ea12cbd7e8ca",
-     "guncellendi": "2026-12-26T10:36:15+00:00"
+     "parmak_izi": "84e461aa25f05c94",
+     "guncellendi": "2026-12-27T10:43:29+00:00"
     },
     {
      "baslik": "Antrenör Eğitim Talimatı",
      "url": "https://tbbdf.org.tr/antrenor_egitim_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "0815a6073b972202",
-     "guncellendi": "2026-12-26T10:36:15+00:00"
+     "parmak_izi": "e9418321254426ab",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "Boccia Sporcu Lisans, Vize ve...",
      "url": "https://tbbdf.org.tr/boccia-sporcu-lisans-vize-ve-transfer-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "d0cda875b9d6c0ef",
-     "guncellendi": "2026-12-26T10:36:15+00:00"
+     "parmak_izi": "e3a76d94580118d2",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "Eğitim Altyapı ve Yardım...",
      "url": "https://tbbdf.org.tr/egitim__altyapi_ve_kuluplere_yardim_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "a8ac756d54023a64",
-     "guncellendi": "2026-12-26T10:36:15+00:00"
+     "parmak_izi": "df5840a924f8bef1",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "Hakem Talimatı",
      "url": "https://tbbdf.org.tr/hakem_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "fa566a487c9b69d1",
-     "guncellendi": "2026-12-26T10:36:16+00:00"
+     "parmak_izi": "f0ffdb73e63c8e1b",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "Hakem Yönergesi",
@@ -1485,24 +1506,24 @@
      "url": "https://tbbdf.org.tr/milli-sporcu-belgesi-verilmesi-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "72af10c290f159f0",
-     "guncellendi": "2026-12-26T10:36:16+00:00"
+     "parmak_izi": "6c1ebbf1d3728233",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Spor Dalı Tescil Talimatı",
      "url": "https://tbbdf.org.tr/spor-dali-tescil-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "828c4ac5d9c78d7b",
-     "guncellendi": "2026-12-26T10:36:17+00:00"
+     "parmak_izi": "5483f8cd532bc488",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Tescil Vize Talimatı",
      "url": "https://tbbdf.org.tr/tescil_vize_transfer_talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "3fa84c8385d3c71a",
-     "guncellendi": "2026-12-26T10:36:17+00:00"
+     "parmak_izi": "9cd09df328239c87",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Alt Kurullar Talimatı",
@@ -1516,99 +1537,99 @@
      "url": "https://tbbdf.org.tr/bocce_yarisma_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ba8f96140f98edbb",
-     "guncellendi": "2026-12-26T10:36:17+00:00"
+     "parmak_izi": "c46c61757750cfd2",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Bowling Salonları Denetleme...",
      "url": "https://tbbdf.org.tr/bowling_salonlari_denetleme_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "51724dc36fe7229a",
-     "guncellendi": "2026-12-26T10:36:17+00:00"
+     "parmak_izi": "f7788b4b4c85fd1e",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Bowling Salonları Yeterlilik...",
      "url": "https://tbbdf.org.tr/bowling_salonlar_yeterlilik_talimat",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4b5d65b5160f2ab7",
-     "guncellendi": "2026-12-26T10:36:18+00:00"
+     "parmak_izi": "c65a7a33b67c8246",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "Bowling Yarışma Talimatı",
      "url": "https://tbbdf.org.tr/bowling_yarisma_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "2e7952597ec1dbd6",
-     "guncellendi": "2026-12-26T10:36:18+00:00"
+     "parmak_izi": "0a909143895175c2",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "Bütçe Muhasebe Talimatı",
      "url": "https://tbbdf.org.tr/butce-muhasebe-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "63fed1bf0ba8a0f1",
-     "guncellendi": "2026-12-26T10:36:18+00:00"
+     "parmak_izi": "7fa3c4a3dc21c328",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "Dart Yarışma Talimatı",
      "url": "https://tbbdf.org.tr/dart_yarisma_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "fd74efde4dfe82fa",
-     "guncellendi": "2026-12-26T10:36:18+00:00"
+     "parmak_izi": "a61d85b71558a863",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "Disiplin Talimatı",
      "url": "https://tbbdf.org.tr/disiplin_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "19841b23834db7b0",
-     "guncellendi": "2026-12-26T10:36:18+00:00"
+     "parmak_izi": "00ed54d1c32838b3",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "Harcırah Talimatı",
      "url": "https://tbbdf.org.tr/harcirah___harcama_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "33e3d6bd611e5d33",
-     "guncellendi": "2026-12-26T10:36:18+00:00"
+     "parmak_izi": "a7a9f5963d075546",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "Milli Takımlar Yönergesi",
      "url": "https://tbbdf.org.tr/milli-takimlar-yonergesi",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "141c36034bd7feee",
-     "guncellendi": "2026-12-26T10:36:19+00:00"
+     "parmak_izi": "0f0ef2a4be687e70",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "Satınalma Talimatı",
      "url": "https://tbbdf.org.tr/satinalma___butce_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "cfc70d8e7359b1ce",
-     "guncellendi": "2026-12-26T10:36:19+00:00"
+     "parmak_izi": "e17175a68e103832",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "Sözleşmeli Personel Talimatı",
      "url": "https://tbbdf.org.tr/sozlesmeli_personel_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b2afefcde342cc7c",
-     "guncellendi": "2026-12-26T10:36:19+00:00"
+     "parmak_izi": "02d24ea255842b25",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "Ödül ve Yardım Talimatı",
      "url": "https://tbbdf.org.tr/odul_ve_yardim_talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "873963f2565559c0",
-     "guncellendi": "2026-12-26T10:36:19+00:00"
+     "parmak_izi": "97fd967559f907ab",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:57+00:00",
+   "checked_at": "2026-12-27T10:43:33+00:00",
    "list_fingerprint": "7b5ec3292ac1b4e8"
   },
   {
@@ -1767,216 +1788,216 @@
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-baskent-kupasi-revize-yarisma-talimati-11",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "1810d6de141b5ed0",
-     "guncellendi": "2026-12-26T10:35:53+00:00"
+     "parmak_izi": "333d73500f988bfa",
+     "guncellendi": "2026-12-27T10:42:59+00:00"
     },
     {
      "baslik": "Short Track 1. Bölge Teşvik Yarışma Talimatı",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-1-bolge-tesvik-yarismasi-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "597804f409cd8db9",
-     "guncellendi": "2026-12-26T10:35:54+00:00"
+     "parmak_izi": "86c9e27be5586dd8",
+     "guncellendi": "2026-12-27T10:43:00+00:00"
     },
     {
      "baslik": "Short Track Başkent Kupası Yarışma Talimatı",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-baskent-kupasi-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "c416891eb8e3fb47",
-     "guncellendi": "2026-12-26T10:35:54+00:00"
+     "parmak_izi": "c5952a5dc2885478",
+     "guncellendi": "2026-12-27T10:43:00+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası - 2 Yarışma Talimat...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-2-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "5ba924c3bdf5f3dd",
-     "guncellendi": "2026-12-26T10:35:54+00:00"
+     "parmak_izi": "75bf07b03117994e",
+     "guncellendi": "2026-12-27T10:43:00+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası - 3 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-yarisma-talimati-112",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8f9dcfa32433ce48",
-     "guncellendi": "2026-12-26T10:35:55+00:00"
+     "parmak_izi": "ce082c6831d4891a",
+     "guncellendi": "2026-12-27T10:43:01+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası - 3 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ebe4394d72abd321",
-     "guncellendi": "2026-12-26T10:35:55+00:00"
+     "parmak_izi": "c5b0a71dd99928e3",
+     "guncellendi": "2026-12-27T10:43:01+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası - 4 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-4-yarisma-talimati-1144",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "886d860e9a5e832c",
-     "guncellendi": "2026-12-26T10:35:55+00:00"
+     "parmak_izi": "b2f81a244dd032d4",
+     "guncellendi": "2026-12-27T10:43:02+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası -1 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-yarisma-talimati-111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b7faffdd75e27d4c",
-     "guncellendi": "2026-12-26T10:35:56+00:00"
+     "parmak_izi": "9d719502b130e6ec",
+     "guncellendi": "2026-12-27T10:43:02+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası -2 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-2-yarisma-talimati-111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0dd72355ea51a5a6",
-     "guncellendi": "2026-12-26T10:35:56+00:00"
+     "parmak_izi": "cd7fdfb511ee0eaf",
+     "guncellendi": "2026-12-27T10:43:02+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası -3 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-11111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "577ae212ed7211ab",
-     "guncellendi": "2026-12-26T10:35:56+00:00"
+     "parmak_izi": "8819ff1f9290fe9e",
+     "guncellendi": "2026-12-27T10:43:03+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası -3 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-yarisma-talimati-111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "6dfb5244f8742c32",
-     "guncellendi": "2026-12-26T10:35:57+00:00"
+     "parmak_izi": "cccdfcc7fb70a713",
+     "guncellendi": "2026-12-27T10:43:03+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası -4 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-4-yarisma-talimati-111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "083ac953890c01f4",
-     "guncellendi": "2026-12-26T10:35:57+00:00"
+     "parmak_izi": "c323db800ecae046",
+     "guncellendi": "2026-12-27T10:43:03+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası -4 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-4-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "93a05b80b861f596",
-     "guncellendi": "2026-12-26T10:35:57+00:00"
+     "parmak_izi": "10d07ead75e79f83",
+     "guncellendi": "2026-12-27T10:43:04+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 ve 2 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-ve-2-yarisma-talimati-119652",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ce83c1e8f585ec4c",
-     "guncellendi": "2026-12-26T10:35:58+00:00"
+     "parmak_izi": "25900cdf3dd2be1b",
+     "guncellendi": "2026-12-27T10:43:04+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 ve 2 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-ve-2-yarisma-talimati-1133",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4bc6c3f8b9f1807c",
-     "guncellendi": "2026-12-26T10:35:58+00:00"
+     "parmak_izi": "f294120d10e90353",
+     "guncellendi": "2026-12-27T10:43:04+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 ve 2 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-ve-2-yarisma-talimati-11332",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "c4d449034f27f092",
-     "guncellendi": "2026-12-26T10:35:58+00:00"
+     "parmak_izi": "776c82155b2ce335",
+     "guncellendi": "2026-12-27T10:43:05+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 ve 2 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-ve-2-yarisma-talimati-113322",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ea21d0280992e1cc",
-     "guncellendi": "2026-12-26T10:35:59+00:00"
+     "parmak_izi": "d5f2d0b8a4619de4",
+     "guncellendi": "2026-12-27T10:43:05+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 ve 2 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-ve-2-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "db29d1dcc1c1228e",
-     "guncellendi": "2026-12-26T10:35:59+00:00"
+     "parmak_izi": "f2ecba4c7b1c6f7d",
+     "guncellendi": "2026-12-27T10:43:05+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-erzurum-111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "6ecbe08ac1c07b0f",
-     "guncellendi": "2026-12-26T10:36:00+00:00"
+     "parmak_izi": "a0fde09bfb8ae0f3",
+     "guncellendi": "2026-12-27T10:43:05+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 1 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "49050d49d16e5caa",
-     "guncellendi": "2026-12-26T10:36:01+00:00"
+     "parmak_izi": "b2823bcb580bdb4e",
+     "guncellendi": "2026-12-27T10:43:07+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 3 - 4 Yarışma Talima...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-4-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "32a85dbd5a9f374d",
-     "guncellendi": "2026-12-26T10:36:01+00:00"
+     "parmak_izi": "74ecf0ca7d9dafd8",
+     "guncellendi": "2026-12-27T10:43:07+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 3 ve 4 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-ve-4-yarisma-talimati-11777",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "9a9926dcdada2b65",
-     "guncellendi": "2026-12-26T10:36:01+00:00"
+     "parmak_izi": "a1b7ad7e7c575827",
+     "guncellendi": "2026-12-27T10:43:07+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 3 ve 4 Yarışma Talim...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-ve-4-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "e8102d7b8df02d9c",
-     "guncellendi": "2026-12-26T10:36:02+00:00"
+     "parmak_izi": "ef047d5e0b7b02ca",
+     "guncellendi": "2026-12-27T10:43:08+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası 3 Yarışmamıza Protok...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-3-yarismamiza-protokol-ziyareti-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "754cd5a2724c85d9",
-     "guncellendi": "2026-12-26T10:36:02+00:00"
+     "parmak_izi": "edace6a475db8521",
+     "guncellendi": "2026-12-27T10:43:08+00:00"
     },
     {
      "baslik": "Short Track Federasyon Kupası-1 Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-federasyon-kupasi-1-yarisma-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f04feb1fa5a3065b",
-     "guncellendi": "2026-12-26T10:36:03+00:00"
+     "parmak_izi": "16f7ea52de5cfb9e",
+     "guncellendi": "2026-12-27T10:43:08+00:00"
     },
     {
      "baslik": "Short Track Kış Oyunları Yarışma Talimatı",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-kis-oyunlari-yarisma-talimati--11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ebc07c241fb01062",
-     "guncellendi": "2026-12-26T10:36:03+00:00"
+     "parmak_izi": "e02b89ff0ac99327",
+     "guncellendi": "2026-12-27T10:43:09+00:00"
     },
     {
      "baslik": "Short Track Nenehatun Kupası Yarışma Talimatı",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-nenehatun-kupasi-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "e1273c9c9e9b6979",
-     "guncellendi": "2026-12-26T10:36:04+00:00"
+     "parmak_izi": "b955da24e5d54980",
+     "guncellendi": "2026-12-27T10:43:09+00:00"
     },
     {
      "baslik": "short track turkiye sampiyonasi yarismasi talimati1778415008910",
@@ -1990,48 +2011,48 @@
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-turkiye-sampiyonasi-yarisma-talimati--11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "3821048b69def711",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "e1770e9893dea8c6",
+     "guncellendi": "2026-12-27T10:43:10+00:00"
     },
     {
      "baslik": "Short Track Türkiye Şampiyonası Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-turkiye-sampiyonasi-yarisma-talimati-113233",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "c057888c32c2b614",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "e82591a9803da454",
+     "guncellendi": "2026-12-27T10:43:10+00:00"
     },
     {
      "baslik": "Short Track Türkiye Şampiyonası Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-turkiye-sampiyonasi-yarisma-talimati-111",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "9caab0a0e4dc3e07",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "cb13d45449b70087",
+     "guncellendi": "2026-12-27T10:43:12+00:00"
     },
     {
      "baslik": "Short Track Türkiye Şampiyonası Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-turkiye-sampiyonasi-yarisma-talimati-114",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8d34945e915f8239",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "79855434d5a9482a",
+     "guncellendi": "2026-12-27T10:43:12+00:00"
     },
     {
      "baslik": "Short Track Türkiye Şampiyonası Yarışma Talimatı...",
      "url": "https://buzpateni.org.tr/bildiri-detay/short-track-turkiye-sampiyonasi-yarisma-talimati-11",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4688c431d1ef9d7c",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "a0f10b04b1ce4bd4",
+     "guncellendi": "2026-12-27T10:43:12+00:00"
     },
     {
      "baslik": "Şifremi Unuttum",
      "url": "https://buzpateni.org.tr/haber-detay/short-track-turkiye-sampiyonasi-yarisma-talimati-1115959#remember-password",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "34601b72dbd12ec0",
-     "guncellendi": "2026-12-26T10:36:07+00:00"
+     "parmak_izi": "41416a9b15fb5ec9",
+     "guncellendi": "2026-12-27T10:43:13+00:00"
     },
     {
      "baslik": "Detaylı İncele",
@@ -2052,11 +2073,11 @@
      "url": "https://buzpateni.org.tr/duyuru-detay/cocuk-koruma-kurulu-talimati-d#remember-password",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "47034bf5fb05255f",
-     "guncellendi": "2026-12-26T10:36:10+00:00"
+     "parmak_izi": "60a60f4530993eab",
+     "guncellendi": "2026-12-27T10:43:16+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:56+00:00",
+   "checked_at": "2026-12-27T10:43:16+00:00",
    "list_fingerprint": "c56f11d664f587da"
   },
   {
@@ -2141,8 +2162,8 @@
      "url": "https://www.tcf.gov.tr/kurumsal/ana-statu/",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "5962dfdccc21489f",
-     "guncellendi": "2026-12-26T10:35:26+00:00"
+     "parmak_izi": "93706b8a2f3cfef7",
+     "guncellendi": "2026-12-27T10:42:40+00:00"
     },
     {
      "baslik": "Cimnastik Bütçe ve Muhasebe Talimatı",
@@ -2235,7 +2256,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-27T08:42:54+00:00",
+   "checked_at": "2026-12-27T10:42:45+00:00",
    "list_fingerprint": "d394ae1d05fed22a"
   },
   {
@@ -2254,8 +2275,8 @@
      "url": "https://drive.google.com/file/d/114TFgPP1DC0HwMGE6v2PL4rsAI74gQXv/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "51f519d5725afb75",
-     "guncellendi": "2026-12-19T09:39:36+00:00"
+     "parmak_izi": "862da6f8d2e2ca80",
+     "guncellendi": "2026-12-27T10:43:13+00:00"
     },
     {
      "baslik": "Dağcılık Antrenörlüğü Talimatı (01.11.2019 tarihinde yürürlükten kaldırıldı)",
@@ -2309,16 +2330,16 @@
      "url": "https://drive.google.com/file/d/1Hyd2QfeRjJzzqXZTRM_glgTgYNAhdNaX/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "600ad4f12c5c8dd2",
-     "guncellendi": "2026-12-19T09:39:40+00:00"
+     "parmak_izi": "395c97203ec9495b",
+     "guncellendi": "2026-12-27T10:43:16+00:00"
     },
     {
      "baslik": "Kulüplerin Dağcılık Eğitimi Düzenleme Yönergesi (Yürürlükten kaldırıldı yerine TDF Eğitim Yönergesi geldi)",
      "url": "https://drive.google.com/file/d/1_NN0kAbLJuRmoHppOuXuzsx187IDLkQS/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "d0ddf96b94de048b",
-     "guncellendi": "2026-12-19T09:39:41+00:00"
+     "parmak_izi": "e3ad6dc951e5831a",
+     "guncellendi": "2026-12-27T10:43:16+00:00"
     },
     {
      "baslik": "Milli Sporcu Belgesi Verilmesi Hakkında Yönetmelik",
@@ -2333,8 +2354,8 @@
      "url": "https://drive.google.com/file/d/1_NBf2GNxsaHvm39JlcvG8Fh6hmPDIgre/view?usp=drive_link",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "8d6982e885eba6ea",
-     "guncellendi": "2026-12-19T09:39:41+00:00"
+     "parmak_izi": "1a1b0b6cacd877b5",
+     "guncellendi": "2026-12-27T10:43:16+00:00"
     },
     {
      "baslik": "Spor Tırmanış Antrenör Eğitim Talimatı (01.11.2019 tarihinde yürürlükten kaldırıldı)",
@@ -2349,32 +2370,32 @@
      "url": "https://drive.google.com/file/d/1QnAT3QYK5EpDCt_mr5Ao7oTfq6Z_aHV7/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "b61c5295e2782732",
-     "guncellendi": "2026-12-19T09:39:42+00:00"
+     "parmak_izi": "e188d58f8a12c050",
+     "guncellendi": "2026-12-27T10:43:18+00:00"
     },
     {
      "baslik": "Spor Tırmanış Eğitim Talimatı",
      "url": "https://drive.google.com/file/d/1KLomFByoyQ3KweLELC5x_nSuknS32l15/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "2b2b73b27b1e099b",
-     "guncellendi": "2026-12-19T09:39:42+00:00"
+     "parmak_izi": "bd2869e5441d5bd4",
+     "guncellendi": "2026-12-27T10:43:18+00:00"
     },
     {
      "baslik": "Spor Tırmanış Rota Yapıcılığı Eğitim Talimatı",
      "url": "https://drive.google.com/file/d/1SUEErgktthmSw4Fce0zNA2uncHjVCz3H/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "d9e105f663b3ff3c",
-     "guncellendi": "2026-12-19T09:39:42+00:00"
+     "parmak_izi": "266f6caf68f595c5",
+     "guncellendi": "2026-12-27T10:43:19+00:00"
     },
     {
      "baslik": "Sporcu Lisans, Vize ve Transfer Talimatı",
      "url": "https://drive.google.com/file/d/1OptxI9suvsPMPAGCrQVLYWrbOUfiMJho/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "b25ef934252b8ef8",
-     "guncellendi": "2026-12-19T09:39:43+00:00"
+     "parmak_izi": "3a8838b772cfb3ae",
+     "guncellendi": "2026-12-27T10:43:19+00:00"
     },
     {
      "baslik": "TDF 2027 yılı spor tırmanış milli takımları kamplarına sporcu çağırma değerlendirme ve uluslararası yarışmalara seçme kriterleri talimatı",
@@ -2388,48 +2409,48 @@
      "url": "https://drive.google.com/file/d/1aKHh9eWq0KjxDEIIGDhpUJ9SDQ3KiJG9/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "be5afc46c78c0bd1",
-     "guncellendi": "2026-12-19T09:39:45+00:00"
+     "parmak_izi": "609bad3b36351250",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "TDF Antrenör Talimatı (04.10.2020 tarihinden sonra yürürlükte kaldırıldı)",
      "url": "https://drive.google.com/file/d/1A_-4__-nDc7snqW6f8aJFV8O9TeQ7MSw/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "745c35081b433d84",
-     "guncellendi": "2026-12-19T09:39:45+00:00"
+     "parmak_izi": "8ca411676bd00808",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "TDF Eğitim Talimatı (10.03.2025 tarihinde yürürlükten kaldırıldı. )",
      "url": "https://drive.google.com/file/d/1GcvaBegMzul65AcEEjya2Ne4hAtuHUxg/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "c7d08704b1a36932",
-     "guncellendi": "2026-12-19T09:39:45+00:00"
+     "parmak_izi": "6572df87c6c0cff3",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "TDF Eğitim Yönergesi (yürürlükte olan 2022 V02)",
      "url": "https://drive.google.com/file/d/12Dy_jQ7hC7zGv2bOw-SvQF8um8AcHRO9/view?usp=sharing",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "affd71ed88cfa227",
-     "guncellendi": "2026-12-19T09:39:45+00:00"
+     "parmak_izi": "916283d3521a1f11",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "02 Kasım 2018 tarih ve 30583 sayılı Resmi Gazete’de yayınlanan Ana Statü Değişikliği (İlan Tarihi: 02 Kasım 2018)",
      "url": "https://drive.google.com/file/d/15kufySZ7scV_vPoqd77voZ0DPhQ4OYag/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1b1c7990f9d82dd3",
-     "guncellendi": "2026-12-19T09:39:46+00:00"
+     "parmak_izi": "3deea5c78f9ec258",
+     "guncellendi": "2026-12-27T10:43:21+00:00"
     },
     {
      "baslik": "29 Ocak 2018 tarih ve 30316 sayılı Resmi Gazete’de yayınlanan Ana Statü Değişikliği (İlan Tarihi: 30.01.2018)",
      "url": "https://drive.google.com/file/d/1p0an1Hv5agbsNlnCuDZazX8noI1vOuNn/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "2c36a20b467e2862",
-     "guncellendi": "2026-12-19T09:39:46+00:00"
+     "parmak_izi": "f52171b11bb39e22",
+     "guncellendi": "2026-12-27T10:43:21+00:00"
     },
     {
      "baslik": "Ana Statü",
@@ -2444,32 +2465,32 @@
      "url": "https://drive.google.com/file/d/1DMD7qJUN3mB9nzv8Ek2zLSBkx2LK7Vv_/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "aaac728940b63f0b",
-     "guncellendi": "2026-12-19T09:39:47+00:00"
+     "parmak_izi": "74a521eb7e956352",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Ayniyat Talimatı",
      "url": "https://drive.google.com/file/d/1-ohzPQv4Rk-LMM9oszmGwjnFbXXScCyW/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d191e816089e79f6",
-     "guncellendi": "2026-12-19T09:39:47+00:00"
+     "parmak_izi": "a0ff94fb51950b06",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Bütçe ve Muhasebe Talimatı",
      "url": "https://drive.google.com/file/d/1joWmYEBq2cOD7WA730mwCpwIpA5TOdUZ/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "e5dff3e032cf04f5",
-     "guncellendi": "2026-12-19T09:39:48+00:00"
+     "parmak_izi": "533ff33be9a223b1",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Disiplin Talimatı (11/08/2021 tarihinden itibaren yürürlüğe girmiştir)",
      "url": "https://drive.google.com/file/d/1e1KgUzO7ROcJIRc8o2jAtMemOoMiatdD/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1088b8e25eeda040",
-     "guncellendi": "2026-12-19T09:39:48+00:00"
+     "parmak_izi": "e9045957775e935d",
+     "guncellendi": "2026-12-27T10:43:23+00:00"
     },
     {
      "baslik": "Disiplin ve Ceza Talimatı (10/08/2021 Tarihinden itibaren yürürlükten kaldırıldı)",
@@ -2499,24 +2520,24 @@
      "url": "https://drive.google.com/file/d/1on7GN5BD36Vlruf2RXD4fSaggU_S3NTb/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "df1caee1d282ea6b",
-     "guncellendi": "2026-12-19T09:39:50+00:00"
+     "parmak_izi": "bd905c0f00c9f1c3",
+     "guncellendi": "2026-12-27T10:43:24+00:00"
     },
     {
      "baslik": "Kurullarının Görevlerine İlişkin Talimatı",
      "url": "https://drive.google.com/file/d/1JXEUQkJTkZeW3_forokGN-8MXVAkzvWE/view",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "55c6949c6e33ecdc",
-     "guncellendi": "2026-12-19T09:39:50+00:00"
+     "parmak_izi": "8d1e17b215cb0f3f",
+     "guncellendi": "2026-12-27T10:43:24+00:00"
     },
     {
      "baslik": "Milli Takım Kamp Talimatı",
      "url": "https://drive.google.com/file/d/10N_TVZv7xHyJGkJ1sEXZyERPDjViCjsz/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "7654556ab311c607",
-     "guncellendi": "2026-12-19T09:39:50+00:00"
+     "parmak_izi": "3f84d218cf9cc7b3",
+     "guncellendi": "2026-12-27T10:43:25+00:00"
     },
     {
      "baslik": "Resmi Gazete’de yayınlanan Ana Statü Değişikliği ((İlan Tarihi: 29.06.2025)",
@@ -2538,16 +2559,16 @@
      "url": "https://drive.google.com/file/d/1p-qvoUbvum26hH_7xSUMckBHe7RSTTdY/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f08ebcdf4317a26c",
-     "guncellendi": "2026-12-19T09:39:54+00:00"
+     "parmak_izi": "7471b90857f2fd7b",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Spor Tırmanış Yarışma 2019 Yılı Kuralları v2",
      "url": "https://drive.google.com/file/d/1Mm941_p9tW8FadXTcuDc7RM-LN3lVYtp/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "75693fdb159cca63",
-     "guncellendi": "2026-12-19T09:39:54+00:00"
+     "parmak_izi": "d4576392c2a249d0",
+     "guncellendi": "2026-12-27T10:43:27+00:00"
     },
     {
      "baslik": "Spor Tırmanış Yarışma Talimatı",
@@ -2561,56 +2582,56 @@
      "url": "https://drive.google.com/file/d/1ou-mL5l7p1COJlRNelS1y5jCBEaituMA/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "fdd15c0fe5fb544f",
-     "guncellendi": "2026-12-19T09:39:55+00:00"
+     "parmak_izi": "7245e913514683bf",
+     "guncellendi": "2026-12-27T10:43:29+00:00"
     },
     {
      "baslik": "Spor Tırmanış Yarışmaları TDF 2020 IFSC Kural Değişiklikleri Sürüm 3",
      "url": "https://drive.google.com/file/d/1cgh2NrRwIEQI3aZhOqYHZvyI7IIYJkHu/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f2f93c8e88738680",
-     "guncellendi": "2026-12-19T09:39:56+00:00"
+     "parmak_izi": "8d375e2ba12f8172",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "Spor Tırmanış Yarışmaları TDF 2021 Yılı Kuralları -Paratırmanış kuralları dahil",
      "url": "https://drive.google.com/file/d/18uhlhGUtHuTO_y4j3Pb4e9F7521d6yVE/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "173db9b454da9a05",
-     "guncellendi": "2026-12-19T09:39:56+00:00"
+     "parmak_izi": "dc2db169d89f76b4",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "TDF Covid-19 Normalleşme Sürecinde Uyulması Gereken Sağlık Kuralları Yönergesi",
      "url": "https://drive.google.com/file/d/1Z9WXrbJsCqVv-UieeZZNNqr6RC13XNQV/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0a9b3a476025419f",
-     "guncellendi": "2026-12-19T09:39:56+00:00"
+     "parmak_izi": "848817d9ba6482a2",
+     "guncellendi": "2026-12-27T10:43:30+00:00"
     },
     {
      "baslik": "TDF Sınav Yapma Yönergesi (İlan Tarihi 29.07.2019)",
      "url": "https://drive.google.com/file/d/1_UQyYOHrdJqS7J-otB0dBhQcu3BNThO7/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "e60294e76b965b08",
-     "guncellendi": "2026-12-19T09:39:56+00:00"
+     "parmak_izi": "95309565f96600b7",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Türkiye Dağcılık Federasyonu Spor Tırmanış Duvarı İmalat Ve Montajını Yapan Firmaların Akreditasyonu Hakkında Yönerge",
      "url": "https://drive.google.com/file/d/1O473vcfbGJ_h91v9fa4XcTgG7lLCXUV8/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4c9c81f1289876e7",
-     "guncellendi": "2026-12-19T09:39:57+00:00"
+     "parmak_izi": "e5986b7f1d7c8e32",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "UIAA Buz Tırmanış Yarışması Kuralları-2021(Eng)",
      "url": "https://drive.google.com/file/d/1hu81ULsV6_EnVrkzxCBdVvavwngadEbX/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "3cd79225ea0cfc2c",
-     "guncellendi": "2026-12-19T09:39:57+00:00"
+     "parmak_izi": "bbfcab2a8826bd62",
+     "guncellendi": "2026-12-27T10:43:31+00:00"
     },
     {
      "baslik": "Yürüyüş Liderliği Talimatı",
@@ -2632,64 +2653,64 @@
      "url": "https://drive.google.com/file/d/15e6lN7q7WN69wGf9wzJEQqkzBGrEQw08/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "74bef86a53df4157",
-     "guncellendi": "2026-12-19T09:39:59+00:00"
+     "parmak_izi": "dcf573417be46616",
+     "guncellendi": "2026-12-27T10:43:32+00:00"
     },
     {
      "baslik": "IFSC 2017 Rules V2.1 (English)",
      "url": "https://drive.google.com/file/d/1fQX-GkjHsJGXRaNLlgmr-7bw6cWpOjCA/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "812ec057a833a5c8",
-     "guncellendi": "2026-12-19T09:39:59+00:00"
+     "parmak_izi": "013243d74b9ce708",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "IFSC 2018 Rules 2018 modification V1.5 (English)",
      "url": "https://drive.google.com/file/d/1MGuQvQxg-ZS4V8b41fuE_ea_PXw294tO/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "5f42970e4cf42988",
-     "guncellendi": "2026-12-19T09:39:59+00:00"
+     "parmak_izi": "bb13c19c45d7125f",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "IFSC 2018 Rules 2018 V1.5 (English)",
      "url": "https://drive.google.com/file/d/1kclftr4XZMvkjTDGGBPUbGcUxrOIvBV3/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f655e575aee8afb9",
-     "guncellendi": "2026-12-19T09:39:59+00:00"
+     "parmak_izi": "689e4905ec9170be",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "IFSC 2019 Rules 2019 V.1.9.2 (Eng)",
      "url": "https://drive.google.com/file/d/12GEu0cx9RdYh0RwI4IS74zpR5IaAlvcr/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "58a42a4a538bf94f",
-     "guncellendi": "2026-12-19T09:40:00+00:00"
+     "parmak_izi": "802df2555a0d011e",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "ISMF 201-2018 Ranking Rules (English)",
      "url": "https://drive.google.com/file/d/1NzwRwa9wgoaAECYnTMOJ6uNfV91KcV9I/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "172ff0e400b79d12",
-     "guncellendi": "2026-12-19T09:40:00+00:00"
+     "parmak_izi": "784a186936084cd3",
+     "guncellendi": "2026-12-27T10:43:33+00:00"
     },
     {
      "baslik": "ISMF 2017-2018 Rules (English)",
      "url": "https://drive.google.com/file/d/1exKxKdHLdP8lTP98n-wRvF0efzpddUQo/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "43ee341d6d406a65",
-     "guncellendi": "2026-12-19T09:40:00+00:00"
+     "parmak_izi": "586ad56c6499071c",
+     "guncellendi": "2026-12-27T10:43:34+00:00"
     },
     {
      "baslik": "ISMF Dağ Kayağı Müsabaka Kuralları (Türkçe)",
      "url": "https://drive.google.com/file/d/1BXY_BVgAy8r3PFYijOIzecLHtASwuLfu/view?usp=sharing",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "3a7bd5b890d55c15",
-     "guncellendi": "2026-12-19T09:40:00+00:00"
+     "parmak_izi": "e520f67461757c0c",
+     "guncellendi": "2026-12-27T10:43:34+00:00"
     },
     {
      "baslik": "ISMF Yarışma ve Sıralama Kuralları ve Yönetmelikleri",
@@ -2700,7 +2721,7 @@
      "guncellendi": "2026-11-14T10:55:52+00:00"
     }
    ],
-   "checked_at": "2026-12-27T01:25:20+00:00",
+   "checked_at": "2026-12-27T10:43:34+00:00",
    "list_fingerprint": "1199816dfb6bc741"
   },
   {
@@ -3007,7 +3028,7 @@
      "parmak_izi": "5e22928d2a876c61"
     }
    ],
-   "checked_at": "2026-12-27T08:43:02+00:00",
+   "checked_at": "2026-12-27T10:45:43+00:00",
    "list_fingerprint": "a05143c89894e7ff"
   },
   {
@@ -3268,7 +3289,7 @@
      "guncellendi": "2026-11-27T13:06:54+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:54+00:00",
+   "checked_at": "2026-12-27T10:42:43+00:00",
    "list_fingerprint": "f04bf4b513fb63fb"
   },
   {
@@ -3557,7 +3578,7 @@
      "guncellendi": "2026-11-14T10:57:23+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:43:01+00:00",
+   "checked_at": "2026-12-27T10:44:49+00:00",
    "list_fingerprint": "57b1aa9d6a1b13f5"
   },
   {
@@ -3711,7 +3732,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-27T08:43:01+00:00",
+   "checked_at": "2026-12-27T10:45:22+00:00",
    "list_fingerprint": "e40b4177784ef055"
   },
   {
@@ -3952,7 +3973,7 @@
      "parmak_izi": "4055b2570944027a"
     }
    ],
-   "checked_at": "2026-12-27T08:43:05+00:00",
+   "checked_at": "2026-12-27T10:45:56+00:00",
    "list_fingerprint": "138d20a82e02f800"
   },
   {
@@ -3971,16 +3992,16 @@
      "url": "https://tgf.org.tr/tr/talimatlar/hakem-gozlemci-temsilci-ve-egitim-gorevlileri-ile-diger-gorevlilere-odenecek-ucretlere-iliskin-talimat",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "e387c16a6dcd8e87",
-     "guncellendi": "2026-12-26T10:36:03+00:00"
+     "parmak_izi": "db537d0e8783b4e7",
+     "guncellendi": "2026-12-27T10:43:17+00:00"
     },
     {
      "baslik": "Kamp Eğitim Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/kamp-egitim-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "b580f38b12e1f4e3",
-     "guncellendi": "2026-12-26T10:36:03+00:00"
+     "parmak_izi": "78b2dc4a873fefc3",
+     "guncellendi": "2026-12-27T10:43:17+00:00"
     },
     {
      "baslik": "Milli Takım Sporcularının Belirlenmesi ve Temsil Görevi Verilmesi Talimatı",
@@ -3994,8 +4015,8 @@
      "url": "https://tgf.org.tr/tr/talimatlar/profesyonel-golf-antrenorleri-birligi-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "f78f58381bb4d66c",
-     "guncellendi": "2026-12-26T10:36:04+00:00"
+     "parmak_izi": "ccdc8245c464e290",
+     "guncellendi": "2026-12-27T10:43:18+00:00"
     },
     {
      "baslik": "Spor Dalı Tescil Talimatı",
@@ -4009,32 +4030,32 @@
      "url": "https://tgf.org.tr/tr/talimatlar/sporcu-lisans-vize-ve-transfer-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "607190cbaab7ac3a",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "afe834882c503cd0",
+     "guncellendi": "2026-12-27T10:43:18+00:00"
     },
     {
      "baslik": "Sözleşmeli Antrenör ve Personel Çalıştırılması Hakkında Talimat",
      "url": "https://tgf.org.tr/tr/talimatlar/sozlesmeli-antrenor-ve-personel-calistirilmasi-hakkinda-talimat",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "d6c3f9ad21adf541",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "ed14423d038ec4a5",
+     "guncellendi": "2026-12-27T10:43:19+00:00"
     },
     {
      "baslik": "TGF Eğitim, Altyapı ve Kulüplere Yardım Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/tgf-egitim-altyapi-ve-kuluplere-yardim-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "3e2d95358fec9b9d",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "50f5a370c345c731",
+     "guncellendi": "2026-12-27T10:43:19+00:00"
     },
     {
      "baslik": "Türkiye Golf Federasyonu Antrenör Eğitimi Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/turkiye-golf-federasyonu-antrenor-egitimi-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "915c2fcfaaa0ab24",
-     "guncellendi": "2026-12-26T10:36:05+00:00"
+     "parmak_izi": "6a1a45bfe882cb17",
+     "guncellendi": "2026-12-27T10:43:19+00:00"
     },
     {
      "baslik": "Türkiye Golf Federasyonu Başkanlığı Hakem Talimatı",
@@ -4048,80 +4069,80 @@
      "url": "https://tgf.org.tr/tr/ana-statu",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "be8fd20b9095e22c",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "d95003609b62fb8c",
+     "guncellendi": "2026-12-27T10:43:19+00:00"
     },
     {
      "baslik": "Bütçe ve Muhasebe Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/butce-ve-muhasebe-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "965b157c28466251",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "ae5cfaab45037844",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "Disiplin Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/disiplin-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "84bc9db734f88a18",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "a44e6b9b51b133d8",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "Dopingle Mücadele Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/dopingle-mucadele-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b0c7e5ecb7b5f2d7",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "fe21a4667c0e5af1",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "Federasyon İl Temsilcileri Görev, Yetki ve Sorumlulukları Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/federasyon-il-temsilcileri-gorev-yetki-ve-sorumluluklari-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a6d7d0a7c44dbeed",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "52832192a53b6683",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "Golf Faaliyetlerinde Üstün Başarı Gösterenlerin Ödüllendirilmesi ve Desteklenmesine Dair Talimat",
      "url": "https://tgf.org.tr/tr/talimatlar/golf-faaliyetlerinde-ustun-basari-gosterenlerin-odullendirilmesi-ve-desteklenmesine-dair-talimat",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "31609170833104a4",
-     "guncellendi": "2026-12-26T10:36:06+00:00"
+     "parmak_izi": "a8a098fb196a8c2c",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "Golf Kuralları",
      "url": "https://tgf.org.tr/tr/golf-kurallari",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8286b1a1dff509b6",
-     "guncellendi": "2026-12-26T10:36:07+00:00"
+     "parmak_izi": "f40550de56f2ee42",
+     "guncellendi": "2026-12-27T10:43:20+00:00"
     },
     {
      "baslik": "Golf Tesisleri Yeterlilik Belgesi Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/golf-tesisleri-yeterlilik-belgesi-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "43bdf2e9835591db",
-     "guncellendi": "2026-12-26T10:36:07+00:00"
+     "parmak_izi": "a0662223119f09c4",
+     "guncellendi": "2026-12-27T10:43:21+00:00"
     },
     {
      "baslik": "Golf Yarışma Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/golf-yarisma-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "7b06cb41b41fc131",
-     "guncellendi": "2026-12-26T10:36:07+00:00"
+     "parmak_izi": "71ab0f1e375b59c8",
+     "guncellendi": "2026-12-27T10:43:21+00:00"
     },
     {
      "baslik": "GSGM Çerçeve Statü",
      "url": "https://tgf.org.tr/tr/gsgm-cerceve-statu",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "88b4818bb99e0ad9",
-     "guncellendi": "2026-12-26T10:36:07+00:00"
+     "parmak_izi": "1d398d04bd42d13b",
+     "guncellendi": "2026-12-27T10:43:21+00:00"
     },
     {
      "baslik": "Hizmet Pasaportu Verilmesine İlişikin Talimat",
@@ -4135,8 +4156,8 @@
      "url": "https://tgf.org.tr/tr/kural-testi-kayit",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b5020b4d95ec5b51",
-     "guncellendi": "2026-12-26T10:36:08+00:00"
+     "parmak_izi": "8a1b96a325e096fe",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Satın Alma ve İhale Talimatı",
@@ -4150,24 +4171,24 @@
      "url": "https://tgf.org.tr/tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "008cc67ef8a7ad3f",
-     "guncellendi": "2026-12-26T10:36:08+00:00"
+     "parmak_izi": "a1fc82208fbface6",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Türkiye Golf Federasyonu İcra Kurulu Talimatı",
      "url": "https://tgf.org.tr/tr/talimatlar/turkiye-golf-federasyonu-icra-kurulu-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a62eee12c5e58eb9",
-     "guncellendi": "2026-12-26T10:36:08+00:00"
+     "parmak_izi": "e0f4cc9ad8cfe638",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Yeni HCP Alacaklar için Kural Soruları",
      "url": "https://tgf.org.tr/tr/yeni-hcp-alacaklar-icin-kural-sorulari",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ade814ed1bb95a4f",
-     "guncellendi": "2026-12-26T10:36:08+00:00"
+     "parmak_izi": "8d6761332ff82cd0",
+     "guncellendi": "2026-12-27T10:43:22+00:00"
     },
     {
      "baslik": "Amatör Statu Kuralları",
@@ -4186,7 +4207,7 @@
      "guncellendi": "2026-11-27T13:07:18+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:56+00:00",
+   "checked_at": "2026-12-27T10:43:23+00:00",
    "list_fingerprint": "7421ac0d16825275"
   },
   {
@@ -4204,16 +4225,16 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13077&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "dce5dcf2f78056ae",
-     "guncellendi": "2026-12-26T10:38:35+00:00"
+     "parmak_izi": "8c8ffff4c72c770d",
+     "guncellendi": "2026-12-27T10:46:06+00:00"
     },
     {
      "baslik": "Faal Sporculuğu Bırakma Törenleri Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4165&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "fa3b6b765a20d541",
-     "guncellendi": "2026-12-26T10:38:35+00:00"
+     "parmak_izi": "d2d5aed72aa2ce6c",
+     "guncellendi": "2026-12-27T10:46:06+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Eğitim Faaliyetlerinde Ek Ders ve Diğer Uygulamalara İlişkin Usul ve Esaslar",
@@ -4241,8 +4262,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23773&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "245c907450160a4c",
-     "guncellendi": "2026-12-26T10:38:39+00:00"
+     "parmak_izi": "22640a42036156ff",
+     "guncellendi": "2026-12-27T10:46:11+00:00"
     },
     {
      "baslik": "Milli Sporcu Belgesi Sınıflarına İlişkin Müsabaka Türlerinin Belirlenmesine Dair Genelge",
@@ -4256,16 +4277,16 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34607&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "c11c4c1a612ce8e0",
-     "guncellendi": "2026-12-26T10:38:40+00:00"
+     "parmak_izi": "65b9e5b278e97fb7",
+     "guncellendi": "2026-12-27T10:46:11+00:00"
     },
     {
      "baslik": "Olimpik, Paralimpik ve Deaflimpik Sporcu Yetiştirilmesine Dair Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38618&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "a01ea0e51b5d5379",
-     "guncellendi": "2026-12-26T10:38:40+00:00"
+     "parmak_izi": "d81dc2dd08de3d7e",
+     "guncellendi": "2026-12-27T10:46:11+00:00"
     },
     {
      "baslik": "Spor Kondisyonerliği Eğitim Yönergesi",
@@ -4279,56 +4300,56 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39705&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "9decfc4d1596b950",
-     "guncellendi": "2026-12-26T10:38:40+00:00"
+     "parmak_izi": "64f6ed1a9d82f231",
+     "guncellendi": "2026-12-27T10:46:12+00:00"
     },
     {
      "baslik": "Spor Kulüpleri ve Spor Anonim Şirketlerinin Borçlanma Sınırlamalarından Muafiyetlerine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39902&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "172a01fb44e7c922",
-     "guncellendi": "2026-12-26T10:38:41+00:00"
+     "parmak_izi": "2dc318ca2b0ce34e",
+     "guncellendi": "2026-12-27T10:46:12+00:00"
     },
     {
      "baslik": "Spor Kulüpleri, Spor Anonim Şirketleri ve Üst Kuruluşlara Ayni ve Nakdî Yardım Yapılması Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42748&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "a9a77b1aff48dae2",
-     "guncellendi": "2026-12-26T10:38:41+00:00"
+     "parmak_izi": "04a050be7b7d80ca",
+     "guncellendi": "2026-12-27T10:46:12+00:00"
     },
     {
      "baslik": "Spor Kulüpleri, Spor Anonim Şirketleri ve Üst Kuruluşların Denetimi Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41031&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "8eebbc93fb72a327",
-     "guncellendi": "2026-12-26T10:38:41+00:00"
+     "parmak_izi": "d1c9147146ae9000",
+     "guncellendi": "2026-12-27T10:46:13+00:00"
     },
     {
      "baslik": "Spor Kulüplerinin Birleşmesi ve Mal Varlığı Devri Yapmalarına İlişkin Usul ve Esaslar Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39720&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "b266fc7e66a66db1",
-     "guncellendi": "2026-12-26T10:38:41+00:00"
+     "parmak_izi": "6e9b07901d6b8c8d",
+     "guncellendi": "2026-12-27T10:46:13+00:00"
     },
     {
      "baslik": "Spor Kulüplerinin Genel Kurul ve Yönetim Kurulu Toplantılarının Elektronik Ortamda Yapılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39822&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "6a5d9388f44eca8a",
-     "guncellendi": "2026-12-26T10:38:41+00:00"
+     "parmak_izi": "6831b895c0fe27f4",
+     "guncellendi": "2026-12-27T10:46:13+00:00"
     },
     {
      "baslik": "Sporcu Ücretlerinden Tevkif Yoluyla Alınan Gelir Vergisinin İadesi Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40258&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "c2078875af0027c3",
-     "guncellendi": "2026-12-26T10:38:42+00:00"
+     "parmak_izi": "1196304249404746",
+     "guncellendi": "2026-12-27T10:46:13+00:00"
     },
     {
      "baslik": "Vakıf Üniversiteleri İle Yapılan Milli Sporcu Bursu Protokolleri",
@@ -4343,8 +4364,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10666&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "ea0ab40fdead6f22",
-     "guncellendi": "2026-12-26T10:38:43+00:00"
+     "parmak_izi": "eeeb194caabd8d8c",
+     "guncellendi": "2026-12-27T10:46:15+00:00"
     },
     {
      "baslik": "Araştırma İzinleri Genelgesi",
@@ -4358,8 +4379,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=911779&MevzuatTur=21&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "db4d4c3ea9c49b2a",
-     "guncellendi": "2026-12-26T10:38:43+00:00"
+     "parmak_izi": "6bddaf967afcd552",
+     "guncellendi": "2026-12-27T10:46:17+00:00"
     },
     {
      "baslik": "Bakanlık Konutları Genelgesi",
@@ -4494,8 +4515,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39751&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a95e97b97ce0a266",
-     "guncellendi": "2026-12-26T10:38:55+00:00"
+     "parmak_izi": "d3ad6defd03604e6",
+     "guncellendi": "2026-12-27T10:46:28+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Hukuk Hizmetleri Genel Müdürlüğü Görev, Yetki ve Sorumluluk Yönergesi",
@@ -4581,16 +4602,16 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16793&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b7736f7929e29143",
-     "guncellendi": "2026-12-26T10:39:03+00:00"
+     "parmak_izi": "ab15b8467e4d1b32",
+     "guncellendi": "2026-12-27T10:46:52+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Rehberlik ve Denetim Başkanlığı Yönetmeliği",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34027&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "85c50037560ffcee",
-     "guncellendi": "2026-12-26T10:39:04+00:00"
+     "parmak_izi": "3a40646a32e2df3c",
+     "guncellendi": "2026-12-27T10:46:52+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Resmi İstatistik Programı Genelgesi",
@@ -4640,8 +4661,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2391&MevzuatTur=21&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "503126fb5f3c6099",
-     "guncellendi": "2026-12-23T10:56:29+00:00"
+     "parmak_izi": "21b9a05f94a7f1b6",
+     "guncellendi": "2026-12-27T10:47:03+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Taşra Teşkilatının Kuruluşu, Görevleri, Çalışma Usul ve Esasları Hakkında Yönerge",
@@ -4684,16 +4705,16 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42686&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "fce98e4dcd2c836e",
-     "guncellendi": "2026-12-26T10:40:08+00:00"
+     "parmak_izi": "cc215db9358312e9",
+     "guncellendi": "2026-12-27T10:47:26+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Yurtlarında Bulunan Yemekhane, Kantin ve Diğer İşletmeler Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42691&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0807f945a024a58a",
-     "guncellendi": "2026-12-26T10:40:08+00:00"
+     "parmak_izi": "3a38ce95529be847",
+     "guncellendi": "2026-12-27T10:47:26+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Bakanlığı Ön Mali Kontrol İşlemleri Yönergesi",
@@ -4755,8 +4776,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8079&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "bbcb537424883169",
-     "guncellendi": "2026-12-23T10:57:04+00:00"
+     "parmak_izi": "4583e4795a4f17fe",
+     "guncellendi": "2026-12-27T10:47:52+00:00"
     },
     {
      "baslik": "Gençlik ve Spor Hizmetleri Uygulamasında Görevlendirileceklere Ödenecek Ücretlerle İlgili Esaslar",
@@ -4823,24 +4844,24 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20059207&MevzuatTur=21&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "920bb639717f1cb5",
-     "guncellendi": "2026-12-26T10:41:02+00:00"
+     "parmak_izi": "8277fa8dd5baaa79",
+     "guncellendi": "2026-12-27T10:48:05+00:00"
     },
     {
      "baslik": "Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20023975&MevzuatTur=21&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "5277204e04139c9a",
-     "guncellendi": "2026-12-26T10:41:02+00:00"
+     "parmak_izi": "e8623273b82617c9",
+     "guncellendi": "2026-12-27T10:48:05+00:00"
     },
     {
      "baslik": "Merkez Av Komisyonu, İl ve İlçe Av Komisyonlarının Görevleri, Çalışma Usul ve Esasları Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38509&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "263f15e1b035f666",
-     "guncellendi": "2026-12-26T10:41:03+00:00"
+     "parmak_izi": "3a9ad5190aa2b998",
+     "guncellendi": "2026-12-27T10:48:06+00:00"
     },
     {
      "baslik": "Merkez Teşkilatı Görev Yeri Tespiti Genelgesi",
@@ -4854,8 +4875,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4151&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "21193ebdeab214fd",
-     "guncellendi": "2026-12-26T10:41:03+00:00"
+     "parmak_izi": "0037febb7eb88b63",
+     "guncellendi": "2026-12-27T10:48:06+00:00"
     },
     {
      "baslik": "Sosyal Medya Yönetimi Hakkında Genelge",
@@ -4869,48 +4890,48 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39641&MevzuatTur=9&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "7e010a6da0735b56",
-     "guncellendi": "2026-12-26T10:41:03+00:00"
+     "parmak_izi": "7b2502e5c9a82381",
+     "guncellendi": "2026-12-27T10:48:06+00:00"
     },
     {
      "baslik": "Spor Federasyonlarının Bütçe ve Harcama İlkeleri, Belge Düzeni, Tutulacak Defter ve Kayıtları İle Denetimine İlişkin Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41253&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "c1b0ef91ed304e3e",
-     "guncellendi": "2026-12-26T10:41:04+00:00"
+     "parmak_izi": "4dad520711febb10",
+     "guncellendi": "2026-12-27T10:48:06+00:00"
     },
     {
      "baslik": "Spor Hizmet ve Faaliyetlerinde Üstün Başarı Gösterenlerin Ödüllendirilmesi Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2010956&MevzuatTur=3&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8d07df487279c712",
-     "guncellendi": "2026-12-26T10:41:04+00:00"
+     "parmak_izi": "089b458839e367d2",
+     "guncellendi": "2026-12-27T10:48:07+00:00"
     },
     {
      "baslik": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20124018&MevzuatTur=3&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a591f7614e29e0cf",
-     "guncellendi": "2026-12-26T10:41:04+00:00"
+     "parmak_izi": "aff2288fb05bd45d",
+     "guncellendi": "2026-12-27T10:48:07+00:00"
     },
     {
      "baslik": "Sportif Müsabakalardan Önce Yapılacak Saygı Duruşları Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4168&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "7bf85039cc3774ac",
-     "guncellendi": "2026-12-26T10:41:04+00:00"
+     "parmak_izi": "e42481d74b9559c1",
+     "guncellendi": "2026-12-27T10:48:07+00:00"
     },
     {
      "baslik": "Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=715754&MevzuatTur=21&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "c88e5e56ab7a21f6",
-     "guncellendi": "2026-12-26T10:41:04+00:00"
+     "parmak_izi": "d093c3b42039dedd",
+     "guncellendi": "2026-12-27T10:48:07+00:00"
     },
     {
      "baslik": "T.C. Gençlik ve Spor Bakanlığı ile T.C Ankara Üniversitesi Arasında Bağımlılıkla Mücadele İş Birliği Protokolü",
@@ -4931,8 +4952,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5696&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "38395d65da620e1d",
-     "guncellendi": "2026-12-26T10:41:06+00:00"
+     "parmak_izi": "ef52fd3f16dbbcf8",
+     "guncellendi": "2026-12-27T10:48:08+00:00"
     },
     {
      "baslik": "Vergi Muafiyeti Tanınan Vakıf ve Kamu Yararına Çalışan Derneklere Ait Yükseköğrenim Yurtlarında Barınan Öğrencilere Yapılacak Beslenme ve Barınma Yardımına Dair Yönerge",
@@ -4947,8 +4968,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38892&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "86a536f83d934d19",
-     "guncellendi": "2026-12-26T10:41:09+00:00"
+     "parmak_izi": "dd781fe673ec2356",
+     "guncellendi": "2026-12-27T10:48:11+00:00"
     },
     {
      "baslik": "Yurtlara Başvuru, Değerlendirme, Yerleştirme, Kabul, Kayıt Usul ve Esasları",
@@ -4970,8 +4991,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40418&MevzuatTur=9&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "eab169ca6cf6f4ce",
-     "guncellendi": "2026-12-26T10:41:11+00:00"
+     "parmak_izi": "410c9b532fffbf16",
+     "guncellendi": "2026-12-27T10:48:13+00:00"
     },
     {
      "baslik": "Yüzme Bilmeyen Kalmasın Genelge",
@@ -4985,8 +5006,8 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10884&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "56319bc654d563a0",
-     "guncellendi": "2026-12-26T10:41:11+00:00"
+     "parmak_izi": "dd11823df23f2c66",
+     "guncellendi": "2026-12-27T10:48:14+00:00"
     },
     {
      "baslik": "Öğrenci Disiplin İşlemleri Uygulama Usul ve Esasları Hakkında Yönerge",
@@ -5005,7 +5026,7 @@
      "guncellendi": "2026-11-14T11:01:37+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:43:04+00:00",
+   "checked_at": "2026-12-27T10:48:14+00:00",
    "list_fingerprint": "588fc7d5f005ac8e"
   },
   {
@@ -5475,7 +5496,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-27T08:43:04+00:00",
+   "checked_at": "2026-12-27T10:46:02+00:00",
    "list_fingerprint": "87475e5fb96a0c7a"
   },
   {
@@ -5540,7 +5561,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-27T08:43:00+00:00",
+   "checked_at": "2026-12-27T10:44:35+00:00",
    "list_fingerprint": "e9b02385c685a478"
   },
   {
@@ -5801,7 +5822,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-27T08:43:00+00:00",
+   "checked_at": "2026-12-27T10:47:17+00:00",
    "list_fingerprint": "04034845fb8817a0"
   },
   {
@@ -5986,7 +6007,7 @@
      "guncellendi": "2026-11-14T10:56:38+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:59+00:00",
+   "checked_at": "2026-12-27T10:44:11+00:00",
    "list_fingerprint": "4c8107e78218ab39"
   },
   {
@@ -6004,243 +6025,243 @@
      "url": "https://tif.org.tr/mevzuat/kuluplere-yardim-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "a45c84fefa68436a",
-     "guncellendi": "2026-12-26T10:38:24+00:00"
+     "parmak_izi": "7d86980327e82c5c",
+     "guncellendi": "2026-12-27T10:45:57+00:00"
     },
     {
      "baslik": "İzci-Lider Eğitim ve Kurslar Talimatı (Arapça) PDF · 7 sayfa Kurslar Talimatı’nın Arapça sürümü.",
      "url": "https://tif.org.tr/mevzuat/kurslar-talimati-arapca",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "5a89c6f24899c3d6",
-     "guncellendi": "2026-12-26T10:38:24+00:00"
+     "parmak_izi": "8476a0f1f7338ec3",
+     "guncellendi": "2026-12-27T10:45:57+00:00"
     },
     {
      "baslik": "İzci-Lider Eğitim ve Kurslar Talimatı PDF · 9 sayfa İzcilerin ve izcilerin yetiştirilmesinde görev alacak liderlerin eğitimine, kurs kademelerine ve kursların düzenlenmesine ilişkin esasları belirler.",
      "url": "https://tif.org.tr/mevzuat/izci-lider-egitim-ve-kurslar-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "51ddba59282ff026",
-     "guncellendi": "2026-12-26T10:38:25+00:00"
+     "parmak_izi": "39eddcfc791f4248",
+     "guncellendi": "2026-12-27T10:45:57+00:00"
     },
     {
      "baslik": "Program ve Eğitim Kurulu Çalışma Usul ve Esasları Talimatı PDF · 5 sayfa Federasyon alt kurullarından program ve eğitim kurulunun oluşumu, görevleri ve çalışma usullerini düzenler.",
      "url": "https://tif.org.tr/mevzuat/program-ve-egitim-kurulu-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "b7111b56e46a9d0c",
-     "guncellendi": "2026-12-26T10:38:25+00:00"
+     "parmak_izi": "755f0f55faef9f7a",
+     "guncellendi": "2026-12-27T10:45:57+00:00"
     },
     {
      "baslik": "Spor Dalı Tescil Talimatı PDF · 6 sayfa Kulüplerin izcilik spor dalında tescil edilmesi ve tescil işlemlerinin yürütülmesine ilişkin esaslar.",
      "url": "https://tif.org.tr/mevzuat/spor-dali-tescil-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "485df1139bc01e8c",
-     "guncellendi": "2026-12-26T10:38:25+00:00"
+     "parmak_izi": "d369c2b78b0db117",
+     "guncellendi": "2026-12-27T10:45:58+00:00"
     },
     {
      "baslik": "Sporcu İzci Lisans, Vize ve Transfer Talimatı PDF · 13 sayfa İzci lisansının çıkarılması, vize işlemleri ve kulüpler arası transfer süreçlerine ilişkin usul ve esaslar.",
      "url": "https://tif.org.tr/mevzuat/lisans-vize-ve-transfer-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "113f0705b90a9e26",
-     "guncellendi": "2026-12-26T10:38:25+00:00"
+     "parmak_izi": "3decebd2be6c7943",
+     "guncellendi": "2026-12-27T10:45:58+00:00"
     },
     {
      "baslik": "Üniforma Talimatı PDF · 14 sayfa İzci ve lider üniformalarının unsurları, kademelere göre farklılıkları, arma ve işaretlerin kullanımına ilişkin kurallar.",
      "url": "https://tif.org.tr/mevzuat/uniforma-talimati",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "60b5ec3e0044ccdb",
-     "guncellendi": "2026-12-26T10:38:25+00:00"
+     "parmak_izi": "15dda1f4eae8a28a",
+     "guncellendi": "2026-12-27T10:45:59+00:00"
     },
     {
      "baslik": "Activities and Regulations Instruction (İngilizce) Word Faaliyetler ve Düzenlemeler Talimatı’nın İngilizce sürümü.",
      "url": "https://tif.org.tr/mevzuat/activities-and-regulations-en",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "bf4794a83ff7d268",
-     "guncellendi": "2026-12-26T10:38:26+00:00"
+     "parmak_izi": "c4b2d9c9fb56beff",
+     "guncellendi": "2026-12-27T10:45:59+00:00"
     },
     {
      "baslik": "Bütçe ve Muhasebe Talimatı PDF · 13 sayfa Federasyon başkanlığının bütçe hazırlama, harcama ve muhasebe işlemlerine ilişkin usul ve esasları düzenler.",
      "url": "https://tif.org.tr/mevzuat/butce-ve-muhasebe-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "eb3ff9e73dad85ef",
-     "guncellendi": "2026-12-26T10:38:26+00:00"
+     "parmak_izi": "af58128387b20b82",
+     "guncellendi": "2026-12-27T10:45:59+00:00"
     },
     {
      "baslik": "Disciplinary Regulation (İngilizce) Word Disiplin Talimatı’nın İngilizce sürümü.",
      "url": "https://tif.org.tr/mevzuat/disciplinary-regulation-en",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d57a817fc18f59cc",
-     "guncellendi": "2026-12-26T10:38:26+00:00"
+     "parmak_izi": "24a0ff3bd98a73af",
+     "guncellendi": "2026-12-27T10:46:00+00:00"
     },
     {
      "baslik": "Disiplin Talimatı (Arapça) PDF · 16 sayfa Disiplin Talimatı’nın Arapça sürümü.",
      "url": "https://tif.org.tr/mevzuat/disiplin-talimati-arapca",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "468d523eeddd9622",
-     "guncellendi": "2026-12-26T10:38:26+00:00"
+     "parmak_izi": "229bd666c85c638d",
+     "guncellendi": "2026-12-27T10:46:00+00:00"
     },
     {
      "baslik": "Disiplin Talimatı PDF · 20 sayfa Spor ahlakı ve disiplinine sahip nesillerin yetiştirilmesi amacıyla, izcilik faaliyetlerinde disiplin süreçlerini, ihlalleri ve uygulanacak yaptırımları düzenler.",
      "url": "https://tif.org.tr/mevzuat/disiplin-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1fbf2a2cfd45a145",
-     "guncellendi": "2026-12-26T10:38:26+00:00"
+     "parmak_izi": "3a87ac2485fce902",
+     "guncellendi": "2026-12-27T10:46:00+00:00"
     },
     {
      "baslik": "Draft Regulation on Camps (İngilizce) PDF · 29 sayfa Kamplar Talimatı’nın İngilizce sürümü.",
      "url": "https://tif.org.tr/mevzuat/draft-regulation-on-camps-en",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "296d2fd2eea95e81",
-     "guncellendi": "2026-12-26T10:38:26+00:00"
+     "parmak_izi": "fa199f3240b13b69",
+     "guncellendi": "2026-12-27T10:46:00+00:00"
     },
     {
      "baslik": "Faaliyetler ve Düzenlemeler Talimatı (Arapça) PDF · 10 sayfa Faaliyetler ve Düzenlemeler Talimatı’nın Arapça sürümü.",
      "url": "https://tif.org.tr/mevzuat/faaliyetler-talimati-arapca",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "6ef6808174323bbf",
-     "guncellendi": "2026-12-26T10:38:27+00:00"
+     "parmak_izi": "716faa9a3fcc82fa",
+     "guncellendi": "2026-12-27T10:46:00+00:00"
     },
     {
      "baslik": "Faaliyetler ve Düzenlemeler Talimatı Word Faaliyetlerin açılması, onay süreci, katılım şartları, görevlendirmeler ve raporlamaya ilişkin esasları belirler.",
      "url": "https://tif.org.tr/mevzuat/faaliyetler-ve-duzenlemeler-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a27b2cb6c629d47d",
-     "guncellendi": "2026-12-26T10:38:27+00:00"
+     "parmak_izi": "f6e7f57076c5002d",
+     "guncellendi": "2026-12-27T10:46:01+00:00"
     },
     {
      "baslik": "Hizmet Pasaportu Verilmesine İlişkin Talimat PDF · 3 sayfa Federasyon görevlilerine hizmet pasaportu verilmesinde uygulanacak usul ve esaslar.",
      "url": "https://tif.org.tr/mevzuat/hizmet-pasaportu-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "55439de74dc93aad",
-     "guncellendi": "2026-12-26T10:38:27+00:00"
+     "parmak_izi": "7336be6c84ff150f",
+     "guncellendi": "2026-12-27T10:46:01+00:00"
     },
     {
      "baslik": "İki Tahta Tez Yazım Kılavuzu PDF · 22 sayfa İki tahta çalışması kapsamında hazırlanacak tezin biçim, içerik ve kaynak gösterme kurallarını açıklayan kılavuz (Mart 2007).",
      "url": "https://tif.org.tr/mevzuat/iki-tahta-tez-yazim-kilavuzu",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "b4a75bf55452647a",
-     "guncellendi": "2026-12-26T10:38:27+00:00"
+     "parmak_izi": "dce5fecba5f9c1fd",
+     "guncellendi": "2026-12-27T10:46:01+00:00"
     },
     {
      "baslik": "İl Temsilcileri Talimatı Word İl temsilcilerinin atanması, görev, yetki ve sorumlulukları ile çalışma usullerini düzenler.",
      "url": "https://tif.org.tr/mevzuat/il-temsilcileri-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "56b98bf5689bcb8a",
-     "guncellendi": "2026-12-26T10:38:27+00:00"
+     "parmak_izi": "58dc2de21014916a",
+     "guncellendi": "2026-12-27T10:46:01+00:00"
     },
     {
      "baslik": "Kamplar Talimatı (Arapça) PDF · 25 sayfa Kamplar Talimatı’nın Arapça sürümü.",
      "url": "https://tif.org.tr/mevzuat/kamplar-talimati-arapca",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "5dca908838d26121",
-     "guncellendi": "2026-12-26T10:38:28+00:00"
+     "parmak_izi": "ff50d3d6c1d55559",
+     "guncellendi": "2026-12-27T10:46:01+00:00"
     },
     {
      "baslik": "Kamplar Talimatı PDF · 28 sayfa Çeşitli seviye ve basamaklarda yapılacak izci kamplarının ve açık hava faaliyetlerinin planlanması, yürütülmesi ve denetimine ilişkin usul ve esaslar.",
      "url": "https://tif.org.tr/mevzuat/kamplar-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0a7cf0ff4c50d550",
-     "guncellendi": "2026-12-26T10:38:28+00:00"
+     "parmak_izi": "e97a9c6d35978ad9",
+     "guncellendi": "2026-12-27T10:46:01+00:00"
     },
     {
      "baslik": "Norm Kadro İlke ve Standartlarına Dair Talimat PDF · 3 sayfa Federasyon teşkilatında istihdam edilecek personelin norm kadro ilke ve standartlarını belirler.",
      "url": "https://tif.org.tr/mevzuat/norm-kadro-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "fa59ca268364d20c",
-     "guncellendi": "2026-12-26T10:38:28+00:00"
+     "parmak_izi": "05602cbe5f8f00de",
+     "guncellendi": "2026-12-27T10:46:02+00:00"
     },
     {
      "baslik": "Salgın Şartlarında Kurs ve Kamp Kuralları Word Salgın dönemlerinde kurs ve kampların yürütülmesine ilişkin kurallar.",
      "url": "https://tif.org.tr/mevzuat/salgin-sartlarinda-kurs-ve-kamp-kurallari",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8c74bf38f0920757",
-     "guncellendi": "2026-12-26T10:38:28+00:00"
+     "parmak_izi": "347d4a75d662609b",
+     "guncellendi": "2026-12-27T10:46:02+00:00"
     },
     {
      "baslik": "Satın Alma Talimatı PDF · 9 sayfa Federasyonun mal ve hizmet alımlarında uygulayacağı satın alma usul ve esaslarını düzenler.",
      "url": "https://tif.org.tr/mevzuat/satin-alma-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4696232588c37ca6",
-     "guncellendi": "2026-12-26T10:38:28+00:00"
+     "parmak_izi": "a62b0a1499fe6d28",
+     "guncellendi": "2026-12-27T10:46:02+00:00"
     },
     {
      "baslik": "Scout Leader Training and Courses Directive (İngilizce) Word Kurslar Talimatı’nın İngilizce sürümü.",
      "url": "https://tif.org.tr/mevzuat/course-directive-en",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "0a70b80a18476d48",
-     "guncellendi": "2026-12-26T10:38:29+00:00"
+     "parmak_izi": "e762a4af49a62698",
+     "guncellendi": "2026-12-27T10:46:02+00:00"
     },
     {
      "baslik": "Teknik Kurul Çalışma Usul ve Esasları Talimatı PDF · 4 sayfa Federasyon alt kurullarından teknik kurulun oluşumu, görevleri ve çalışma usullerini düzenler.",
      "url": "https://tif.org.tr/mevzuat/teknik-kurul-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "2ecf847376e56a86",
-     "guncellendi": "2026-12-26T10:38:29+00:00"
+     "parmak_izi": "18c2018f8af15c6a",
+     "guncellendi": "2026-12-27T10:46:02+00:00"
     },
     {
      "baslik": "Tesisler Talimatı PDF · 7 sayfa Federasyonun sabit ve hareketli kamp tesislerinin organizasyonu, personeli, çalışma şartları ve kullanımına ilişkin esaslar.",
      "url": "https://tif.org.tr/mevzuat/tesisler-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "dbafedcef687e385",
-     "guncellendi": "2026-12-26T10:38:29+00:00"
+     "parmak_izi": "edd99d678167f29f",
+     "guncellendi": "2026-12-27T10:46:03+00:00"
     },
     {
      "baslik": "TİFAKE Kurulu Çalışma Usul ve Esasları Talimatı PDF · 16 sayfa Arama-kurtarma alanında görev yapan TİFAKE kurulunun oluşumu, görevleri ve çalışma usullerini düzenler.",
      "url": "https://tif.org.tr/mevzuat/tifake-kurulu-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "3e56591220a5fcd8",
-     "guncellendi": "2026-12-26T10:38:29+00:00"
+     "parmak_izi": "b07a0f229532b0da",
+     "guncellendi": "2026-12-27T10:46:03+00:00"
     },
     {
      "baslik": "Türkiye İzcilik Federasyonu Ana Statüsü PDF · 17 sayfa 27 Nisan 2025 tarihli Resmî Gazete’de (sayı 32883) yayımlanan Ana Statü. Federasyonun teşkilatı, organları, görev ve yetkileri ile çalışma usullerini düzenler.",
      "url": "https://tif.org.tr/mevzuat/ana-statu",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "92d35b8e6e154398",
-     "guncellendi": "2026-12-26T10:38:29+00:00"
+     "parmak_izi": "c71f40609a3aaaa4",
+     "guncellendi": "2026-12-27T10:46:03+00:00"
     },
     {
      "baslik": "Zararlardan Korunma Talimatı PDF · 9 sayfa İzcilik faaliyetlerinde çocukların ve gençlerin her türlü zarardan korunmasına yönelik tedbirler ve sorumluluklar (Safe from Harm).",
      "url": "https://tif.org.tr/mevzuat/zararlardan-korunma-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "57b1e178048a792c",
-     "guncellendi": "2026-12-26T10:38:29+00:00"
+     "parmak_izi": "b7fa8f0248f54685",
+     "guncellendi": "2026-12-27T10:46:03+00:00"
     },
     {
      "baslik": "Ödül ve Yardım Talimatı Word İzcilik hizmetlerinde başarı gösterenlere verilecek ödüller ile yapılacak yardımların esaslarını belirler.",
      "url": "https://tif.org.tr/mevzuat/odul-ve-yardim-talimati",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "a4b9b4e0d3f6f9b6",
-     "guncellendi": "2026-12-26T10:38:30+00:00"
+     "parmak_izi": "e584d31d29bb1a03",
+     "guncellendi": "2026-12-27T10:46:03+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:43:03+00:00",
+   "checked_at": "2026-12-27T10:46:03+00:00",
    "list_fingerprint": "caaf155ac4f106b1"
   },
   {
@@ -6688,7 +6709,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-27T08:42:50+00:00",
+   "checked_at": "2026-12-27T10:47:42+00:00",
    "list_fingerprint": "19cf071fdacdb52a"
   },
   {
@@ -6936,7 +6957,7 @@
      "parmak_izi": "813bf5e5cb9da85c"
     }
    ],
-   "checked_at": "2026-12-27T08:42:55+00:00",
+   "checked_at": "2026-12-27T10:42:57+00:00",
    "list_fingerprint": "8bb56c7a09dffdaf"
   },
   {
@@ -7140,7 +7161,7 @@
      "parmak_izi": "0d91d54d9fbc151e"
     }
    ],
-   "checked_at": "2026-12-27T08:42:56+00:00",
+   "checked_at": "2026-12-27T10:43:20+00:00",
    "list_fingerprint": "f0107648a349338a"
   },
   {
@@ -7343,7 +7364,7 @@
      "parmak_izi": "aa1d3befd5ac60ad"
     }
    ],
-   "checked_at": "2026-12-27T08:43:03+00:00",
+   "checked_at": "2026-12-27T10:46:15+00:00",
    "list_fingerprint": "10ade06e7dbb551c"
   },
   {
@@ -7511,7 +7532,7 @@
      "parmak_izi": "a9dd8d99611ee7f4"
     }
    ],
-   "checked_at": "2026-12-27T08:42:54+00:00",
+   "checked_at": "2026-12-27T10:42:51+00:00",
    "list_fingerprint": "76c38d30e2e12ecd"
   },
   {
@@ -7865,8 +7886,8 @@
      "url": "https://www.tmf.org.tr/mevzuat/Logo-ve-TMF-Bilgilendirme-Rehberi/",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "de03323fe8288cf5",
-     "guncellendi": "2026-12-26T10:36:24+00:00"
+     "parmak_izi": "72160b411b813dc7",
+     "guncellendi": "2026-12-27T10:43:49+00:00"
     },
     {
      "baslik": "Sportif Sürücü ve Temel, Güvenli ve İleri Sürüş Yetiştirme Programları Talimatı (Değişiklikler İşlenmiş Hali)",
@@ -7968,7 +7989,7 @@
      "guncellendi": "2026-11-14T10:56:12+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:58+00:00",
+   "checked_at": "2026-12-27T10:43:58+00:00",
    "list_fingerprint": "523919e58b16a5a4"
   },
   {
@@ -8286,7 +8307,7 @@
      "parmak_izi": "e16b19564d06e19c"
     }
    ],
-   "checked_at": "2026-12-27T08:42:58+00:00",
+   "checked_at": "2026-12-27T10:45:10+00:00",
    "list_fingerprint": "294402b7b7fc4cde"
   },
   {
@@ -8471,8 +8492,8 @@
      "url": "https://www.okculuk.org.tr/federasyon/talimatlar/",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "453fbc566453ea80",
-     "guncellendi": "2026-12-26T10:35:41+00:00"
+     "parmak_izi": "9e880c5cae4bc466",
+     "guncellendi": "2026-12-27T10:42:46+00:00"
     },
     {
      "baslik": "Tümünü indir",
@@ -8526,7 +8547,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-27T08:42:54+00:00",
+   "checked_at": "2026-12-27T10:43:00+00:00",
    "list_fingerprint": "37b8220bdf42eb46"
   },
   {
@@ -8545,35 +8566,35 @@
      "url": "https://oryantiring.org.tr/talimatlar#!",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "6f5ff813e7da8e06",
-     "guncellendi": "2026-12-26T10:37:50+00:00"
+     "parmak_izi": "8bb827d4850ec2e3",
+     "guncellendi": "2026-12-27T10:45:25+00:00"
     },
     {
      "baslik": "Kabul Et ve Devam Et",
      "url": "https://oryantiring.org.tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "1b8713aff04ecf42",
-     "guncellendi": "2026-12-26T10:37:51+00:00"
+     "parmak_izi": "8c09378de099178d",
+     "guncellendi": "2026-12-27T10:45:25+00:00"
     },
     {
      "baslik": "Haftalık",
      "url": "https://oryantiring.org.tr/talimat#!",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f77e98b44b17f1dc",
-     "guncellendi": "2026-12-26T10:37:51+00:00"
+     "parmak_izi": "6db3a793f0611e41",
+     "guncellendi": "2026-12-27T10:45:25+00:00"
     },
     {
      "baslik": "Kabul Et ve Devam Et",
      "url": "https://oryantiring.org.tr/talimat",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "914a1f4352dc6889",
-     "guncellendi": "2026-12-26T10:37:52+00:00"
+     "parmak_izi": "0ad66fe05e33ef52",
+     "guncellendi": "2026-12-27T10:45:26+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:43:02+00:00",
+   "checked_at": "2026-12-27T10:45:26+00:00",
    "list_fingerprint": "1255cf3a8bd73311"
   },
   {
@@ -9031,7 +9052,7 @@
      "parmak_izi": "18801731769caa0c"
     }
    ],
-   "checked_at": "2026-12-27T08:42:59+00:00",
+   "checked_at": "2026-12-27T10:43:45+00:00",
    "list_fingerprint": "9a0ed34a50290825"
   },
   {
@@ -9050,64 +9071,64 @@
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13077&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "2e54218036e468f0",
-     "guncellendi": "2026-12-26T10:36:46+00:00"
+     "parmak_izi": "3d4a4be350c253f3",
+     "guncellendi": "2026-12-27T10:44:13+00:00"
     },
     {
      "baslik": "Millî Sporcu Belgesi Verilmesi Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34607&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "7a37874d8632b1cc",
-     "guncellendi": "2026-12-26T10:36:47+00:00"
+     "parmak_izi": "d07aed69684b5422",
+     "guncellendi": "2026-12-27T10:44:14+00:00"
     },
     {
      "baslik": "Olimpik ve Paralimpik Sporcu Yetiştirilmesine Dair Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38618&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "025084d6ea11c569",
-     "guncellendi": "2026-12-26T10:36:47+00:00"
+     "parmak_izi": "369fc020e35940b6",
+     "guncellendi": "2026-12-27T10:44:14+00:00"
     },
     {
      "baslik": "Bağımsız Spor Federasyonlarının Çalışma Usul ve Esasları Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16396&MevzuatTur=7&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "91eef387b1925a93",
-     "guncellendi": "2026-12-26T10:36:48+00:00"
+     "parmak_izi": "d04577d656633eb0",
+     "guncellendi": "2026-12-27T10:44:14+00:00"
     },
     {
      "baslik": "Başa dön tuşu",
      "url": "https://tossfed.gov.tr/yonetmelikler/#go-to-tie-body",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d6a7d7b6a2f65295",
-     "guncellendi": "2026-12-26T10:36:48+00:00"
+     "parmak_izi": "66545128a025d00b",
+     "guncellendi": "2026-12-27T10:44:14+00:00"
     },
     {
      "baslik": "Spor Hizmet ve Faaliyetlerinde Üstün Başarı Gösterenlerin Ödüllendirilmesi Hakkında Yönetmelik",
      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2010956&MevzuatTur=3&MevzuatTertip=5",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8e6fbfed82d74a49",
-     "guncellendi": "2026-12-26T10:36:48+00:00"
+     "parmak_izi": "fa08f39e52b66116",
+     "guncellendi": "2026-12-27T10:44:15+00:00"
     },
     {
      "baslik": "Önceki sayfa",
      "url": "https://tossfed.gov.tr/yonetmelikler/",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "500dd089d00c3e22",
-     "guncellendi": "2026-12-26T10:36:48+00:00"
+     "parmak_izi": "1abc973e4cfc6856",
+     "guncellendi": "2026-12-27T10:44:15+00:00"
     },
     {
      "baslik": "Başa dön tuşu",
      "url": "https://tossfed.gov.tr/talimatlar-2/#go-to-tie-body",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "4c383c06727d1cda",
-     "guncellendi": "2026-12-26T10:36:49+00:00"
+     "parmak_izi": "86ef73b53696f924",
+     "guncellendi": "2026-12-27T10:44:15+00:00"
     },
     {
      "baslik": "İndirilebilir Dosya",
@@ -9200,11 +9221,11 @@
      "url": "https://tossfed.gov.tr/talimatlar-2/",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "2b07edcf4c1cdf29",
-     "guncellendi": "2026-12-26T10:37:05+00:00"
+     "parmak_izi": "215408f566902399",
+     "guncellendi": "2026-12-27T10:44:31+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:59+00:00",
+   "checked_at": "2026-12-27T10:44:31+00:00",
    "list_fingerprint": "4b12d8168c4fd7e4"
   },
   {
@@ -9230,8 +9251,8 @@
      "url": "http://www.mevzuat.gov.tr/Metin.Aspx?MevzuatKod=7.5.13077&MevzuatIliski=0&sourceXmlSearch=",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "54917d49809ca9a4",
-     "guncellendi": "2026-12-26T10:37:48+00:00"
+     "parmak_izi": "68cc94be0964bbaa",
+     "guncellendi": "2026-12-27T10:45:16+00:00"
     },
     {
      "baslik": "Beyzbol Hakem Ve Gözlemci Talimatı",
@@ -9469,16 +9490,16 @@
      "url": "https://trf.gov.tr/?page_id=76",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "91af1be07afb95cf",
-     "guncellendi": "2026-12-26T10:38:14+00:00"
+     "parmak_izi": "5a421a61a56863d1",
+     "guncellendi": "2026-12-27T10:45:42+00:00"
     },
     {
      "baslik": "BAYRAK(FLAG) FUTBOL KURAL KİTABI",
      "url": "https://trf.gov.tr/?page_id=1071",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "e9d4286ad43403b9",
-     "guncellendi": "2026-12-26T10:38:14+00:00"
+     "parmak_izi": "54d2bb9f0a01de1b",
+     "guncellendi": "2026-12-27T10:45:43+00:00"
     },
     {
      "baslik": "Flag_kural_kitabı",
@@ -9488,7 +9509,7 @@
      "parmak_izi": "522c8d51c4e07ea9"
     }
    ],
-   "checked_at": "2026-12-27T08:43:02+00:00",
+   "checked_at": "2026-12-27T10:45:43+00:00",
    "list_fingerprint": "34c2f3c3c99789e1"
   },
   {
@@ -10044,7 +10065,7 @@
      "guncellendi": "2026-11-14T11:01:26+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:58+00:00",
+   "checked_at": "2026-12-27T10:48:03+00:00",
    "list_fingerprint": "e234fce010a1944d"
   },
   {
@@ -10249,7 +10270,7 @@
      "parmak_izi": "e74514c671972af7"
     }
    ],
-   "checked_at": "2026-12-27T08:42:54+00:00",
+   "checked_at": "2026-12-27T10:42:11+00:00",
    "list_fingerprint": "a3be3a2abb9c70f1"
   },
   {
@@ -10581,7 +10602,7 @@
      "parmak_izi": "17b7b23916751d22"
     }
    ],
-   "checked_at": "2026-12-27T08:42:50+00:00",
+   "checked_at": "2026-12-27T10:42:25+00:00",
    "list_fingerprint": "1e480bfb1ebea5ee"
   },
   {
@@ -10592,7 +10613,7 @@
     "https://triatlon.org.tr/talimatlar.html",
     "https://triatlon.org.tr/kural-kitabi.html"
    ],
-   "document_count": 22,
+   "document_count": 23,
    "coach_document_count": 10,
    "documents": [
     {
@@ -10600,8 +10621,8 @@
      "url": "https://triatlon.org.tr/egitim-altyapi-ve-kuluplere-yardim-talimati.html",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "f01470f6da4862d3",
-     "guncellendi": "2026-12-26T10:35:50+00:00"
+     "parmak_izi": "00ef67eac049f44e",
+     "guncellendi": "2026-12-27T10:42:58+00:00"
     },
     {
      "baslik": "Hyathlon Spor Dalı Sporcu Lisans, Vize ve Transfer Talimatı / 06.11.2026",
@@ -10615,16 +10636,16 @@
      "url": "https://triatlon.org.tr/kamp-egitim-talimati.html",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "8537c94847c69f8b",
-     "guncellendi": "2026-12-23T10:52:51+00:00"
+     "parmak_izi": "84333e697ec71855",
+     "guncellendi": "2026-12-27T10:42:59+00:00"
     },
     {
      "baslik": "Milli Sporcu Belgesi Sınıflarına İlişkin Müsabaka Türlerinin Belirlenmesine Dair Genelge (2020)",
      "url": "https://triatlon.org.tr/milli-sporcu-belgesi-siniflarina-iliskin-musabaka-turlerinin-belirlenmesine-dair-genelge-2020.html",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "5c62e8f7ecf5a413",
-     "guncellendi": "2026-12-26T10:35:52+00:00"
+     "parmak_izi": "7e5b2c5386f5b656",
+     "guncellendi": "2026-12-27T10:43:00+00:00"
     },
     {
      "baslik": "Milli Takım Sporcu Belirleme Kriterleri Talimatı / 10.10.2025",
@@ -10659,8 +10680,8 @@
      "url": "https://triatlon.org.tr/ttf-hakem-talimati.html",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "97754c6f0c6c51d6",
-     "guncellendi": "2026-12-26T10:35:53+00:00"
+     "parmak_izi": "076abff19ea2d47f",
+     "guncellendi": "2026-12-27T10:43:02+00:00"
     },
     {
      "baslik": "TTF Spor Dalı Sporcu Lisans, Vize ve Transfer Talimatı / 06.11.2026",
@@ -10674,8 +10695,8 @@
      "url": "https://triatlon.org.tr/butce-ve-muhasebe-talimati.html",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "8e791dd6ff39a598",
-     "guncellendi": "2026-12-26T10:35:54+00:00"
+     "parmak_izi": "f5f08e5f764c2dd3",
+     "guncellendi": "2026-12-27T10:43:03+00:00"
     },
     {
      "baslik": "Disiplin Talimatı / 27.02.2015",
@@ -10736,8 +10757,8 @@
      "url": "https://triatlon.org.tr/odul-ve-yardim-talimati.html",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "c530e8d24a2e9578",
-     "guncellendi": "2026-12-26T10:36:00+00:00"
+     "parmak_izi": "f1236085cdc6549d",
+     "guncellendi": "2026-12-27T10:43:08+00:00"
     },
     {
      "baslik": "Özel Yarışmalar Uygulama Talimatı / 27.08.2026",
@@ -10759,10 +10780,17 @@
      "tur": "html",
      "onemli": false,
      "parmak_izi": "a1caa666f647bfc7"
+    },
+    {
+     "baslik": "TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
+     "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
+     "tur": "html",
+     "onemli": false,
+     "parmak_izi": "b96d4761ce22da8c"
     }
    ],
-   "checked_at": "2026-12-27T08:42:56+00:00",
-   "list_fingerprint": "096a9c6fc2f59432"
+   "checked_at": "2026-12-27T10:43:10+00:00",
+   "list_fingerprint": "938eabb48179e648"
   },
   {
    "federation": "universitesporlari",
@@ -10787,8 +10815,8 @@
      "url": "https://tusf.org.tr/Default.aspx?p=98a34f68-d50d-4c08-a9f7-ab41ff1103b9",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "2e9f70fabddfbb64",
-     "guncellendi": "2026-12-26T10:37:55+00:00"
+     "parmak_izi": "f652e386d9ea6fef",
+     "guncellendi": "2026-12-27T10:45:29+00:00"
     },
     {
      "baslik": "B C3 BCt C3 A7e 20ve 20Muhasebe 20Talimat C4 B1 20(1)",
@@ -10849,19 +10877,19 @@
      "url": "https://tusf.org.tr/talimatlar#gdpr-preferences",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "43f58fbe173b3699",
-     "guncellendi": "2026-12-26T10:37:57+00:00"
+     "parmak_izi": "04eb1239779895ff",
+     "guncellendi": "2026-12-27T10:45:31+00:00"
     },
     {
      "baslik": "Save & Accept",
      "url": "https://tusf.org.tr/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "33cc5adb8585966d",
-     "guncellendi": "2026-12-26T10:37:57+00:00"
+     "parmak_izi": "b52ed02e64d353ee",
+     "guncellendi": "2026-12-27T10:45:31+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:43:03+00:00",
+   "checked_at": "2026-12-27T10:45:31+00:00",
    "list_fingerprint": "3889dac0e0ca78cf"
   },
   {
@@ -11087,43 +11115,43 @@
      "url": "https://tvf.org.tr/icerik/erasmus-sport4rules-projesi-calistayi-duzenlendi",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "707dfaeecb21f9be",
-     "guncellendi": "2026-12-26T10:34:55+00:00"
+     "parmak_izi": "1aedc42ae77ef860",
+     "guncellendi": "2026-12-27T10:42:11+00:00"
     },
     {
      "baslik": "Erasmus+ Sport4Rules Projesinin Final Konferansı Düzenlendi 03 Aralık 2022",
      "url": "https://tvf.org.tr/icerik/erasmus-sport4rules-projesinin-final-konferansi-duzenlendi",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d73f4ccf762815f4",
-     "guncellendi": "2026-12-26T10:34:55+00:00"
+     "parmak_izi": "3d4f3d97f91a3ab5",
+     "guncellendi": "2026-12-27T10:42:11+00:00"
     },
     {
      "baslik": "Erasmus+ Sport4Rules Projesinin Final Konferansı Düzenlenecek 25 Kasım 2022",
      "url": "https://tvf.org.tr/icerik/erasmus-sport4rules-projesinin-final-konferansi-duzenlenecek",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "f1aca11b700448e5",
-     "guncellendi": "2026-12-26T10:34:55+00:00"
+     "parmak_izi": "ed10ef9f123355ca",
+     "guncellendi": "2026-12-27T10:42:11+00:00"
     },
     {
      "baslik": "Erasmus+ Sport4Rules Projesinin Ulus Ötesi Toplantısı Yapıldı 20 Ekim 2022",
      "url": "https://tvf.org.tr/icerik/erasmus-sport4rules-projesinin-ulus-otesi-toplantisi-yapildi",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "d775c63df6a47199",
-     "guncellendi": "2026-12-26T10:34:56+00:00"
+     "parmak_izi": "174f3ec7d770e81d",
+     "guncellendi": "2026-12-27T10:42:11+00:00"
     },
     {
      "baslik": "Erasmus+ Sport4Rules Projesinin Ulusötesi Toplantısı Saraybosna'da Yapıldı 22 Nisan 2022",
      "url": "https://tvf.org.tr/icerik/erasmus-sport4rules-projesinin-ulusotesi-toplantisi-saraybosnada-yapildi",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "65eb38610978660a",
-     "guncellendi": "2026-12-26T10:34:56+00:00"
+     "parmak_izi": "cbf6bfe605c50491",
+     "guncellendi": "2026-12-27T10:42:11+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:50+00:00",
+   "checked_at": "2026-12-27T10:42:11+00:00",
    "list_fingerprint": "415f1366c9d1a4fa"
   },
   {
@@ -11173,7 +11201,7 @@
      "guncellendi": "2026-11-14T10:56:17+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:58+00:00",
+   "checked_at": "2026-12-27T10:43:58+00:00",
    "list_fingerprint": "fb5d3bdd2eacbeee"
   },
   {
@@ -11200,24 +11228,24 @@
      "url": "https://www.tyf.org.tr/sayfalar/yelken-hakem-talimati/",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "6b274d61ab439650",
-     "guncellendi": "2026-12-26T10:35:46+00:00"
+     "parmak_izi": "c6e7201cd67dd147",
+     "guncellendi": "2026-12-27T10:42:54+00:00"
     },
     {
      "baslik": "Talimatlar",
      "url": "https://www.tyf.org.tr/kategori/talimatlar",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "fdcb6ee5a25f2fdd",
-     "guncellendi": "2026-12-26T10:35:46+00:00"
+     "parmak_izi": "5d924fe6b91166fa",
+     "guncellendi": "2026-12-27T10:42:54+00:00"
     },
     {
      "baslik": "X'te paylaş",
      "url": "https://x.com/intent/post?url=https%3a%2f%2fwww.tyf.org.tr%2fsayfalar%2fyelken-hakem-talimati%2f&via=TurkiyeYelken&text=Yelken+Hakem+Talimat%c4%b1",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "9e2389da0c24dd37",
-     "guncellendi": "2026-12-26T10:35:46+00:00"
+     "parmak_izi": "91156aa53fd253b6",
+     "guncellendi": "2026-12-27T10:42:54+00:00"
     },
     {
      "baslik": "egitim kurulu gprev talimati 29 01 2014",
@@ -11232,19 +11260,19 @@
      "url": "https://www.tyf.org.tr/sayfalar/egitim-kurulu-gorev-talimati/",
      "tur": "html",
      "onemli": true,
-     "parmak_izi": "b7217d431b252894",
-     "guncellendi": "2026-12-26T10:35:47+00:00"
+     "parmak_izi": "95954b0e1fd38110",
+     "guncellendi": "2026-12-27T10:42:55+00:00"
     },
     {
      "baslik": "X'te paylaş",
      "url": "https://x.com/intent/post?url=https%3a%2f%2fwww.tyf.org.tr%2fsayfalar%2fegitim-kurulu-gorev-talimati%2f&via=TurkiyeYelken&text=E%c4%9fitim+Kurulu+G%c3%b6rev+Talimat%c4%b1",
      "tur": "html",
      "onemli": false,
-     "parmak_izi": "82ba4e166ffa6866",
-     "guncellendi": "2026-12-26T10:35:47+00:00"
+     "parmak_izi": "6510b40577afe28f",
+     "guncellendi": "2026-12-27T10:42:55+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:55+00:00",
+   "checked_at": "2026-12-27T10:42:55+00:00",
    "list_fingerprint": "3a9014f2337e89fa"
   },
   {
@@ -11505,7 +11533,7 @@
      "guncellendi": "2026-12-19T09:37:56+00:00"
     }
    ],
-   "checked_at": "2026-12-27T08:42:51+00:00",
+   "checked_at": "2026-12-27T10:42:12+00:00",
    "list_fingerprint": "f945f89439b77e80"
   }
  ]

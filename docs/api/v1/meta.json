@@ -1,27 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T20:40:36+00:00",
- "total": 5999,
- "new_in_last_run": 532,
+ "generated_at": "2026-12-28T01:01:26+00:00",
+ "total": 6000,
+ "new_in_last_run": 536,
  "sources_ok": 63,
  "sources_failed": [
   "basketbol",
+  "hokey",
   "shgm"
  ],
  "sources_empty": [
   "bisiklet",
-  "boks",
-  "dagcilik",
   "kayak"
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-12-27T20:40:36+00:00",
+ "latest_published_at": "2026-12-28T01:01:26+00:00",
  "categories": {
-  "duyuru": 570,
+  "duyuru": 572,
+  "mevzuat": 5041,
   "musabaka": 181,
   "kurs": 143,
-  "mevzuat": 5042,
   "haber": 26,
   "takvim": 37
  },
@@ -38,13 +37,15 @@
   }
  ],
  "federation_counts": {
-  "buzpateni": 459,
+  "buzpateni": 460,
+  "sportoto": 12,
+  "triatlon": 204,
   "oryantiring": 58,
   "futbol": 120,
   "gelenekselguresler": 17,
   "atletizm": 55,
   "ozelsporcular": 144,
-  "gsb": 734,
+  "gsb": 732,
   "izcilik": 612,
   "ragbi": 74,
   "universitesporlari": 69,
@@ -53,7 +54,6 @@
   "dagcilik": 435,
   "bocce": 407,
   "golf": 455,
-  "triatlon": 203,
   "yelken": 95,
   "okculuk": 42,
   "cimnastik": 24,
@@ -97,7 +97,6 @@
   "kayak": 2,
   "yuzme": 28,
   "paralimpik": 3,
-  "sportoto": 11,
   "gelenekselsporlar": 1,
   "bric": 9,
   "otomobil": 4

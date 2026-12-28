@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T16:57:52+00:00",
+ "generated_at": "2026-12-28T17:02:11+00:00",
  "total": 6000,
- "new_in_last_run": 5,
+ "new_in_last_run": 12,
  "sources_ok": 63,
  "sources_failed": [
   "basketbol",
@@ -21,8 +21,8 @@
  ],
  "latest_published_at": "2026-12-28T12:29:56+00:00",
  "categories": {
-  "mevzuat": 5060,
-  "duyuru": 563,
+  "mevzuat": 5052,
+  "duyuru": 571,
   "musabaka": 177,
   "kurs": 140,
   "haber": 24,
@@ -42,7 +42,7 @@
  ],
  "federation_counts": {
   "gsb": 766,
-  "izcilik": 633,
+  "izcilik": 625,
   "gelismekteolan": 44,
   "universitesporlari": 68,
   "ragbi": 74,
@@ -65,6 +65,7 @@
   "aticilik": 57,
   "voleybol": 118,
   "sportoto": 12,
+  "basketbol": 65,
   "futbol": 119,
   "dagcilik": 397,
   "yelken": 91,
@@ -77,7 +78,6 @@
   "tmok": 40,
   "sualti": 59,
   "badminton": 24,
-  "basketbol": 57,
   "boks": 21,
   "wushu": 2,
   "danssporlari": 22,

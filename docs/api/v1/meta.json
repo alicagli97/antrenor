@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T19:00:15+00:00",
- "total": 5999,
- "new_in_last_run": 561,
+ "generated_at": "2026-12-28T20:01:59+00:00",
+ "total": 6000,
+ "new_in_last_run": 5,
  "sources_ok": 62,
  "sources_failed": [
   "basketbol",
@@ -16,10 +16,13 @@
   "kayak"
  ],
  "sources_missing": [],
- "partial_run": null,
+ "partial_run": [
+  "basketbol",
+  "binicilik"
+ ],
  "latest_published_at": "2026-12-28T19:00:15+00:00",
  "categories": {
-  "duyuru": 595,
+  "duyuru": 596,
   "musabaka": 185,
   "mevzuat": 5010,
   "takvim": 38,
@@ -68,11 +71,11 @@
   "aticilik": 57,
   "halter": 5,
   "sportoto": 12,
+  "basketbol": 66,
   "karate": 6,
   "wushu": 3,
   "gormeengelliler": 43,
   "kurek": 13,
-  "basketbol": 65,
   "dagcilik": 397,
   "yelken": 91,
   "judo": 16,

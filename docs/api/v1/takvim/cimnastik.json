@@ -6,8 +6,16 @@
  "type": "html",
  "label": "Tüm Faaliyetleri Gör",
  "fingerprint": "5cf2951814b582cc",
- "event_count": 502,
+ "event_count": 503,
  "events": [
+  {
+   "ad": "Artistik Cimnastik Büyük Erkekler Milli Takım Hazırlık Kampı",
+   "tarih": "2027-01-10",
+   "tarih_metni": "2027.01.16 10.01.2027 - 16.01.2027",
+   "yer": "Bolu",
+   "brans": "Kamp",
+   "satir": "2027 | Kamp | Artistik Cimnastik Büyük Erkekler Milli Takım Hazırlık Kampı | Erkek Artistik Cimnastik | Bolu | 2027.01.16 10.01.2027 - 16.01.2027 | İncele"
+  },
   {
    "ad": "Artistik Cimnastik Küçük Yıldız Kadınlar Hazırlık Kampı",
    "tarih": "2026-12-15",
@@ -3199,18 +3207,10 @@
    "yer": "Bolu",
    "brans": "Kurs",
    "satir": "2026 | Kurs | 2. Kademe Temel Eğitmenlik Kursu | Pilates | Bolu | 2026.03.28 23.03.2026 - 28.03.2026 | Katılımcı Listesi İncele"
-  },
-  {
-   "ad": "1. Kademe Yardımcı Eğitmenlik Kursu",
-   "tarih": "2026-03-23",
-   "tarih_metni": "2026.03.28 23.03.2026 - 28.03.2026",
-   "yer": "İstanbul",
-   "brans": "Kurs",
-   "satir": "2026 | Kurs | 1. Kademe Yardımcı Eğitmenlik Kursu | Pilates | İstanbul | 2026.03.28 23.03.2026 - 28.03.2026 | Katılımcı Listesi İncele"
   }
  ],
- "checked_at": "2026-12-28T00:55:55",
- "bekleyen_iz": null,
+ "checked_at": "2026-12-28T07:58:08",
+ "bekleyen_iz": "b41c2ecbed5b6e97",
  "changed_at": "2026-12-12T10:58:58+00:00",
  "parmak_izi": "5cf2951814b582cc"
 }

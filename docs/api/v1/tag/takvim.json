@@ -1,6 +1,6 @@
 [
  {
-  "id": "8b3e772aecd1020b",
+  "id": "304a9b080fbc0413",
   "federation": "wushu",
   "federation_name": "Türkiye Wushu Kung Fu Federasyonu",
   "federation_short": "TWKF",
@@ -13,8 +13,44 @@
    "takvim",
    "faaliyet"
   ],
-  "published_at": "2026-12-29T02:19:26+00:00",
-  "first_seen_at": "2026-12-29T02:19:26+00:00",
+  "published_at": "2026-12-29T18:44:36+00:00",
+  "first_seen_at": "2026-12-29T18:44:36+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "a8ff0ee10ae0a584",
+  "federation": "triatlon",
+  "federation_name": "Türkiye Triatlon Federasyonu",
+  "federation_short": "TTF",
+  "title": "Triatlon faaliyet takviminde değişiklik",
+  "url": "https://triatlon.org.tr",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-29T18:44:33+00:00",
+  "first_seen_at": "2026-12-29T18:44:33+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "8790736dbf9e84e2",
+  "federation": "cimnastik",
+  "federation_name": "Türkiye Cimnastik Federasyonu",
+  "federation_short": "TCF",
+  "title": "Cimnastik faaliyet takviminde değişiklik",
+  "url": "https://www.tcf.gov.tr/faaliyetler/",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin. Takvimde 504 faaliyet listeleniyor.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-29T18:44:31+00:00",
+  "first_seen_at": "2026-12-29T18:44:31+00:00",
   "source": "takvim-html"
  },
  {

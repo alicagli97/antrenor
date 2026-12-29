@@ -1,5 +1,56 @@
 [
  {
+  "id": "8790736dbf9e84e2",
+  "federation": "cimnastik",
+  "federation_name": "Türkiye Cimnastik Federasyonu",
+  "federation_short": "TCF",
+  "title": "Cimnastik faaliyet takviminde değişiklik",
+  "url": "https://www.tcf.gov.tr/faaliyetler/",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin. Takvimde 504 faaliyet listeleniyor.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-29T18:44:31+00:00",
+  "first_seen_at": "2026-12-29T18:44:31+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "6b6905f0dda67eb7",
+  "federation": "cimnastik",
+  "federation_name": "Türkiye Cimnastik Federasyonu",
+  "federation_short": "TCF",
+  "title": "Uluslararası Standart Yasaklılar Listesi 2027",
+  "url": "https://www.tcf.gov.tr/uluslararasi-standart-yasaklilar-listesi-2027/",
+  "summary": "Türkiye Dopingle Mücadele Komisyonu, 1 Ocak 2027 tarihi itibarıyla yürürlüğe girecek olan 2027 Yasaklılar Listesi’nin Türkçe çevirisini yayımlamıştır. Yasaklı Listesi İçin Tıklayınız",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-29T13:34:56+00:00",
+  "first_seen_at": "2026-12-29T18:52:52+00:00",
+  "source": "wp_json"
+ },
+ {
+  "id": "68f5624d7f784951",
+  "federation": "cimnastik",
+  "federation_name": "Türkiye Cimnastik Federasyonu",
+  "federation_short": "TCF",
+  "title": "Mevzuat güncellendi: Ana Statü",
+  "url": "https://www.tcf.gov.tr/kurumsal/ana-statu/",
+  "summary": "Türkiye Cimnastik Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
+  "image": null,
+  "category": "mevzuat",
+  "tags": [
+   "mevzuat",
+   "talimat"
+  ],
+  "published_at": "2026-12-29T11:38:22+00:00",
+  "first_seen_at": "2026-12-29T11:38:22+00:00",
+  "source": "mevzuat"
+ },
+ {
   "id": "532c40babf2b3e67",
   "federation": "cimnastik",
   "federation_name": "Türkiye Cimnastik Federasyonu",
@@ -392,24 +443,6 @@
   ],
   "published_at": "2026-12-08T14:53:46+00:00",
   "first_seen_at": "2026-12-08T14:53:46+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "68f5624d7f784951",
-  "federation": "cimnastik",
-  "federation_name": "Türkiye Cimnastik Federasyonu",
-  "federation_short": "TCF",
-  "title": "Mevzuat güncellendi: Ana Statü",
-  "url": "https://www.tcf.gov.tr/kurumsal/ana-statu/",
-  "summary": "Türkiye Cimnastik Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-12-07T14:12:00+00:00",
-  "first_seen_at": "2026-12-07T14:12:00+00:00",
   "source": "mevzuat"
  }
 ]

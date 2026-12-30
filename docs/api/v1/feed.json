@@ -1,5 +1,107 @@
 [
  {
+  "id": "16c917522e62c2ec",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52274",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-30T00:35:54+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
+ },
+ {
+  "id": "c0a111d658416651",
+  "federation": "beyzbol",
+  "federation_name": "Türkiye Beyzbol, Softbol, Korumalı Futbol ve Ragbi Federasyonu",
+  "federation_short": "TBSF",
+  "title": "Korumalı Futbol Teknik Kurul Kararları - 20",
+  "url": "https://tbsf.org.tr/incele.php?id=NDAw",
+  "summary": "",
+  "image": "https://tbsf.org.tr/icerikresim/x400.jpg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-30T00:35:54+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
+ },
+ {
+  "id": "cda34c0cd011e59f",
+  "federation": "triatlon",
+  "federation_name": "Türkiye Triatlon Federasyonu",
+  "federation_short": "TTF",
+  "title": "Yeni mevzuat: TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
+  "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
+  "summary": "Triatlon federasyonunda yeni bir talimat/yönetmelik yayımlandı.",
+  "image": null,
+  "category": "mevzuat",
+  "tags": [
+   "mevzuat",
+   "talimat"
+  ],
+  "published_at": "2026-12-30T00:27:21+00:00",
+  "first_seen_at": "2026-12-30T00:27:21+00:00",
+  "source": "mevzuat"
+ },
+ {
+  "id": "c2bd0263d3573958",
+  "federation": "bilardo",
+  "federation_name": "Türkiye Bilardo Federasyonu",
+  "federation_short": "TBF",
+  "title": "Bilardo faaliyet takviminde değişiklik",
+  "url": "https://www.bilardo.org.tr/haberler/turkiye-bilardo-federasyonu-2026-agustos-aralik-ayi-faaliyet-takvimi-1141",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-30T00:25:28+00:00",
+  "first_seen_at": "2026-12-30T00:25:28+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "b1a1aeee43518623",
+  "federation": "eskrim",
+  "federation_name": "Türkiye Eskrim Federasyonu",
+  "federation_short": "TEF",
+  "title": "Eskrim faaliyet takviminde değişiklik",
+  "url": "https://www.eskrim.org.tr/faaliyet-takvimine-alinan-kamplar-hakkinda-2196.html",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-30T00:25:24+00:00",
+  "first_seen_at": "2026-12-30T00:25:24+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "c0e4b6b642113a2f",
+  "federation": "voleybol",
+  "federation_name": "Türkiye Voleybol Federasyonu",
+  "federation_short": "TVF",
+  "title": "Voleybol faaliyet takviminde değişiklik",
+  "url": "https://tvf.org.tr/_dosyalar/Lig_Sezon_Arsivi/Genel_Fiksturler/2026-2027_genel_fikstur.xlsx",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-30T00:25:21+00:00",
+  "first_seen_at": "2026-12-30T00:25:21+00:00",
+  "source": "takvim-excel"
+ },
+ {
   "id": "1299b6a0c951e53a",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -2174,24 +2276,6 @@
   "source": "mevzuat"
  },
  {
-  "id": "fc3b51866f0ffe37",
-  "federation": "bocce",
-  "federation_name": "Türkiye Bocce Bowling ve Dart Federasyonu",
-  "federation_short": "TBBDF",
-  "title": "Mevzuat güncellendi: Disiplin Talimatı",
-  "url": "https://tbbdf.org.tr/tr/disiplin_talimati",
-  "summary": "Türkiye Bocce Bowling ve Dart Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-12-29T11:38:58+00:00",
-  "first_seen_at": "2026-12-29T11:38:58+00:00",
-  "source": "mevzuat"
- },
- {
   "id": "19440adec8cea486",
   "federation": "sualti",
   "federation_name": "Türkiye Sualtı Sporları Federasyonu",
@@ -2327,6 +2411,21 @@
   "published_at": "2026-12-29T00:32:24+00:00",
   "first_seen_at": "2026-12-29T02:25:03+00:00",
   "source": "api"
+ },
+ {
+  "id": "6423615900e4cfc0",
+  "federation": "satranc",
+  "federation_name": "Türkiye Satranç Federasyonu",
+  "federation_short": "TSF",
+  "title": "WADA 2027 Yılı Yasaklılar Listesi",
+  "url": "https://www.tsf.org.tr/haber/wada-2027-yili-yasaklilar-listesi",
+  "summary": "Duyuru · Duyuru · Vefat ve Başsağlığı Duyuru · 15 Aralık 2026 Milli Takım Belirleme Kriterleri Talimatı Yayımlandı Duyuru · 8 Aralık 2026 Vefat ve Başsağlığı Duyuru · 3 Aralık 2026 Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi Duyuru · 2 Aralık 2026 Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme Lisans İşlemleri · 15 Eylül 2026 SPORCU LİSANS VE VİZE ",
+  "image": "https://www.tsf.org.tr/assets/icons/megaphone.svg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-29T00:00:00+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
  },
  {
   "id": "c62145d8be6442fd",
@@ -4864,21 +4963,6 @@
   "source": "html"
  },
  {
-  "id": "27c1b65d696a520b",
-  "federation": "tmok",
-  "federation_name": "Türkiye Milli Olimpiyat Komitesi",
-  "federation_short": "TMOK",
-  "title": "İslami Dayanışma Oyunları",
-  "url": "https://olimpiyat.org.tr/Oyunlar?cat=16",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-26T18:10:09+00:00",
-  "first_seen_at": "2026-12-26T18:10:09+00:00",
-  "source": "html"
- },
- {
   "id": "44107df1c575f3eb",
   "federation": "tmok",
   "federation_name": "Türkiye Milli Olimpiyat Komitesi",
@@ -4888,36 +4972,6 @@
   "summary": "",
   "image": null,
   "category": "haber",
-  "tags": [],
-  "published_at": "2026-12-26T18:10:09+00:00",
-  "first_seen_at": "2026-12-26T18:10:09+00:00",
-  "source": "html"
- },
- {
-  "id": "e55f27d51e0ff603",
-  "federation": "tmok",
-  "federation_name": "Türkiye Milli Olimpiyat Komitesi",
-  "federation_short": "TMOK",
-  "title": "Ulusal Spor Federasyonları",
-  "url": "https://olimpiyat.org.tr/Ulusal-Spor-Federasyonlari",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-26T18:10:09+00:00",
-  "first_seen_at": "2026-12-26T18:10:09+00:00",
-  "source": "html"
- },
- {
-  "id": "9d711f0af410bf6e",
-  "federation": "tmok",
-  "federation_name": "Türkiye Milli Olimpiyat Komitesi",
-  "federation_short": "TMOK",
-  "title": "Uluslararası Federasyonlar",
-  "url": "https://olimpiyat.org.tr/Uluslararasi-Federasyonlar",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
   "tags": [],
   "published_at": "2026-12-26T18:10:09+00:00",
   "first_seen_at": "2026-12-26T18:10:09+00:00",
@@ -5099,56 +5153,5 @@
   "published_at": "2026-12-25T23:52:56+00:00",
   "first_seen_at": "2026-12-25T23:52:56+00:00",
   "source": "takvim-excel"
- },
- {
-  "id": "dc36d6cb6e17bfcd",
-  "federation": "futbol",
-  "federation_name": "Türkiye Futbol Federasyonu",
-  "federation_short": "TFF",
-  "title": "Cengiz Günaydın'dan TFF Başkanı Hacıosmanoğlu'na Ziyaret",
-  "url": "https://www.tff.org/default.aspx?pageID=285&ftxtID=52260",
-  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-25T19:49:49+00:00",
-  "first_seen_at": "2026-12-25T19:49:49+00:00",
-  "source": "html"
- },
- {
-  "id": "cf1b1c766d05997f",
-  "federation": "futbol",
-  "federation_name": "Türkiye Futbol Federasyonu",
-  "federation_short": "TFF",
-  "title": "Turkcell Süper Kupa 2026 İkinci Yarı Final Maçının Bilet Satışları Başladı",
-  "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52254",
-  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-25T19:49:49+00:00",
-  "first_seen_at": "2026-12-25T19:49:49+00:00",
-  "source": "html"
- },
- {
-  "id": "b8b445c453a69c31",
-  "federation": "futbol",
-  "federation_name": "Türkiye Futbol Federasyonu",
-  "federation_short": "TFF",
-  "title": "Turkcell Süper Kupa 2026 İlk Yarı Final Maçının Bilet Satışları Başladı",
-  "url": "https://www.tff.org/default.aspx?pageID=267&ftxtID=52255",
-  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
-  "image": null,
-  "category": "musabaka",
-  "tags": [
-   "musabaka"
-  ],
-  "published_at": "2026-12-25T19:49:49+00:00",
-  "first_seen_at": "2026-12-25T19:49:49+00:00",
-  "source": "html"
  }
 ]

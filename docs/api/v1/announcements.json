@@ -1,5 +1,107 @@
 [
  {
+  "id": "16c917522e62c2ec",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52274",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-30T00:35:54+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
+ },
+ {
+  "id": "c0a111d658416651",
+  "federation": "beyzbol",
+  "federation_name": "Türkiye Beyzbol, Softbol, Korumalı Futbol ve Ragbi Federasyonu",
+  "federation_short": "TBSF",
+  "title": "Korumalı Futbol Teknik Kurul Kararları - 20",
+  "url": "https://tbsf.org.tr/incele.php?id=NDAw",
+  "summary": "",
+  "image": "https://tbsf.org.tr/icerikresim/x400.jpg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-30T00:35:54+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
+ },
+ {
+  "id": "cda34c0cd011e59f",
+  "federation": "triatlon",
+  "federation_name": "Türkiye Triatlon Federasyonu",
+  "federation_short": "TTF",
+  "title": "Yeni mevzuat: TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
+  "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
+  "summary": "Triatlon federasyonunda yeni bir talimat/yönetmelik yayımlandı.",
+  "image": null,
+  "category": "mevzuat",
+  "tags": [
+   "mevzuat",
+   "talimat"
+  ],
+  "published_at": "2026-12-30T00:27:21+00:00",
+  "first_seen_at": "2026-12-30T00:27:21+00:00",
+  "source": "mevzuat"
+ },
+ {
+  "id": "c2bd0263d3573958",
+  "federation": "bilardo",
+  "federation_name": "Türkiye Bilardo Federasyonu",
+  "federation_short": "TBF",
+  "title": "Bilardo faaliyet takviminde değişiklik",
+  "url": "https://www.bilardo.org.tr/haberler/turkiye-bilardo-federasyonu-2026-agustos-aralik-ayi-faaliyet-takvimi-1141",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-30T00:25:28+00:00",
+  "first_seen_at": "2026-12-30T00:25:28+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "b1a1aeee43518623",
+  "federation": "eskrim",
+  "federation_name": "Türkiye Eskrim Federasyonu",
+  "federation_short": "TEF",
+  "title": "Eskrim faaliyet takviminde değişiklik",
+  "url": "https://www.eskrim.org.tr/faaliyet-takvimine-alinan-kamplar-hakkinda-2196.html",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-30T00:25:24+00:00",
+  "first_seen_at": "2026-12-30T00:25:24+00:00",
+  "source": "takvim-html"
+ },
+ {
+  "id": "c0e4b6b642113a2f",
+  "federation": "voleybol",
+  "federation_name": "Türkiye Voleybol Federasyonu",
+  "federation_short": "TVF",
+  "title": "Voleybol faaliyet takviminde değişiklik",
+  "url": "https://tvf.org.tr/_dosyalar/Lig_Sezon_Arsivi/Genel_Fiksturler/2026-2027_genel_fikstur.xlsx",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-30T00:25:21+00:00",
+  "first_seen_at": "2026-12-30T00:25:21+00:00",
+  "source": "takvim-excel"
+ },
+ {
   "id": "1299b6a0c951e53a",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -4755,6 +4857,21 @@
   "published_at": "2026-12-29T00:32:24+00:00",
   "first_seen_at": "2026-12-29T02:25:03+00:00",
   "source": "api"
+ },
+ {
+  "id": "6423615900e4cfc0",
+  "federation": "satranc",
+  "federation_name": "Türkiye Satranç Federasyonu",
+  "federation_short": "TSF",
+  "title": "WADA 2027 Yılı Yasaklılar Listesi",
+  "url": "https://www.tsf.org.tr/haber/wada-2027-yili-yasaklilar-listesi",
+  "summary": "Duyuru · Duyuru · Vefat ve Başsağlığı Duyuru · 15 Aralık 2026 Milli Takım Belirleme Kriterleri Talimatı Yayımlandı Duyuru · 8 Aralık 2026 Vefat ve Başsağlığı Duyuru · 3 Aralık 2026 Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi Duyuru · 2 Aralık 2026 Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme Lisans İşlemleri · 15 Eylül 2026 SPORCU LİSANS VE VİZE ",
+  "image": "https://www.tsf.org.tr/assets/icons/megaphone.svg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-29T00:00:00+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
  },
  {
   "id": "c62145d8be6442fd",
@@ -107452,5 +107569,56 @@
   "published_at": "2026-12-07T14:15:38+00:00",
   "first_seen_at": "2026-12-07T14:15:38+00:00",
   "source": "mevzuat"
+ },
+ {
+  "id": "7aed53846d5de5c9",
+  "federation": "okculuk",
+  "federation_name": "Türkiye Okçuluk Federasyonu",
+  "federation_short": "TOF",
+  "title": "2026 Yılı Antrenör Gelişim Semineri",
+  "url": "https://www.okculuk.org.tr/2026-yili-antrenor-gelisim-semineri/",
+  "summary": "Federasyonumuz 2026 yılı faaliyet programında yer alan Okçuluk Antrenör Gelişim Semineri 13.12.2026 Pazar günü 08:45 – 13:00 saatleri arasında, Para Okçuluk Antrenör Gelişim Semineri ise aynı gün 13:00 – 17:00 saatleri arasında çevirim içi platformda (Zoom) gerçekleştirilecektir. Seminere katılım için antrenörlerimiz E-Devlet Spor Bilgi Sistemi üzerinden başvuru yapmak zorundadır. Her iki branş için de Spor Bilgi Sistemi üzerinden […]",
+  "image": "https://www.okculuk.org.tr/wp-content/uploads/2026/12/duyuru2027-4.png",
+  "category": "kurs",
+  "tags": [
+   "antrenor",
+   "kurs",
+   "burs"
+  ],
+  "published_at": "2026-12-07T14:07:46+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "wp_json"
+ },
+ {
+  "id": "767a3c71260c1305",
+  "federation": "taekwondo",
+  "federation_name": "Türkiye Taekwondo Federasyonu",
+  "federation_short": "TTF",
+  "title": "Gymnasiade 2026’da 4 madalya!",
+  "url": "https://www.turkiyetaekwondofed.gov.tr/gymnasiade-2026da-4-madalya/",
+  "summary": "Uluslararası Okul Sporları Federasyonu tarafından Brezilya’nın Rio de Janeiro şehrinde düzenlenen Gymnasiade 2026’da ülkemizi temsil eden sporcularımız 1 gümüş ve 3 bronz madalya kazandı. GÜMÜŞ: Yankı Morkoç (55kg)BRONZ: Afra Nur Ateş (46kg), Mehmet Fatih Şimşek (45kg), Eren Kasım Patlar (59kg) Sporcularımızı ve tüm emeği geçenleri kutluyoruz.",
+  "image": "https://www.turkiyetaekwondofed.gov.tr/wp-content/uploads/2026/12/IMG-20261207-WA0020-scaled.jpg",
+  "category": "haber",
+  "tags": [],
+  "published_at": "2026-12-07T12:56:24+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "wp_json"
+ },
+ {
+  "id": "d4d0d3d4bf7dae9d",
+  "federation": "sualti",
+  "federation_name": "Türkiye Sualtı Sporları Federasyonu",
+  "federation_short": "TSSF",
+  "title": "Sportif Cankurtarmada Katıldığımız İlk Dünya Şampiyonası’nda İlk Altın Madalyamızı Kazandık",
+  "url": "https://www.tssf.gov.tr/sportif-cankurtarmada-katildigimiz-ilk-dunya-sampiyonasinda-ilk-altin-madalyamizi-kazandik/",
+  "summary": "Sualtı Sporları Federasyonumuz, 2026-2027 sezonunu dünya şampiyonluğuyla açtı. Sportif Cankurtarma Milli Takımımız, ilk kez katıldığı Cankurtarma Dünya Şampiyonası’nda",
+  "image": "https://www.tssf.gov.tr/wp-content/uploads/2026/01/1son-scaled.jpg",
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2026-12-07T07:49:28+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "wp_json"
  }
 ]

@@ -1,5 +1,35 @@
 [
  {
+  "id": "16c917522e62c2ec",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52274",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-30T00:35:54+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
+ },
+ {
+  "id": "c0a111d658416651",
+  "federation": "beyzbol",
+  "federation_name": "Türkiye Beyzbol, Softbol, Korumalı Futbol ve Ragbi Federasyonu",
+  "federation_short": "TBSF",
+  "title": "Korumalı Futbol Teknik Kurul Kararları - 20",
+  "url": "https://tbsf.org.tr/incele.php?id=NDAw",
+  "summary": "",
+  "image": "https://tbsf.org.tr/icerikresim/x400.jpg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-30T00:35:54+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
+ },
+ {
   "id": "1299b6a0c951e53a",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -213,6 +243,21 @@
   "published_at": "2026-12-29T00:32:24+00:00",
   "first_seen_at": "2026-12-29T02:25:03+00:00",
   "source": "api"
+ },
+ {
+  "id": "6423615900e4cfc0",
+  "federation": "satranc",
+  "federation_name": "Türkiye Satranç Federasyonu",
+  "federation_short": "TSF",
+  "title": "WADA 2027 Yılı Yasaklılar Listesi",
+  "url": "https://www.tsf.org.tr/haber/wada-2027-yili-yasaklilar-listesi",
+  "summary": "Duyuru · Duyuru · Vefat ve Başsağlığı Duyuru · 15 Aralık 2026 Milli Takım Belirleme Kriterleri Talimatı Yayımlandı Duyuru · 8 Aralık 2026 Vefat ve Başsağlığı Duyuru · 3 Aralık 2026 Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi Duyuru · 2 Aralık 2026 Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme Lisans İşlemleri · 15 Eylül 2026 SPORCU LİSANS VE VİZE ",
+  "image": "https://www.tsf.org.tr/assets/icons/megaphone.svg",
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2026-12-29T00:00:00+00:00",
+  "first_seen_at": "2026-12-30T00:35:54+00:00",
+  "source": "html"
  },
  {
   "id": "c62145d8be6442fd",
@@ -3070,52 +3115,5 @@
   "published_at": "2026-12-23T11:07:55+00:00",
   "first_seen_at": "2026-12-23T17:21:07+00:00",
   "source": "wp_json"
- },
- {
-  "id": "6f3eca7c7f28ba8f",
-  "federation": "eskrim",
-  "federation_name": "Türkiye Eskrim Federasyonu",
-  "federation_short": "TEF",
-  "title": "» Sporcu Sağlık İşlemleri Hk.",
-  "url": "https://www.eskrim.org.tr/sporcu-saglik-islemleri-hk-2765.html",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-23T09:59:52+00:00",
-  "first_seen_at": "2026-12-23T09:59:52+00:00",
-  "source": "html"
- },
- {
-  "id": "cb8c2e9f63d24661",
-  "federation": "eskrim",
-  "federation_name": "Türkiye Eskrim Federasyonu",
-  "federation_short": "TEF",
-  "title": "» (Revize) 08-10 Ocak Winterthur Yıldız&Genç Dünya Kupası Epe Kafile Listesi Hk.",
-  "url": "https://www.eskrim.org.tr/revize-08-10-ocak-winterthur-yildiz-genc-dunya-kupasi-epe-kafile-listesi-hk-2759.html",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [],
-  "published_at": "2026-12-23T09:59:52+00:00",
-  "first_seen_at": "2026-12-23T09:59:52+00:00",
-  "source": "html"
- },
- {
-  "id": "0aea15dc38e21bda",
-  "federation": "golf",
-  "federation_name": "Türkiye Golf Federasyonu",
-  "federation_short": "TGF",
-  "title": "TGF Hakemlik Terfi Sınavı Katılımcı Listesi",
-  "url": "https://tgf.org.tr/upload/27-aralik-hakem-terfi-sinavi-katilimci-listesi_29bae4_duyuru.pdf",
-  "summary": "",
-  "image": null,
-  "category": "duyuru",
-  "tags": [
-   "terfi"
-  ],
-  "published_at": "2026-12-23T09:59:52+00:00",
-  "first_seen_at": "2026-12-23T09:59:52+00:00",
-  "source": "html"
  }
 ]

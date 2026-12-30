@@ -1,11 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T00:29:59+00:00",
+ "generated_at": "2026-12-30T07:57:41+00:00",
  "total_libraries": 49,
- "total_documents": 1458,
- "coach_documents": 404,
+ "total_documents": 1456,
+ "coach_documents": 402,
  "changed_in_last_run": [
-  "triatlon"
+  "kano",
+  "tenis"
  ],
  "libraries": [
   {
@@ -224,7 +225,7 @@
      "parmak_izi": "2669510a2378c16d"
     }
    ],
-   "checked_at": "2026-12-30T00:27:17+00:00",
+   "checked_at": "2026-12-30T07:53:45+00:00",
    "list_fingerprint": "e3801cd82791c76a"
   },
   {
@@ -628,7 +629,7 @@
      "guncellendi": "2026-11-14T10:53:46+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:15+00:00",
+   "checked_at": "2026-12-30T07:53:42+00:00",
    "list_fingerprint": "3d0d86deb3f36070"
   },
   {
@@ -685,7 +686,7 @@
      "parmak_izi": "dfde645582345636"
     }
    ],
-   "checked_at": "2026-12-30T00:27:27+00:00",
+   "checked_at": "2026-12-30T07:55:27+00:00",
    "list_fingerprint": "1babaf544b0e9803"
   },
   {
@@ -735,7 +736,7 @@
      "parmak_izi": "15a06ec1a7f85e0a"
     }
    ],
-   "checked_at": "2026-12-30T00:28:29+00:00",
+   "checked_at": "2026-12-30T07:55:41+00:00",
    "list_fingerprint": "a434c9ab3b242a1e"
   },
   {
@@ -766,7 +767,7 @@
      "guncellendi": "2026-12-29T11:38:57+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:24+00:00",
+   "checked_at": "2026-12-30T07:53:58+00:00",
    "list_fingerprint": "2d67975cd87fce37"
   },
   {
@@ -1005,7 +1006,7 @@
      "guncellendi": "2026-12-29T11:38:14+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:18+00:00",
+   "checked_at": "2026-12-30T07:53:46+00:00",
    "list_fingerprint": "532e4ecf5dbb9c3b"
   },
   {
@@ -1610,7 +1611,7 @@
      "guncellendi": "2026-12-29T11:39:03+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:23+00:00",
+   "checked_at": "2026-12-30T07:53:57+00:00",
    "list_fingerprint": "7b5ec3292ac1b4e8"
   },
   {
@@ -2058,7 +2059,7 @@
      "guncellendi": "2026-12-29T11:38:48+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:21+00:00",
+   "checked_at": "2026-12-30T07:53:52+00:00",
    "list_fingerprint": "c56f11d664f587da"
   },
   {
@@ -2237,7 +2238,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-30T00:27:20+00:00",
+   "checked_at": "2026-12-30T07:53:46+00:00",
    "list_fingerprint": "d394ae1d05fed22a"
   },
   {
@@ -3020,8 +3021,8 @@
     "https://www.eskrim.org.tr/mevzuat-66.html",
     "https://www.eskrim.org.tr/u10-u12-u14-kilic-federasyon-kupasi-talimati-16-18-ekim-2026-samsun-2602.html"
    ],
-   "document_count": 30,
-   "coach_document_count": 10,
+   "document_count": 27,
+   "coach_document_count": 8,
    "documents": [
     {
      "baslik": "Antrenör Eğitim Talimatı ( 29.05.2025 )",
@@ -3079,22 +3080,6 @@
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": "8873e3fc26fef189"
-    },
-    {
-     "baslik": "» 2026 Yılı Antrenör Vize Duyurusu ve Başvuru Rehberi Hk.",
-     "url": "https://www.eskrim.org.tr/2026-yili-antrenor-vize-duyurusu-ve-basvuru-rehberi-hk-2611.html",
-     "tur": "html",
-     "onemli": true,
-     "parmak_izi": "61febaea24fff5d2",
-     "guncellendi": "2026-12-29T11:38:26+00:00"
-    },
-    {
-     "baslik": "» Türkiye Eskrim Federasyonu ve Nişantaşı Üniversitesi Eğitimde İş Birliği Protokolü hk.",
-     "url": "https://www.eskrim.org.tr/turkiye-eskrim-federasyonu-ve-nisantasi-universitesi-egitimde-is-birligi-protokolu-hk-2256.html",
-     "tur": "html",
-     "onemli": true,
-     "parmak_izi": "b1528ebb10fd6fac",
-     "guncellendi": "2026-12-29T11:38:26+00:00"
     },
     {
      "baslik": "Atama İle Göreve Gelen Kişi ve Federasyon Kurulları Talimatı",
@@ -3216,14 +3201,6 @@
      "guncellendi": "2026-12-29T11:38:29+00:00"
     },
     {
-     "baslik": "» 2026-2027 Sezonu İtibariyle Uygulanacak Olan Güncel “Mücadele Etmeme İsteği” (Passivité) Kuralı Hk.",
-     "url": "https://www.eskrim.org.tr/2026-2027-sezonu-itibariyle-uygulanacak-olan-guncel-mucadele-etmeme-istegi-passivite-kurali-hk-2623.html",
-     "tur": "html",
-     "onemli": false,
-     "parmak_izi": "6f9846411d861984",
-     "guncellendi": "2026-12-29T11:38:30+00:00"
-    },
-    {
      "baslik": "» Yıldızlar U17 ve Gençler Flöre Türkiye Kupası ve Büyükler Flöre Federasyon Kupası Talimatı - 08-10 Ocak 2027 Bursa",
      "url": "https://www.eskrim.org.tr/yildizlar-u17-ve-gencler-flore-turkiye-kupasi-ve-buyukler-flore-federasyon-kupasi-talimati-08-10-ocak-2027-bursa-2768.html",
      "tur": "html",
@@ -3247,8 +3224,8 @@
      "guncellendi": "2026-11-27T13:06:54+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:18+00:00",
-   "list_fingerprint": "02f6b2b573d589f8"
+   "checked_at": "2026-12-30T07:53:48+00:00",
+   "list_fingerprint": "26823bf6efe688e0"
   },
   {
    "federation": "gelenekselguresler",
@@ -3536,7 +3513,7 @@
      "guncellendi": "2026-11-14T10:57:23+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:28:13+00:00",
+   "checked_at": "2026-12-30T07:55:32+00:00",
    "list_fingerprint": "57b1aa9d6a1b13f5"
   },
   {
@@ -3690,7 +3667,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-30T00:28:14+00:00",
+   "checked_at": "2026-12-30T07:55:34+00:00",
    "list_fingerprint": "e40b4177784ef055"
   },
   {
@@ -3932,7 +3909,7 @@
      "parmak_izi": "4055b2570944027a"
     }
    ],
-   "checked_at": "2026-12-30T00:28:39+00:00",
+   "checked_at": "2026-12-30T07:55:53+00:00",
    "list_fingerprint": "138d20a82e02f800"
   },
   {
@@ -4166,7 +4143,7 @@
      "guncellendi": "2026-11-27T13:07:18+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:22+00:00",
+   "checked_at": "2026-12-30T07:53:55+00:00",
    "list_fingerprint": "7421ac0d16825275"
   },
   {
@@ -4985,7 +4962,7 @@
      "guncellendi": "2026-11-14T11:01:37+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:28:44+00:00",
+   "checked_at": "2026-12-30T07:56:26+00:00",
    "list_fingerprint": "588fc7d5f005ac8e"
   },
   {
@@ -6241,7 +6218,7 @@
      "guncellendi": "2026-12-29T11:41:35+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:28:42+00:00",
+   "checked_at": "2026-12-30T07:56:24+00:00",
    "list_fingerprint": "caaf155ac4f106b1"
   },
   {
@@ -6689,7 +6666,7 @@
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-30T00:27:12+00:00",
+   "checked_at": "2026-12-30T07:53:38+00:00",
    "list_fingerprint": "19cf071fdacdb52a"
   },
   {
@@ -6697,248 +6674,238 @@
    "federation_name": "Türkiye Kano Federasyonu",
    "federation_short": "TKF",
    "sources": [
-    "https://kano.org.tr/mevzuatlar"
+    "https://www.kano.org.tr/mevzuatlar/"
    ],
    "document_count": 32,
    "coach_document_count": 13,
    "documents": [
     {
-     "baslik": "Nehir Rehberliği Eğitim Talimatı 08.04.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/rafting-nehir-rehberligi-egitim-talimati_08-04-2025.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
-    },
-    {
-     "baslik": "Stand Up Paddle (SUP) Tur Liderliği Eğitim Talimatı 07.03.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-stand-up-paddle-tur-liderligi-egitim-talimati-07-03-2025.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "7a60edff48d4e467"
-    },
-    {
-     "baslik": "TURKAF - Antrenör Eğitim Talimatı-13.06.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/24750turkiye-kano-federasyonu-antrenor-egitimi-talimati.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "3616d88631619b19"
-    },
-    {
-     "baslik": "TURKAF - Deniz Kanosu Tur Liderliği Eğitim Talimatı 09.02.2024",
-     "url": "https://kano.org.tr/uploads/deniz-kanosu-tur-liderligi-egitim-talimati-09-02-2024.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
-    },
-    {
-     "baslik": "TURKAF - Eğitim , Altyapı ve Kulüplere Yardım Talimatı",
-     "url": "https://kano.org.tr/files/egitim-altyapi-talimati-28-06-2015-13-48-36.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "ae935226861458f3",
-     "guncellendi": "2026-11-14T10:55:07+00:00"
-    },
-    {
-     "baslik": "TURKAF - Kano Hakem Talimatı-10.07.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/kano-hakem-talimati-10-07-2025.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "7a60edff48d4e467"
-    },
-    {
-     "baslik": "TURKAF - Kulüp, Antrenör ve Sporculara Yardım Talimatı 11.04.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-kulup-antrenor-ve-sporculara-yardim-talimati.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "36b08e2cbf35572a"
-    },
-    {
-     "baslik": "TURKAF - Milli Takım Sporcularının Belirlenmesi Hakkında Talimat",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/millitakimsporcularininbelirlenmesi_kano.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "ef988f9c94d9c604"
-    },
-    {
-     "baslik": "TURKAF - Para Kano Sporcu Lisans, Vize ve Transfer Talimatı-26.02.2026",
-     "url": "https://kano.org.tr/uploads/2026/talmatlar/para-kano-sporcu-lisans-vize-ve-transfer-talimati-26-02-2026.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "4a294e366d75cddb"
-    },
-    {
-     "baslik": "TURKAF - Spor Dalı Tescil Talimatı - 02.01.2026",
-     "url": "https://kano.org.tr/uploads/2026/talmatlar/spor-dali-tescil-talimati-02-01-2026.pdf",
-     "tur": "pdf",
-     "onemli": true,
-     "parmak_izi": "8ff6ee88ed611c44"
-    },
-    {
-     "baslik": "TURKAF - Sporcu Kamp ve Eğitim Talimatı-09.01.2023",
-     "url": "https://kano.org.tr/uploads/eski-belegler-ve-fotolar/turkiye-kano-federasyonu-sporcu-kamp-ve-egitim-talimati.pdf",
+     "baslik": "Antrenör Eğitim Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/24750turkiye-kano-federasyonu-antrenor-egitimi-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Sporcu Lisans,Tescil,Vize ve Transfer Talimatı-04.02.2022",
-     "url": "https://kano.org.tr/uploads/2026/talmatlar/sporcu-lisans-vize-ve-transfer-talimati-2022.pdf",
+     "baslik": "Antrenör Eğitim Talimatında Değişiklik Yapılmasına Dair Talimat",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/antrenor-egitim-talimatinda-degisiklik-yapilmasina-dair-talimat-20-11-2025.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "31789ace8fdb0fae"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF Antrenör Eğitim Talimatında Değişiklik Yapılmasına Dair Talimat 24.11.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/antrenor-egitim-talimatinda-degisiklik-yapilmasina-dair-talimat-20-11-2025.pdf",
+     "baslik": "Deniz Kanosu Tur Liderliği Eğitim Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/deniz-kanosu-tur-liderligi-egitim-talimati-09-02-2024.pdf",
      "tur": "pdf",
      "onemli": true,
-     "parmak_izi": "9644b9ea8835f32c"
+     "parmak_izi": ""
     },
     {
-     "baslik": "Akarsu Kano Yarışma Talimatı 28.12.2020",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/akarsu_slalom_yarisma_talimati_28-12-2020.pdf",
+     "baslik": "Eğitim, Altyapı ve Kulüplere Yardım Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/files/egitim-altyapi-talimati-28-06-2015-13-48-36.pdf",
      "tur": "pdf",
-     "onemli": false,
-     "parmak_izi": "31789ace8fdb0fae"
+     "onemli": true,
+     "parmak_izi": ""
     },
     {
-     "baslik": "Deniz Kanosu Yarışma Talimatı 28.06.2015",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/deniz-kanosu-yarisma-talimati-28-06-2015-14-24-55.pdf",
+     "baslik": "Kano Hakem Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/kano-hakem-talimati-10-07-2025.pdf",
      "tur": "pdf",
-     "onemli": false,
-     "parmak_izi": "6ebda6476a23f95b",
-     "guncellendi": "2026-11-14T10:55:12+00:00"
+     "onemli": true,
+     "parmak_izi": ""
     },
     {
-     "baslik": "Stand Up Paddle (SUP) Güvenlik ve Akreditasyon Kuralları 14.03.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/sup-guvenlik-ve-akreditasyon-kurallari-04-12-2024-.pdf",
+     "baslik": "Kulüp, Antrenör ve Sporculara Yardım Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-kulup-antrenor-ve-sporculara-yardim-talimati.pdf",
      "tur": "pdf",
-     "onemli": false,
-     "parmak_izi": "3b0300bfbd7b2b47",
-     "guncellendi": "2026-11-27T13:07:18+00:00"
+     "onemli": true,
+     "parmak_izi": ""
     },
     {
-     "baslik": "TMOK-Dopingle Mücadele Talimatı (01 Ocak 2015)",
-     "url": "https://kano.org.tr/files/tmok2015-turkiye-dopingle-mucadele-talimati-22-06-2015-14-46-09.pdf",
+     "baslik": "Milli Takım Sporcularının Belirlenmesi Hakkında Talimat",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/millitakimsporcularininbelirlenmesi_kano.pdf",
      "tur": "pdf",
-     "onemli": false,
-     "parmak_izi": "e6a4a924e7221532",
-     "guncellendi": "2026-11-14T10:55:13+00:00"
+     "onemli": true,
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Ana Statü",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-ana-statu-30-06-2025.pdf",
+     "baslik": "Nehir Rehberliği Eğitim Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/rafting-nehir-rehberligi-egitim-talimati_08-04-2025.pdf",
      "tur": "pdf",
-     "onemli": false,
-     "parmak_izi": "bd2c7cde9de79475",
-     "guncellendi": "2026-11-14T10:55:14+00:00"
+     "onemli": true,
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Anadolu Yıldızlar Ligi Rafting Spor Dalı Talimatı- 25.01.2023",
-     "url": "https://kano.org.tr/uploads/eski-belegler-ve-fotolar/2023_analig_rafting_spor_dali_talimati.pdf",
+     "baslik": "Para Kano Sporcu Lisans, Vize ve Transfer Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2026/talmatlar/para-kano-sporcu-lisans-vize-ve-transfer-talimati-26-02-2026.pdf",
+     "tur": "pdf",
+     "onemli": true,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Spor Dalı Tescil Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2026/talmatlar/spor-dali-tescil-talimati-02-01-2026.pdf",
+     "tur": "pdf",
+     "onemli": true,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Sporcu Kamp ve Eğitim Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/eski-belegler-ve-fotolar/turkiye-kano-federasyonu-sporcu-kamp-ve-egitim-talimati.pdf",
+     "tur": "pdf",
+     "onemli": true,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Sporcu Lisans, Tescil, Vize ve Transfer Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2026/talmatlar/sporcu-lisans-vize-ve-transfer-talimati-2022.pdf",
+     "tur": "pdf",
+     "onemli": true,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Stand Up Paddle (SUP) Tur Liderliği Eğitim Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-stand-up-paddle-tur-liderligi-egitim-talimati-07-03-2025.pdf",
+     "tur": "pdf",
+     "onemli": true,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Akarsu Kano Yarışma Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/akarsu_slalom_yarisma_talimati_28-12-2020.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Deniz Kanosu Güvenlik ve Akreditasyon Kuralları 19.02.2024",
-     "url": "https://kano.org.tr/uploads/turkaf-deniz-kanosu-guvenlik-ve-akreditasyon-kurallari-.pdf",
+     "baslik": "Ana Statü",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-ana-statu-30-06-2025.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "f761173d85e47c30",
-     "guncellendi": "2026-11-14T10:55:15+00:00"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Disiplin Talimatı",
-     "url": "https://kano.org.tr/files/Kano_Disiplin_Talimati_Genel_Mudurluk_24.02.2016.pdf",
+     "baslik": "Anadolu Yıldızlar Ligi Rafting Spor Dalı Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/eski-belegler-ve-fotolar/2023_analig_rafting_spor_dali_talimati.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "3819a916580b00ac",
-     "guncellendi": "2026-11-14T10:55:15+00:00"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Dragon Bot Yarışma Talimatı 13.02.2026",
-     "url": "https://kano.org.tr/uploads/2026/talmatlar/dragon-bot-yarisma-talimati-13-02-2026.pdf",
+     "baslik": "Deniz Kanosu Güvenlik ve Akreditasyon Kuralları",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/turkaf-deniz-kanosu-guvenlik-ve-akreditasyon-kurallari-.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "5431bcd5ce2ed9e1"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Durgunsu Kano Güvenlik Kuralları 03.06.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/durgunsu-guvenlik-kurallari.pdf",
+     "baslik": "Deniz Kanosu Yarışma Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/deniz-kanosu-yarisma-talimati-28-06-2015-14-24-55.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "9521317800ea0779",
-     "guncellendi": "2026-11-14T10:55:16+00:00"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Durgunsu Kano Yarışma Talimatı (Düzeltilmiş) 10.07.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-durgunsu-kano-yarisma-talimati-duzeltilmis-10-07-2025.-1-.pdf",
+     "baslik": "Disiplin Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/files/Kano_Disiplin_Talimati_Genel_Mudurluk_24.02.2016.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "31789ace8fdb0fae"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Durgunsu Kano Yarışma Talimatında Değişiklik Yapılmasına Dair Talimat",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-durgunsu-kano-yarisma-talimatinda-degisiklik-yapilmasina-dair-talimat.pdf",
+     "baslik": "Dragon Bot Yarışma Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2026/talmatlar/dragon-bot-yarisma-talimati-13-02-2026.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "0940b6f3dfe73c44"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Kano İl Temsilcisi Talimatı",
-     "url": "https://kano.org.tr/files/il-temsilciligi-talimati-28-06-2015-13-53-28.pdf",
+     "baslik": "Durgunsu Kano Güvenlik Kuralları",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/durgunsu-guvenlik-kurallari.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "4edc999f19e64448",
-     "guncellendi": "2026-08-24T04:29:24+00:00"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Norm Kadro Talimatı 28.07.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/31657turkiye-kano-federasyonu-norm-kadro-talimati.pdf",
+     "baslik": "Durgunsu Kano Yarışma Talimatı (Düzeltilmiş)",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-durgunsu-kano-yarisma-talimati-duzeltilmis-10-07-2025.-1-.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "5b15033eed78518d"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Satın Alma ve İhale Talimatı 13.06.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/59463turkiye-kano-federasyonu-satinalma-ve-ihale-talimati.pdf",
+     "baslik": "Durgunsu Kano Yarışma Talimatında Değişiklik Yapılmasına Dair Talimat",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-durgunsu-kano-yarisma-talimatinda-degisiklik-yapilmasina-dair-talimat.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "c7d4d0f8d78e6201"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Sözleşmeli Personel Çalıştırılması Talimatı 28.07.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/69296turkiye-kano-federasyonu-sozlesmeli-personel-calistirilmasi-talimati.pdf",
+     "baslik": "Kano İl Temsilcisi Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/files/il-temsilciligi-talimati-28-06-2015-13-53-28.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "a550b72330d83ccf"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Çocuk Koruma Prosedürü Yönergesi",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/cocuk-koruma-proseduru-yonergesi.pdf",
+     "baslik": "Norm Kadro Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/31657turkiye-kano-federasyonu-norm-kadro-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "a92aa839acf50038",
-     "guncellendi": "2026-11-14T10:55:19+00:00"
+     "parmak_izi": ""
     },
     {
-     "baslik": "TURKAF - Ödül Talimatında Değişiklik Yapılmasına Dair Talimat 05.11.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/23419odul-talimatindadegisiklik-yapilmasina-dair-talimat-2-.pdf",
+     "baslik": "Satın Alma ve İhale Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/59463turkiye-kano-federasyonu-satinalma-ve-ihale-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "8baea43c82f2e3f4"
+     "parmak_izi": ""
     },
     {
-     "baslik": "Ödül Talimatı 11.04.2025",
-     "url": "https://kano.org.tr/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-odul-talimati.pdf",
+     "baslik": "Stand Up Paddle (SUP) Güvenlik ve Akreditasyon Kuralları",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/sup-guvenlik-ve-akreditasyon-kurallari-04-12-2024-.pdf",
      "tur": "pdf",
      "onemli": false,
-     "parmak_izi": "813bf5e5cb9da85c"
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Sözleşmeli Personel Çalıştırılması Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/69296turkiye-kano-federasyonu-sozlesmeli-personel-calistirilmasi-talimati.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "TMOK – Dopingle Mücadele Talimatı (01 Ocak 2015)",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/files/tmok2015-turkiye-dopingle-mucadele-talimati-22-06-2015-14-46-09.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Çocuk Koruma Prosedürü Yönergesi",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/cocuk-koruma-proseduru-yonergesi.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Ödül Talimatı",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/turkiye-kano-federasyonu-odul-talimati.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
+     "baslik": "Ödül Talimatında Değişiklik Yapılmasına Dair Talimat",
+     "url": "https://www.kano.org.tr/wp-content/uploads/kano-eski/uploads/2025/talimatlar-2025/23419odul-talimatindadegisiklik-yapilmasina-dair-talimat-2-.pdf",
+     "tur": "pdf",
+     "onemli": false,
+     "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-30T00:27:19+00:00",
-   "list_fingerprint": "8bb56c7a09dffdaf"
+   "checked_at": "2026-12-30T07:53:50+00:00",
+   "list_fingerprint": "ab412c747fd69789"
   },
   {
    "federation": "kayak",
@@ -7141,7 +7108,7 @@
      "parmak_izi": "0d91d54d9fbc151e"
     }
    ],
-   "checked_at": "2026-12-30T00:27:22+00:00",
+   "checked_at": "2026-12-30T07:53:54+00:00",
    "list_fingerprint": "f0107648a349338a"
   },
   {
@@ -7344,7 +7311,7 @@
      "parmak_izi": "aa1d3befd5ac60ad"
     }
    ],
-   "checked_at": "2026-12-30T00:28:43+00:00",
+   "checked_at": "2026-12-30T07:56:25+00:00",
    "list_fingerprint": "10ade06e7dbb551c"
   },
   {
@@ -7512,7 +7479,7 @@
      "parmak_izi": "a9dd8d99611ee7f4"
     }
    ],
-   "checked_at": "2026-12-30T00:27:18+00:00",
+   "checked_at": "2026-12-30T07:53:47+00:00",
    "list_fingerprint": "76c38d30e2e12ecd"
   },
   {
@@ -7969,7 +7936,7 @@
      "guncellendi": "2026-11-14T10:56:12+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:26+00:00",
+   "checked_at": "2026-12-30T07:54:00+00:00",
    "list_fingerprint": "523919e58b16a5a4"
   },
   {
@@ -8530,7 +8497,7 @@
      "parmak_izi": "31789ace8fdb0fae"
     }
    ],
-   "checked_at": "2026-12-30T00:27:18+00:00",
+   "checked_at": "2026-12-30T07:53:45+00:00",
    "list_fingerprint": "37b8220bdf42eb46"
   },
   {
@@ -8577,7 +8544,7 @@
      "guncellendi": "2026-12-29T11:41:05+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:28:34+00:00",
+   "checked_at": "2026-12-30T07:55:45+00:00",
    "list_fingerprint": "1255cf3a8bd73311"
   },
   {
@@ -9035,7 +9002,7 @@
      "parmak_izi": "18801731769caa0c"
     }
    ],
-   "checked_at": "2026-12-30T00:27:25+00:00",
+   "checked_at": "2026-12-30T07:54:02+00:00",
    "list_fingerprint": "9a0ed34a50290825"
   },
   {
@@ -9208,7 +9175,7 @@
      "guncellendi": "2026-12-29T11:39:58+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:28:09+00:00",
+   "checked_at": "2026-12-30T07:55:29+00:00",
    "list_fingerprint": "4b12d8168c4fd7e4"
   },
   {
@@ -9492,7 +9459,7 @@
      "parmak_izi": "522c8d51c4e07ea9"
     }
    ],
-   "checked_at": "2026-12-30T00:28:32+00:00",
+   "checked_at": "2026-12-30T07:55:43+00:00",
    "list_fingerprint": "34c2f3c3c99789e1"
   },
   {
@@ -9698,7 +9665,7 @@
      "guncellendi": "2026-12-29T11:38:54+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:24+00:00",
+   "checked_at": "2026-12-30T07:53:56+00:00",
    "list_fingerprint": "2e5f73e22eb15d64"
   },
   {
@@ -10253,7 +10220,7 @@
      "parmak_izi": "e74514c671972af7"
     }
    ],
-   "checked_at": "2026-12-30T00:27:18+00:00",
+   "checked_at": "2026-12-30T07:53:44+00:00",
    "list_fingerprint": "a3be3a2abb9c70f1"
   },
   {
@@ -10263,159 +10230,159 @@
    "sources": [
     "http://www.ttf.org.tr/tr/talimatlar"
    ],
-   "document_count": 45,
+   "document_count": 46,
    "coach_document_count": 19,
    "documents": [
     {
      "baslik": "Antrenör Eğitim Talimatı - Onay tarihi: 2020",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2020_antrenor_egitim_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2020_antrenor_egitim_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Antrenör Eğitim Talimatı - Onay tarihi: 2023",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2023_antrenor_egitim_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2023_antrenor_egitim_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Antrenör Eğitimi Talimatı - Onay tarihi: 2022",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2022_antrenor_egitim_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2022_antrenor_egitim_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Milli Sporcu Belgesi Sınıflarına İlişkin Genelge - Onay tarihi: 2020",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2020_milli_sporcu_belgesi_siniflarina_iliskin_musabaka_turlerinin_belirlenmesine_dair_genelge.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2020_milli_sporcu_belgesi_siniflarina_iliskin_musabaka_turlerinin_belirlenmesine_dair_genelge.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Milli Sporcu Belgesi Verilmesi Talimatı - Onay tarihi: 20-11-2019",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2019_milli_sporcu_belgesi_verilmesi_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2019_milli_sporcu_belgesi_verilmesi_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Padel Hakem Kurulu Talimatı - Onay tarihi: 29.01.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-hakem-kurulu-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-hakem-kurulu-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Padel Tenis Spor Dalı Sporcu Lisans, Vize ve Transfer Talimatı - Onay Tarihi: 29.07.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-tenis-spor-dali-sporcu-lisans-vize-ve-transfer-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-tenis-spor-dali-sporcu-lisans-vize-ve-transfer-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Pickleball Hakem Kurulu Talimatı - Onay tarihi: 26.01.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026_pickleball_hakem_kurulu_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026_pickleball_hakem_kurulu_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Pickleball Spor Dalı Sporcu Lisans Vize ve Transfer Talimatı - Onay Tarihi: 29.07.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-pickleball-spor-dali-sporcu-lisans-vize-ve-transfer-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-pickleball-spor-dali-sporcu-lisans-vize-ve-transfer-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Sporcu Lisans, Vize ve Transfer Talimatı - Onay tarihi: 2020",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2020_sporcu_lisans_vize_transfer_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2020_sporcu_lisans_vize_transfer_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Sporcu Lisans, Vize ve Transfer Talimatı - Onay tarihi: 2021",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2021_sporcu_lisans_vize_transfer_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2021_sporcu_lisans_vize_transfer_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Sporcu Lisans, Vize ve Transfer Talimatı - Onay tarihi: 2022",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2022_sporcu_lisans_vize_transfer_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2022_sporcu_lisans_vize_transfer_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Tekerlekli Sandalye Tenis Spor Dalı Sporcu Lisans, Vize ve Transfer Talimatı - Onay Tarihi: 29.07.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-tekerlekli-sandalye-tenis-spor-dali-sporcu-lisans-vize-ve-transfer-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-tekerlekli-sandalye-tenis-spor-dali-sporcu-lisans-vize-ve-transfer-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "TTF Hakem Kurulu Talimatı - Onay tarihi: 04.08.2025",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2025/hakem-kurulu-talimati-tenis-2025-.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2025/hakem-kurulu-talimati-tenis-2025-.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "TTF Hakem Kurulu Talimatında değişiklik yapılmasına dair talimat Onay Tarihi: 15.12.2025",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2025/hakem-kurulunda-degisiklik-yapilmasina-dair-talimat-2025.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2025/hakem-kurulunda-degisiklik-yapilmasina-dair-talimat-2025.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Antrenör Eğitim Talimatı - Onay tarihi: 13.01.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026_Turkiye-tenis-federasyonu-antrenor-egitim-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026_Turkiye-tenis-federasyonu-antrenor-egitim-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Spor Dalı Tescil Talimatı - Onay tarihi: 15.04.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026_Turkiye-tenis-federasyonu-spor-dali-tescil-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026_Turkiye-tenis-federasyonu-spor-dali-tescil-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Spor Dalı Tescil Talimatı - Onay tarihi: 2024",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2024_ttf_spor_dali_tescil_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2024_ttf_spor_dali_tescil_talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Tenis Spor Dalı Sporcu Lisans, Vize Ve Transfer Talimatı - Onay tarihi: 04.05.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ttf-sporcu-lisans-vize-transfer-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ttf-sporcu-lisans-vize-transfer-talimati.pdf",
      "tur": "pdf",
      "onemli": true,
      "parmak_izi": ""
     },
     {
      "baslik": "18 Yaş Altı Türkiye Takımlar Şampiyonası Talimatı - Onay tarihi: 2020",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2020_18yas_alt_turkiye_takimlar_sampiyonasi_talimati_onayli_sureti.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2020_18yas_alt_turkiye_takimlar_sampiyonasi_talimati_onayli_sureti.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Ana Statü",
-     "url": "http://www.ttf.org.tr/assets/pdf/main_status/Turkiye_Tenis_Federasyonu_Ana_Statu.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/main_status/Turkiye_Tenis_Federasyonu_Ana_Statu.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Gelişim Ligi Talimatı - Onay tarihi: 29.01.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-gelisim-ligi-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-gelisim-ligi-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
@@ -10430,161 +10397,168 @@
     },
     {
      "baslik": "Masters Tenis Turnuvaları Talimatı - Onay tarihi: 08.01.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026_masters_talimat.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026_masters_talimat.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Masters Tenis Turnuvaları Talimatı - Onay tarihi: 2023",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2023_masters_talimat.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2023_masters_talimat.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Masters Tenis Turnuvaları Talimatı - Onay tarihi: 2024",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2024_masters_talimat.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2024_masters_talimat.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Milli Takım Kriterleri Belirleme Talimatı - Onay Tarihi: 06.11.2025",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2025/Milli-takim-kriterleri-belirleme-talimati-2025.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2025/Milli-takim-kriterleri-belirleme-talimati-2025.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Norm Kadro İlke ve Standartlarına Dair Talimat - Onay tarihi: 02.03.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-norm-kadro-ilke-ve-standartlarina-dair-talimat.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-norm-kadro-ilke-ve-standartlarina-dair-talimat.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Norm Kadro İlke ve Standartlarına Dair Talimat - Onay tarihi: 2022",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2022_norm_kadro.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2022_norm_kadro.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Padel Kort ve Padel Tesislerinin Sportif Yeterlilik Talimatı - Onay tarihi : 04.06.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-kort-ve-padel-tesislerinin-sportif-yeterlilik-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-kort-ve-padel-tesislerinin-sportif-yeterlilik-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Padel Milli Takım Kriterleri Belirleme Talimatı - Onay tarihi: 02.04.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-milli-takim-kriterleri-belirleme-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-milli-takim-kriterleri-belirleme-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Padel Müsabaka Talimatı - Onay tarihi: 29.04.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-musabaka-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-padel-musabaka-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Pickleball Müsabaka Talimatı - Onay tarihi: 02.03.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-pickleball-musabaka-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-pickleball-musabaka-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
+     "baslik": "Talimatlar",
+     "url": "https://www.ttf.org.tr/tr/talimatlar",
+     "tur": "html",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "Tenis Kort Sahaları ve Tenis Tesislerinin Denetimi ve Yeterlilik Talimatı - Onay Tarihi : 20-02-2019",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2019_tenis_kort_sahalari_tesisleri_denetimi_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2019_tenis_kort_sahalari_tesisleri_denetimi_talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Tenis Kuralları Kitabı",
-     "url": "http://www.ttf.org.tr/assets/pdf/rules/ttf_tenis_kurallari_2026.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/rules/ttf_tenis_kurallari_2026.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Tenis Ligi Talimatı - Onay tarihi: 2022",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2022_tenis_ligi_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2022_tenis_ligi_talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "TTF Teknik Kurul Talimatı Onay tarihi: 20.11.2025",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2025/ttf-teknik-kurul-talimati-2025.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2025/ttf-teknik-kurul-talimati-2025.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "TTF Yan Kurul Talimatı Onay Tarihi: 20.11.2025",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2025/ttf-yan-kurul-talimati-2025.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2025/ttf-yan-kurul-talimati-2025.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Başkanlığı Padel Ödül ve Yardım Talimatı - Onay tarihi: 16.04.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026_Turkiye-tenis-federasyonu-baskanligi-padel-odul-ve-yardim-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026_Turkiye-tenis-federasyonu-baskanligi-padel-odul-ve-yardim-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Gelişim Ligi Talimatında Değişiklik Yapılmasına Dair Talimat - Onay tarihi: 20.05.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ttf-gelisim-ligi-talimatında-degisiklik-yapilmasina-dair-talimat.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ttf-gelisim-ligi-talimatında-degisiklik-yapilmasina-dair-talimat.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Pickleball Milli Takım Kriterleri Belirleme Talimatı - Onay Tarihi: 21.07.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ttf-pickleball-milli-takim-kriterleri-belirleme-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ttf-pickleball-milli-takim-kriterleri-belirleme-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Türkiye Tenis Federasyonu Satın Alma ve İhale Talimatı - Onay tarihi: 2025",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2025/ttf-satin-alma-ve-ihale-talimati-2025.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2025/ttf-satin-alma-ve-ihale-talimati-2025.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Ulusal Müsabakaları Puan Talimatı - Onay tarihi: 29.01.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ulusal-musabakalari-puan -talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-ulusal-musabakalari-puan -talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Uluslararası Tenis Turnuvaları Talimatı - Onay tarihi: 2021",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2021_uluslararasi_turnuva_talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2021_uluslararasi_turnuva_talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     },
     {
      "baslik": "Ödül ve Yardım Talimatı - Onay tarihi: 02.04.2026",
-     "url": "http://www.ttf.org.tr/assets/pdf/instructions/2026/2026-odul-ve-yardim-talimati.pdf",
+     "url": "https://www.ttf.org.tr/assets/pdf/instructions/2026/2026-odul-ve-yardim-talimati.pdf",
      "tur": "pdf",
      "onemli": false,
      "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-30T00:27:13+00:00",
-   "list_fingerprint": "1e480bfb1ebea5ee"
+   "checked_at": "2026-12-30T07:53:40+00:00",
+   "list_fingerprint": "6fb45b30c90c6b28"
   },
   {
    "federation": "triatlon",
@@ -10726,6 +10700,13 @@
      "guncellendi": "2026-12-29T11:38:45+00:00"
     },
     {
+     "baslik": "TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
+     "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
+     "tur": "html",
+     "onemli": false,
+     "parmak_izi": ""
+    },
+    {
      "baslik": "TTF Satın Alma ve İhale Talimatı / 03.02.2020",
      "url": "https://triatlon.org.tr/ttf-satin-alma-ve-i-hale-talimati.html",
      "tur": "html",
@@ -10761,16 +10742,9 @@
      "tur": "html",
      "onemli": false,
      "parmak_izi": "a1caa666f647bfc7"
-    },
-    {
-     "baslik": "TTF Dopingle Mücadele Talimatı 2027 yılı yasaklılar listesi",
-     "url": "https://triatlon.org.tr/ttf-dopingle-mucadele-talimati-2027-yili-yasaklilar-listesi-1572.html",
-     "tur": "html",
-     "onemli": false,
-     "parmak_izi": ""
     }
    ],
-   "checked_at": "2026-12-30T00:27:21+00:00",
+   "checked_at": "2026-12-30T07:53:51+00:00",
    "list_fingerprint": "938eabb48179e648"
   },
   {
@@ -10870,7 +10844,7 @@
      "guncellendi": "2026-12-29T11:41:10+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:28:35+00:00",
+   "checked_at": "2026-12-30T07:55:48+00:00",
    "list_fingerprint": "3889dac0e0ca78cf"
   },
   {
@@ -11132,7 +11106,7 @@
      "guncellendi": "2026-12-29T11:36:52+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:12+00:00",
+   "checked_at": "2026-12-30T07:53:39+00:00",
    "list_fingerprint": "415f1366c9d1a4fa"
   },
   {
@@ -11253,7 +11227,7 @@
      "guncellendi": "2026-12-27T10:42:55+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:19+00:00",
+   "checked_at": "2026-12-30T07:53:49+00:00",
    "list_fingerprint": "3a9014f2337e89fa"
   },
   {
@@ -11514,7 +11488,7 @@
      "guncellendi": "2026-12-19T09:37:56+00:00"
     }
    ],
-   "checked_at": "2026-12-30T00:27:14+00:00",
+   "checked_at": "2026-12-30T07:53:40+00:00",
    "list_fingerprint": "f945f89439b77e80"
   }
  ]

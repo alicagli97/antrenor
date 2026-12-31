@@ -1,5 +1,23 @@
 [
  {
+  "id": "e69c99c487de5835",
+  "federation": "bilardo",
+  "federation_name": "Türkiye Bilardo Federasyonu",
+  "federation_short": "TBF",
+  "title": "Bilardo faaliyet takviminde değişiklik",
+  "url": "https://bilardo.org.tr/haberler/turkiye-bilardo-federasyonu-2026-agustos-aralik-ayi-faaliyet-takvimi-1141",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2026-12-31T18:36:54+00:00",
+  "first_seen_at": "2026-12-31T18:36:54+00:00",
+  "source": "takvim-html"
+ },
+ {
   "id": "5b1302b665129b59",
   "federation": "eskrim",
   "federation_name": "Türkiye Eskrim Federasyonu",
@@ -700,23 +718,5 @@
   "published_at": "2026-12-12T10:58:51+00:00",
   "first_seen_at": "2026-12-12T10:58:51+00:00",
   "source": "takvim-excel"
- },
- {
-  "id": "22ac4385d3cf8b26",
-  "federation": "eskrim",
-  "federation_name": "Türkiye Eskrim Federasyonu",
-  "federation_short": "TEF",
-  "title": "Eskrim faaliyet takviminde değişiklik",
-  "url": "https://www.eskrim.org.tr/faaliyet-takvimine-alinan-kamplar-hakkinda-2196.html",
-  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
-  "image": null,
-  "category": "takvim",
-  "tags": [
-   "takvim",
-   "faaliyet"
-  ],
-  "published_at": "2026-12-09T05:33:41+00:00",
-  "first_seen_at": "2026-12-09T05:33:41+00:00",
-  "source": "takvim-html"
  }
 ]

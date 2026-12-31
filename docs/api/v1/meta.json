@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:08:19+00:00",
- "total": 5989,
- "new_in_last_run": 512,
+ "generated_at": "2026-12-31T02:37:11+00:00",
+ "total": 5995,
+ "new_in_last_run": 489,
  "sources_ok": 62,
  "sources_failed": [
   "basketbol",
@@ -15,11 +15,11 @@
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2026-12-30T22:08:19+00:00",
+ "latest_published_at": "2026-12-31T02:29:18+00:00",
  "categories": {
+  "mevzuat": 4997,
   "duyuru": 605,
-  "musabaka": 180,
-  "mevzuat": 4992,
+  "musabaka": 181,
   "takvim": 40,
   "kurs": 152,
   "haber": 20
@@ -37,12 +37,12 @@
   }
  ],
  "federation_counts": {
+  "tenis": 37,
   "boks": 21,
   "futbol": 124,
   "bedenselengelliler": 40,
   "gelismekteolan": 44,
   "bisiklet": 12,
-  "tenis": 32,
   "eskrim": 142,
   "karate": 6,
   "otomobil": 5,
@@ -67,7 +67,7 @@
   "golf": 453,
   "triatlon": 193,
   "yelken": 87,
-  "okculuk": 38,
+  "okculuk": 39,
   "atletizm": 55,
   "cimnastik": 25,
   "binicilik": 564,

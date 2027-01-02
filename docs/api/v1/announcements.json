@@ -1,5 +1,23 @@
 [
  {
+  "id": "3f0a08e37730edd8",
+  "federation": "karate",
+  "federation_name": "Türkiye Karate Federasyonu",
+  "federation_short": "TKF",
+  "title": "Karate faaliyet takviminde değişiklik",
+  "url": "https://karate.gov.tr/faaliyet_takvimi.php?yil=2027",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2027-01-02T18:13:11+00:00",
+  "first_seen_at": "2027-01-02T18:13:11+00:00",
+  "source": "takvim-html"
+ },
+ {
   "id": "0850442a42be25fe",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -18886,18 +18904,18 @@
   "source": "api"
  },
  {
-  "id": "f707201886ed5876",
+  "id": "1bbac945f91de709",
   "federation": "satranc",
   "federation_name": "Türkiye Satranç Federasyonu",
   "federation_short": "TSF",
   "title": "Vefat ve Başsağlığı",
-  "url": "https://www.tsf.org.tr/haber/vefat-ve-bassagligi",
+  "url": "https://www.tsf.org.tr/haber/article-14",
   "summary": "Duyuru · WADA 2027 Yılı Yasaklılar Listesi Duyuru · Duyuru · 15 Aralık 2026 Milli Takım Belirleme Kriterleri Talimatı Yayımlandı Duyuru · 8 Aralık 2026 Duyuru · 3 Aralık 2026 Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi Duyuru · 2 Aralık 2026 Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme Lisans İşlemleri · 15 Eylül 2026 SPORCU LİSANS VE VİZE İŞLEML",
   "image": "https://www.tsf.org.tr/assets/icons/megaphone.svg",
   "category": "duyuru",
   "tags": [],
   "published_at": "2026-12-29T00:00:00+00:00",
-  "first_seen_at": "2027-01-02T11:27:01+00:00",
+  "first_seen_at": "2027-01-02T18:19:29+00:00",
   "source": "html"
  },
  {
@@ -107607,42 +107625,6 @@
   ],
   "published_at": "2026-12-10T18:55:35+00:00",
   "first_seen_at": "2026-12-10T18:55:35+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "45edcde02d0034f7",
-  "federation": "binicilik",
-  "federation_name": "Türkiye Binicilik Federasyonu",
-  "federation_short": "TBF",
-  "title": "Mevzuat güncellendi: Atatürk ve İsmet İnönü Kupası Talimatı - Onay Tarihi 11.11.2022",
-  "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/78",
-  "summary": "Türkiye Binicilik Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-12-10T18:55:34+00:00",
-  "first_seen_at": "2026-12-10T18:55:34+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "51eb49f6535d85ca",
-  "federation": "binicilik",
-  "federation_name": "Türkiye Binicilik Federasyonu",
-  "federation_short": "TBF",
-  "title": "Mevzuat güncellendi: Atlı Cimnastik Talimatı- Onay Tarihi 09.11.2026",
-  "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/79",
-  "summary": "Türkiye Binicilik Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-12-10T18:55:34+00:00",
-  "first_seen_at": "2026-12-10T18:55:34+00:00",
   "source": "mevzuat"
  }
 ]

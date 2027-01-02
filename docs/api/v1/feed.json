@@ -1,5 +1,23 @@
 [
  {
+  "id": "3f0a08e37730edd8",
+  "federation": "karate",
+  "federation_name": "Türkiye Karate Federasyonu",
+  "federation_short": "TKF",
+  "title": "Karate faaliyet takviminde değişiklik",
+  "url": "https://karate.gov.tr/faaliyet_takvimi.php?yil=2027",
+  "summary": "Federasyonun faaliyet takvimi güncellendi. Tarih değişikliği, eklenen veya iptal edilen faaliyet olabilir; kaynağı kontrol edin.",
+  "image": null,
+  "category": "takvim",
+  "tags": [
+   "takvim",
+   "faaliyet"
+  ],
+  "published_at": "2027-01-02T18:13:11+00:00",
+  "first_seen_at": "2027-01-02T18:13:11+00:00",
+  "source": "takvim-html"
+ },
+ {
   "id": "0850442a42be25fe",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -3875,18 +3893,18 @@
   "source": "api"
  },
  {
-  "id": "f707201886ed5876",
+  "id": "1bbac945f91de709",
   "federation": "satranc",
   "federation_name": "Türkiye Satranç Federasyonu",
   "federation_short": "TSF",
   "title": "Vefat ve Başsağlığı",
-  "url": "https://www.tsf.org.tr/haber/vefat-ve-bassagligi",
+  "url": "https://www.tsf.org.tr/haber/article-14",
   "summary": "Duyuru · WADA 2027 Yılı Yasaklılar Listesi Duyuru · Duyuru · 15 Aralık 2026 Milli Takım Belirleme Kriterleri Talimatı Yayımlandı Duyuru · 8 Aralık 2026 Duyuru · 3 Aralık 2026 Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi Duyuru · 2 Aralık 2026 Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme Lisans İşlemleri · 15 Eylül 2026 SPORCU LİSANS VE VİZE İŞLEML",
   "image": "https://www.tsf.org.tr/assets/icons/megaphone.svg",
   "category": "duyuru",
   "tags": [],
   "published_at": "2026-12-29T00:00:00+00:00",
-  "first_seen_at": "2027-01-02T11:27:01+00:00",
+  "first_seen_at": "2027-01-02T18:19:29+00:00",
   "source": "html"
  },
  {
@@ -5128,25 +5146,6 @@
   ],
   "published_at": "2026-12-27T00:00:00+00:00",
   "first_seen_at": "2026-12-29T10:51:04+00:00",
-  "source": "html"
- },
- {
-  "id": "0e525f57e9543e06",
-  "federation": "judo",
-  "federation_name": "Türkiye Judo Federasyonu",
-  "federation_short": "TJF",
-  "title": "Yılı Antrenör Vize Semineri Başvurusu Onaylananlar Listesi",
-  "url": "https://www.judo.org.tr/duyuru/3750",
-  "summary": "",
-  "image": null,
-  "category": "kurs",
-  "tags": [
-   "antrenor",
-   "vize",
-   "burs"
-  ],
-  "published_at": "2026-12-27T00:00:00+00:00",
-  "first_seen_at": "2026-12-27T20:40:36+00:00",
   "source": "html"
  }
 ]

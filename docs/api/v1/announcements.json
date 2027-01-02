@@ -1,5 +1,52 @@
 [
  {
+  "id": "a13d206f154f3aa4",
+  "federation": "futbol",
+  "federation_name": "Türkiye Futbol Federasyonu",
+  "federation_short": "TFF",
+  "title": "TFF'den Mesajlar Detay Sayfası TFF",
+  "url": "https://www.tff.org/default.aspx?pageID=1269&ftxtID=52293",
+  "summary": "İletişim | Site Haritası | Kopya Hakları | Kullanım Şartları | Sponsorlar Tüm hakları Türkiye Futbol Federasyonu'na aittir. Sosyal Medya Adreslerimiz: TFF TFF Milli Takımlar Süper Lig E-Millî Takım TFF Fantezi Lig",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2027-01-02T03:25:53+00:00",
+  "first_seen_at": "2027-01-02T03:25:53+00:00",
+  "source": "html"
+ },
+ {
+  "id": "cda2025e01f0b390",
+  "federation": "hokey",
+  "federation_name": "Türkiye Hokey Federasyonu",
+  "federation_short": "THF",
+  "title": "U16 Erkekler-kızlar Açık Alan 2. Lig Duyurusu",
+  "url": "https://www.turkhokey.gov.tr/haber/10229/u16-erkekler-kizlar-acik-alan-2-lig-duyurusu",
+  "summary": "",
+  "image": null,
+  "category": "musabaka",
+  "tags": [
+   "musabaka"
+  ],
+  "published_at": "2027-01-02T03:25:53+00:00",
+  "first_seen_at": "2027-01-02T03:25:53+00:00",
+  "source": "html"
+ },
+ {
+  "id": "b69c801ff858e9c6",
+  "federation": "hokey",
+  "federation_name": "Türkiye Hokey Federasyonu",
+  "federation_short": "THF",
+  "title": "FAALİYET DUYURUSU",
+  "url": "https://www.turkhokey.gov.tr/haber/10222/faaliyet-duyurusu",
+  "summary": "",
+  "image": null,
+  "category": "duyuru",
+  "tags": [],
+  "published_at": "2027-01-02T03:25:53+00:00",
+  "first_seen_at": "2027-01-02T03:25:53+00:00",
+  "source": "html"
+ },
+ {
   "id": "d5448814438c13f5",
   "federation": "futbol",
   "federation_name": "Türkiye Futbol Federasyonu",
@@ -18824,18 +18871,18 @@
   "source": "api"
  },
  {
-  "id": "f707201886ed5876",
+  "id": "1bbac945f91de709",
   "federation": "satranc",
   "federation_name": "Türkiye Satranç Federasyonu",
   "federation_short": "TSF",
   "title": "Vefat ve Başsağlığı",
-  "url": "https://www.tsf.org.tr/haber/vefat-ve-bassagligi",
+  "url": "https://www.tsf.org.tr/haber/article-14",
   "summary": "Duyuru · WADA 2027 Yılı Yasaklılar Listesi Duyuru · Duyuru · 15 Aralık 2026 Milli Takım Belirleme Kriterleri Talimatı Yayımlandı Duyuru · 8 Aralık 2026 Duyuru · 3 Aralık 2026 Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi Duyuru · 2 Aralık 2026 Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme Lisans İşlemleri · 15 Eylül 2026 SPORCU LİSANS VE VİZE İŞLEML",
   "image": "https://www.tsf.org.tr/assets/icons/megaphone.svg",
   "category": "duyuru",
   "tags": [],
   "published_at": "2026-12-29T00:00:00+00:00",
-  "first_seen_at": "2027-01-01T22:49:08+00:00",
+  "first_seen_at": "2027-01-02T03:25:53+00:00",
   "source": "html"
  },
  {
@@ -107599,43 +107646,6 @@
   ],
   "published_at": "2026-12-10T18:55:34+00:00",
   "first_seen_at": "2026-12-10T18:55:34+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "85ab532a7d5bcec6",
-  "federation": "binicilik",
-  "federation_name": "Türkiye Binicilik Federasyonu",
-  "federation_short": "TBF",
-  "title": "Mevzuat güncellendi: Binicilik Tesisleri Yeterlilik Talimatı - Onay Tarihi 08.10.2026",
-  "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/133",
-  "summary": "Türkiye Binicilik Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat"
-  ],
-  "published_at": "2026-12-10T18:55:34+00:00",
-  "first_seen_at": "2026-12-10T18:55:34+00:00",
-  "source": "mevzuat"
- },
- {
-  "id": "1620d7bdad4beb3a",
-  "federation": "binicilik",
-  "federation_name": "Türkiye Binicilik Federasyonu",
-  "federation_short": "TBF",
-  "title": "Mevzuat güncellendi: Para Binicilik Spor Dalı Sporcu Lisans Vize ve Transfer Talimatı - Onay Tarihi 01.08.2025",
-  "url": "https://binicilik.org.tr/mevzuat/talimatlar/belge/103",
-  "summary": "Türkiye Binicilik Federasyonu mevzuatındaki bu belgenin içeriği değişti. Yürürlükteki hâli için kaynağa bakın.",
-  "image": null,
-  "category": "mevzuat",
-  "tags": [
-   "mevzuat",
-   "talimat",
-   "antrenor"
-  ],
-  "published_at": "2026-12-10T18:55:33+00:00",
-  "first_seen_at": "2026-12-10T18:55:33+00:00",
   "source": "mevzuat"
  }
 ]

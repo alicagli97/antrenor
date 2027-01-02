@@ -1,28 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T03:25:53+00:00",
+ "generated_at": "2027-01-02T11:27:01+00:00",
  "total": 5998,
- "new_in_last_run": 467,
- "sources_ok": 60,
+ "new_in_last_run": 403,
+ "sources_ok": 53,
  "sources_failed": [
   "atletizm",
   "basketbol",
+  "bisiklet",
+  "boks",
+  "dagcilik",
+  "danssporlari",
+  "herkesicinspor",
+  "isitmeengelliler",
   "masatenisi",
   "muaythai",
-  "shgm"
+  "sualti",
+  "vucutgelistirme"
  ],
  "sources_empty": [
-  "bisiklet",
   "kayak"
  ],
  "sources_missing": [],
  "partial_run": null,
- "latest_published_at": "2027-01-02T03:25:53+00:00",
+ "latest_published_at": "2027-01-02T11:27:01+00:00",
  "categories": {
-  "duyuru": 587,
+  "duyuru": 588,
   "musabaka": 169,
   "kurs": 145,
-  "mevzuat": 5036,
+  "mevzuat": 5035,
   "takvim": 45,
   "haber": 16
  },
@@ -39,7 +45,7 @@
   }
  ],
  "federation_counts": {
-  "futbol": 116,
+  "futbol": 117,
   "hokey": 18,
   "eskrim": 144,
   "golf": 475,
@@ -65,7 +71,7 @@
   "yelken": 86,
   "okculuk": 39,
   "cimnastik": 26,
-  "binicilik": 588,
+  "binicilik": 587,
   "aticilik": 61,
   "bisiklet": 10,
   "voleybol": 120,
